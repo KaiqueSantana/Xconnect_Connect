@@ -1,0 +1,5094 @@
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!                         MIGRACAO                         !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!
+! >>> MIGRACAO P2P: prt6_701 <<<
+interface Hu0/5/0/40.701 l2transport
+ description 0#IXS.12.22675_PLT-HOTELALTIS_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 701
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_701
+   no interface TenGigE0/0/0/3.701
+   interface Hu0/5/0/40.701
+  exit
+no interface TenGigE0/0/0/3.701 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_719 <<<
+interface Hu0/5/0/40.719 l2transport
+ description 0#IXS.0.0_PLT-CCAgricola-Parceiro1_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 719
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_719
+   no interface TenGigE0/0/0/3.719
+   interface Hu0/5/0/40.719
+  exit
+no interface TenGigE0/0/0/3.719 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_721 <<<
+interface Hu0/5/0/40.721 l2transport
+ description 0#IXS.0.0_PLT-CCAgricola-Parceiro2_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 721
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_721
+   no interface TenGigE0/0/0/3.721
+   interface Hu0/5/0/40.721
+  exit
+no interface TenGigE0/0/0/3.721 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_753 <<<
+interface Hu0/5/0/40.753 l2transport
+ description 0#IXS.0.0_PLT-ROBOT-DomPedro__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 753
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_753
+   no interface TenGigE0/0/0/3.753
+   interface Hu0/5/0/40.753
+  exit
+no interface TenGigE0/0/0/3.753 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_755 <<<
+interface Hu0/5/0/40.755 l2transport
+ description 0#IXS.0.0_PLT-ROBOT-EUROATLANTIC__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 755
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_755
+   no interface TenGigE0/0/0/3.755
+   interface Hu0/5/0/40.755
+  exit
+no interface TenGigE0/0/0/3.755 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_757 <<<
+interface Hu0/5/0/40.757 l2transport
+ description :#IXS.12.28454_PLT-ROBOT-PRD_BE_300/300mbps
+ encapsulation dot1q 206 second-dot1q 757
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_757
+   no interface TenGigE0/0/0/10.757
+   interface Hu0/5/0/40.757
+  exit
+no interface TenGigE0/0/0/10.757 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_759 <<<
+interface Hu0/5/0/40.759 l2transport
+ description :#IXS.12.2614_PLT-ROBOT-PRD_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 759
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_759
+   no interface TenGigE0/0/0/10.759
+   interface Hu0/5/0/40.759
+  exit
+no interface TenGigE0/0/0/10.759 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_765 <<<
+interface Hu0/5/0/40.765 l2transport
+ description 0#IXS.0.0_PLT-CCAgricolaVPN-CCAMFENACAM_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 765
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_765
+   no interface TenGigE0/0/0/3.765
+   interface Hu0/5/0/40.765
+  exit
+no interface TenGigE0/0/0/3.765 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_777 <<<
+interface Hu0/5/0/40.777 l2transport
+ description 0#IXS.0.0_PLT-Controlinveste_FE_4/4Mbps
+ encapsulation dot1q 206 second-dot1q 777
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_777
+   no interface TenGigE0/0/0/3.777
+   interface Hu0/5/0/40.777
+  exit
+no interface TenGigE0/0/0/3.777 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_799 <<<
+interface Hu0/5/0/40.799 l2transport
+ description 0#IXS.0.0_PLT-MBCP-CLOUD_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 799
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_799
+   no interface TenGigE0/0/0/3.799
+   interface Hu0/5/0/40.799
+  exit
+no interface TenGigE0/0/0/3.799 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_809 <<<
+interface Hu0/5/0/40.809 l2transport
+ description 0#IXS.11.218279_PLT-APEIXOTO_BE_40/40Mbps
+ encapsulation dot1q 206 second-dot1q 809
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_40Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_809
+   no interface TenGigE0/0/0/3.809
+   interface Hu0/5/0/40.809
+  exit
+no interface TenGigE0/0/0/3.809 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1123 <<<
+interface Hu0/5/0/40.1123 l2transport
+ description 0#IXS.15.38595_PLT-SFR-MultiCLI__4/4mbps T
+ encapsulation dot1q 206 second-dot1q 1123
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1123
+   no interface TenGigE0/0/0/8.1123
+   interface Hu0/5/0/40.1123
+  exit
+no interface TenGigE0/0/0/8.1123 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1125 <<<
+interface Hu0/5/0/40.1125 l2transport
+ description 0#IXS.15.38604_PLT-SFR-MultiCLI__4/4mbps
+ encapsulation dot1q 206 second-dot1q 1125
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1125
+   no interface TenGigE0/0/0/8.1125
+   interface Hu0/5/0/40.1125
+  exit
+no interface TenGigE0/0/0/8.1125 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1127 <<<
+interface Hu0/5/0/40.1127 l2transport
+ description 0#IXS.15.30211_PLT-ALRAA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1127
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1127
+   no interface TenGigE0/0/0/8.1127
+   interface Hu0/5/0/40.1127
+  exit
+no interface TenGigE0/0/0/8.1127 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1133 <<<
+interface Hu0/5/0/40.1133 l2transport
+ description 0#IXS.15.57166_PLT-CAGRICOLA-LOGS-10__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1133
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1133
+   no interface TenGigE0/0/0/8.1133
+   interface Hu0/5/0/40.1133
+  exit
+no interface TenGigE0/0/0/8.1133 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1136 <<<
+interface Hu0/5/0/40.1136 l2transport
+ description 0#IXS.16.58260_PLT-AGEAS_BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1136
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1136
+   no interface TenGigE0/0/0/8.1136
+   interface Hu0/5/0/40.1136
+  exit
+no interface TenGigE0/0/0/8.1136 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1139 <<<
+interface Hu0/5/0/40.1139 l2transport
+ description 0#IXS.16.59046_PLT-ACOREANA-MCLIENTE__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1139
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1139
+   no interface TenGigE0/0/0/8.1139
+   interface Hu0/5/0/40.1139
+  exit
+no interface TenGigE0/0/0/8.1139 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1205 <<<
+interface Hu0/5/0/40.1205 l2transport
+ description 0#IXS.0.0_PLT-MEGAREDE__5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1205
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1205
+   no interface TenGigE0/0/0/3.1205
+   interface Hu0/5/0/40.1205
+  exit
+no interface TenGigE0/0/0/3.1205 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1207 <<<
+interface Hu0/5/0/40.1207 l2transport
+ description 0#IXS.0.0_PLT-PURATOS__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1207
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1207
+   no interface TenGigE0/0/0/3.1207
+   interface Hu0/5/0/40.1207
+  exit
+no interface TenGigE0/0/0/3.1207 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1213 <<<
+interface Hu0/5/0/40.1213 l2transport
+ description 0#IXS.0.0_PLT-GALILEO-CONT__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1213
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1213
+   no interface TenGigE0/0/0/3.1213
+   interface Hu0/5/0/40.1213
+  exit
+no interface TenGigE0/0/0/3.1213 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1215 <<<
+interface Hu0/5/0/40.1215 l2transport
+ description 0#IXS.0.0_PLT-NMC__30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1215
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1215
+   no interface TenGigE0/0/0/3.1215
+   interface Hu0/5/0/40.1215
+  exit
+no interface TenGigE0/0/0/3.1215 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1217 <<<
+interface Hu0/5/0/40.1217 l2transport
+ description 0#IXS.0.0_PLT-SOL__8/8Mbps
+ encapsulation dot1q 206 second-dot1q 1217
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1217
+   no interface TenGigE0/0/0/3.1217
+   interface Hu0/5/0/40.1217
+  exit
+no interface TenGigE0/0/0/3.1217 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1219 <<<
+interface Hu0/5/0/40.1219 l2transport
+ description 0#IXS.0.0_PLT-INTERMARCHE__200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1219
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1219
+   no interface TenGigE0/0/0/3.1219
+   interface Hu0/5/0/40.1219
+  exit
+no interface TenGigE0/0/0/3.1219 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1221 <<<
+interface Hu0/5/0/40.1221 l2transport
+ description 0#IXS.0.0_PLT-SCC__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1221
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1221
+   no interface TenGigE0/0/0/3.1221
+   interface Hu0/5/0/40.1221
+  exit
+no interface TenGigE0/0/0/3.1221 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1227 <<<
+interface Hu0/5/0/40.1227 l2transport
+ description 0#IXS.0.0_PLT-GALILEOSTAR__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1227
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1227
+   no interface TenGigE0/0/0/3.1227
+   interface Hu0/5/0/40.1227
+  exit
+no interface TenGigE0/0/0/3.1227 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1229 <<<
+interface Hu0/5/0/40.1229 l2transport
+ description 0#IXS.0.0_PLT-geotur__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1229
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1229
+   no interface TenGigE0/0/0/3.1229
+   interface Hu0/5/0/40.1229
+  exit
+no interface TenGigE0/0/0/3.1229 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1231 <<<
+interface Hu0/5/0/40.1231 l2transport
+ description 0#IXS.0.0_PLT-TUI__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1231
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1231
+   no interface TenGigE0/0/0/3.1231
+   interface Hu0/5/0/40.1231
+  exit
+no interface TenGigE0/0/0/3.1231 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1233 <<<
+interface Hu0/5/0/40.1233 l2transport
+ description 0#IXS.0.0_PLT-ABREU__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1233
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1233
+   no interface TenGigE0/0/0/3.1233
+   interface Hu0/5/0/40.1233
+  exit
+no interface TenGigE0/0/0/3.1233 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1235 <<<
+interface Hu0/5/0/40.1235 l2transport
+ description 0#IXS.0.0_PLT-SIBS__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1235
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1235
+   no interface TenGigE0/0/0/3.1235
+   interface Hu0/5/0/40.1235
+  exit
+no interface TenGigE0/0/0/3.1235 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1237 <<<
+interface Hu0/5/0/40.1237 l2transport
+ description 0#IXS.0.0_PLT-SIBS2__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1237
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1237
+   no interface TenGigE0/0/0/3.1237
+   interface Hu0/5/0/40.1237
+  exit
+no interface TenGigE0/0/0/3.1237 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1239 <<<
+interface Hu0/5/0/40.1239 l2transport
+ description 0#IXS.0.0_PLT-LUSA2__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1239
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1239
+   no interface TenGigE0/0/0/3.1239
+   interface Hu0/5/0/40.1239
+  exit
+no interface TenGigE0/0/0/3.1239 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1243 <<<
+interface Hu0/5/0/40.1243 l2transport
+ description 0#IXS.0.0_PLT-VORTAL__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1243
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1243
+   no interface TenGigE0/0/0/3.1243
+   interface Hu0/5/0/40.1243
+  exit
+no interface TenGigE0/0/0/3.1243 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1257 <<<
+interface Hu0/5/0/40.1257 l2transport
+ description 0#IXS.0.0_PLT-GPS__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1257
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1257
+   no interface TenGigE0/0/0/3.1257
+   interface Hu0/5/0/40.1257
+  exit
+no interface TenGigE0/0/0/3.1257 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1267 <<<
+interface Hu0/5/0/40.1267 l2transport
+ description 0#IXS.0.0_PLT-ESCOLAS__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1267
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1267
+   no interface TenGigE0/0/0/3.1267
+   interface Hu0/5/0/40.1267
+  exit
+no interface TenGigE0/0/0/3.1267 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1269 <<<
+interface Hu0/5/0/40.1269 l2transport
+ description 0#IXS.0.0_PLT-grupolena__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1269
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1269
+   no interface TenGigE0/0/0/3.1269
+   interface Hu0/5/0/40.1269
+  exit
+no interface TenGigE0/0/0/3.1269 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1271 <<<
+interface Hu0/5/0/40.1271 l2transport
+ description 0#IXS.0.0_PLT-SOVENA__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1271
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1271
+   no interface TenGigE0/0/0/3.1271
+   interface Hu0/5/0/40.1271
+  exit
+no interface TenGigE0/0/0/3.1271 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1273 <<<
+interface Hu0/5/0/40.1273 l2transport
+ description 0#IXS.0.0_PLT-galpedificios__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1273
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1273
+   no interface TenGigE0/0/0/3.1273
+   interface Hu0/5/0/40.1273
+  exit
+no interface TenGigE0/0/0/3.1273 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1277 <<<
+interface Hu0/5/0/40.1277 l2transport
+ description :#IXS.24.26631_PLT-CEPII-BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1277
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1277
+   no interface TenGigE0/0/0/10.1277
+   interface Hu0/5/0/40.1277
+  exit
+no interface TenGigE0/0/0/10.1277 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1283 <<<
+interface Hu0/5/0/40.1283 l2transport
+ description 0#IXS.0.0_PLT-FNAC__100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1283
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1283
+   no interface TenGigE0/0/0/3.1283
+   interface Hu0/5/0/40.1283
+  exit
+no interface TenGigE0/0/0/3.1283 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1285 <<<
+interface Hu0/5/0/40.1285 l2transport
+ description :#IXS.24.37398_PLT-AIP-BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1285
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1285
+   no interface TenGigE0/0/0/10.1285
+   interface Hu0/5/0/40.1285
+  exit
+no interface TenGigE0/0/0/10.1285 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1289 <<<
+interface Hu0/5/0/40.1289 l2transport
+ description 0#IXS.0.0_PLT-ME-OUT__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1289
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1289
+   no interface TenGigE0/0/0/3.1289
+   interface Hu0/5/0/40.1289
+  exit
+no interface TenGigE0/0/0/3.1289 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1297 <<<
+interface Hu0/5/0/40.1297 l2transport
+ description 0#IXS.0.0_PLT-BBVA__50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1297
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1297
+   no interface TenGigE0/0/0/3.1297
+   interface Hu0/5/0/40.1297
+  exit
+no interface TenGigE0/0/0/3.1297 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1303 <<<
+interface Hu0/5/0/40.1303 l2transport
+ description 0#IXS.0.0_PLT-AMORIM__80/80Mbps
+ encapsulation dot1q 206 second-dot1q 1303
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_80Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1303
+   no interface TenGigE0/0/0/3.1303
+   interface Hu0/5/0/40.1303
+  exit
+no interface TenGigE0/0/0/3.1303 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1310 <<<
+interface Hu0/5/0/40.1310 l2transport
+ description :#IXS.24.64268_PLT-AMA_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1310
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1310
+   no interface TenGigE0/0/0/10.1310
+   interface Hu0/5/0/40.1310
+  exit
+no interface TenGigE0/0/0/10.1310 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1409 <<<
+interface Hu0/5/0/40.1409 l2transport
+ description IXS.21.18526_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1409
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1409
+   no interface TenGigE0/0/0/3.1409
+   interface Hu0/5/0/40.1409
+  exit
+no interface TenGigE0/0/0/3.1409 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1429 <<<
+interface Hu0/5/0/40.1429 l2transport
+ description :#IXS.24.64269_PLT-AMA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1429
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1429
+   no interface TenGigE0/0/0/10.1429
+   interface Hu0/5/0/40.1429
+  exit
+no interface TenGigE0/0/0/10.1429 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1447 <<<
+interface Hu0/5/0/40.1447 l2transport
+ description IXS.21.29515_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1447
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1447
+   no interface TenGigE0/0/0/3.1447
+   interface Hu0/5/0/40.1447
+  exit
+no interface TenGigE0/0/0/3.1447 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1480 <<<
+interface Hu0/5/0/40.1480 l2transport
+ description :#IXS.25.7743_PLT-AMA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1480
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1480
+   no interface TenGigE0/0/0/10.1480
+   interface Hu0/5/0/40.1480
+  exit
+no interface TenGigE0/0/0/10.1480 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1492 <<<
+interface Hu0/5/0/40.1492 l2transport
+ description IXS.21.27028_PLT-PESTANA_GE_DBO_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1492
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1492
+   no interface TenGigE0/0/0/3.1492
+   interface Hu0/5/0/40.1492
+  exit
+no interface TenGigE0/0/0/3.1492 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1607 <<<
+interface Hu0/5/0/40.1607 l2transport
+ description IXS.21.18527_PLT-CA-SERVIGOS-EUROFLUXO_FE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1607
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1607
+   no interface TenGigE0/0/0/3.1607
+   interface Hu0/5/0/40.1607
+  exit
+no interface TenGigE0/0/0/3.1607 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1637 <<<
+interface Hu0/5/0/40.1637 l2transport
+ description IXS.14.25840_PLT-ONEY_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1637
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1637
+   no interface TenGigE0/0/0/3.1637
+   interface Hu0/5/0/40.1637
+  exit
+no interface TenGigE0/0/0/3.1637 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1639 <<<
+interface Hu0/5/0/40.1639 l2transport
+ description IXS.14.35428_PLT-510361242-IGFEJ_BE_10/10mbps T
+ encapsulation dot1q 206 second-dot1q 1639
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1639
+   no interface TenGigE0/0/0/3.1639
+   interface Hu0/5/0/40.1639
+  exit
+no interface TenGigE0/0/0/3.1639 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1645 <<<
+interface Hu0/5/0/40.1645 l2transport
+ description IXS.14.36861_PLT-galpwifi2_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1645
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1645
+   no interface TenGigE0/0/0/3.1645
+   interface Hu0/5/0/40.1645
+  exit
+no interface TenGigE0/0/0/3.1645 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1658 <<<
+interface Hu0/5/0/40.1658 l2transport
+ description 0#IXS.14.46823_PLT-VORTAL-AZURE_FE_10/10Mbps T
+ encapsulation dot1q 206 second-dot1q 1658
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1658
+   no interface TenGigE0/0/0/3.1658
+   interface Hu0/5/0/40.1658
+  exit
+no interface TenGigE0/0/0/3.1658 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1668 <<<
+interface Hu0/5/0/40.1668 l2transport
+ description :#IXS.21.31393_PLT-PESTANA_GPESTANA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1668
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1668
+   no interface TenGigE0/0/0/10.1668
+   interface Hu0/5/0/40.1668
+  exit
+no interface TenGigE0/0/0/10.1668 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1688 <<<
+interface Hu0/5/0/40.1688 l2transport
+ description 0#IXS.14.518_PLT-CALARANET-CSO_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1688
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1688
+   no interface TenGigE0/0/0/8.1688
+   interface Hu0/5/0/40.1688
+  exit
+no interface TenGigE0/0/0/8.1688 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1690 <<<
+interface Hu0/5/0/40.1690 l2transport
+ description 0#IXS0.0_PLT-CALARANET_GLENA_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1690
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1690
+   no interface TenGigE0/0/0/8.1690
+   interface Hu0/5/0/40.1690
+  exit
+no interface TenGigE0/0/0/8.1690 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1692 <<<
+interface Hu0/5/0/40.1692 l2transport
+ description 0#IXS.16.54950_PLT-CLARANET-APS_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1692
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1692
+   no interface TenGigE0/0/0/8.1692
+   interface Hu0/5/0/40.1692
+  exit
+no interface TenGigE0/0/0/8.1692 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1704 <<<
+interface Hu0/5/0/40.1704 l2transport
+ description :#IXS.16.54951_PLT-CLARANET-E-IXIS2_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1704
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1704
+   no interface TenGigE0/0/0/8.1704
+   interface Hu0/5/0/40.1704
+  exit
+no interface TenGigE0/0/0/8.1704 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1710 <<<
+interface Hu0/5/0/40.1710 l2transport
+ description 0#IXS.17.10672_PLT-DIA_FE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1710
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1710
+   no interface TenGigE0/0/0/8.1710
+   interface Hu0/5/0/40.1710
+  exit
+no interface TenGigE0/0/0/8.1710 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1714 <<<
+interface Hu0/5/0/40.1714 l2transport
+ description 0#IXS.10.156224_PLT-DIA_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1714
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1714
+   no interface TenGigE0/0/0/8.1714
+   interface Hu0/5/0/40.1714
+  exit
+no interface TenGigE0/0/0/8.1714 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1718 <<<
+interface Hu0/5/0/40.1718 l2transport
+ description IXS.22.55172_PLT-PESTANA_GPESTANA_BE2_1000/1000mbps
+ encapsulation dot1q 206 second-dot1q 1718
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1718
+   no interface TenGigE0/0/0/3.1718
+   interface Hu0/5/0/40.1718
+  exit
+no interface TenGigE0/0/0/3.1718 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1733 <<<
+interface Hu0/5/0/40.1733 l2transport
+ description 0#IXS.18.67943_PLT-ELECTRICIDADE-ACORES_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1733
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1733
+   no interface TenGigE0/0/0/8.1733
+   interface Hu0/5/0/40.1733
+  exit
+no interface TenGigE0/0/0/8.1733 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1734 <<<
+interface Hu0/5/0/40.1734 l2transport
+ description 0#IXS.18.51209_PLT-BENSAUDE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1734
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1734
+   no interface TenGigE0/0/0/8.1734
+   interface Hu0/5/0/40.1734
+  exit
+no interface TenGigE0/0/0/8.1734 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1736 <<<
+interface Hu0/5/0/40.1736 l2transport
+ description 0#IXS.18.21004_PLT-UACORES-MCLIENTE__1/1mbps
+ encapsulation dot1q 206 second-dot1q 1736
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1736
+   no interface TenGigE0/0/0/8.1736
+   interface Hu0/5/0/40.1736
+  exit
+no interface TenGigE0/0/0/8.1736 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1739 <<<
+interface Hu0/5/0/40.1739 l2transport
+ description 0#IXS.19.45105_PLT-SAUDE24_BE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1739
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1739
+   no interface TenGigE0/0/0/8.1739
+   interface Hu0/5/0/40.1739
+  exit
+no interface TenGigE0/0/0/8.1739 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1741 <<<
+interface Hu0/5/0/40.1741 l2transport
+ description 0#IXS.19.49123_PLT-GESTAONEVADA_BE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1741
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1741
+   no interface TenGigE0/0/0/8.1741
+   interface Hu0/5/0/40.1741
+  exit
+no interface TenGigE0/0/0/8.1741 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1765 <<<
+interface Hu0/5/0/40.1765 l2transport
+ description :#IXS.22.42667_PLT-PESTANA_GPESTANA_FE2_1000/1000mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1765
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1765
+   no interface TenGigE0/0/0/10.1765
+   interface Hu0/5/0/40.1765
+  exit
+no interface TenGigE0/0/0/10.1765 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1768 <<<
+interface Hu0/5/0/40.1768 l2transport
+ description IXS.21.31378_PLT-PESTANA_GPESTANA_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1768
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1768
+   no interface TenGigE0/0/0/3.1768
+   interface Hu0/5/0/40.1768
+  exit
+no interface TenGigE0/0/0/3.1768 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1828 <<<
+interface Hu0/5/0/40.1828 l2transport
+ description :#IXS.24.48635_PLT-ICNF_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1828
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1828
+   no interface TenGigE0/0/0/10.1828
+   interface Hu0/5/0/40.1828
+  exit
+no interface TenGigE0/0/0/10.1828 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1840 <<<
+interface Hu0/5/0/40.1840 l2transport
+ description :#IXS.18.4821_PLT-JMDB_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1840
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1840
+   no interface TenGigE0/0/0/3.1840
+   interface Hu0/5/0/40.1840
+  exit
+no interface TenGigE0/0/0/3.1840 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1855 <<<
+interface Hu0/5/0/40.1855 l2transport
+ description :#IXS.25.54984_PLT-CALIA_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1855
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_1855
+   no interface HundredGigE0/7/0/40.1855
+   interface Hu0/5/0/40.1855
+  exit
+no interface HundredGigE0/7/0/40.1855 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1863 <<<
+interface Hu0/5/0/40.1863 l2transport
+ description 0#IXS.15.34614_PLT-LOGOPLASTE_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1863
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1863
+   no interface TenGigE0/0/0/8.1863
+   interface Hu0/5/0/40.1863
+  exit
+no interface TenGigE0/0/0/8.1863 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1866 <<<
+interface Hu0/5/0/40.1866 l2transport
+ description IXS.15.50885_PLT-ACCENTURE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1866
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1866
+   no interface TenGigE0/0/0/3.1866
+   interface Hu0/5/0/40.1866
+  exit
+no interface TenGigE0/0/0/3.1866 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1872 <<<
+interface Hu0/5/0/40.1872 l2transport
+ description 0#IXS.15.45366_PLT-SAMS/SBSI_BE_30/30mbps
+ encapsulation dot1q 206 second-dot1q 1872
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1872
+   no interface TenGigE0/0/0/8.1872
+   interface Hu0/5/0/40.1872
+  exit
+no interface TenGigE0/0/0/8.1872 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1876 <<<
+interface Hu0/5/0/40.1876 l2transport
+ description :#IXS.24.52673_PLT-SIRESP_BE_5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1876
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1876
+   no interface TenGigE0/0/0/10.1876
+   interface Hu0/5/0/40.1876
+  exit
+no interface TenGigE0/0/0/10.1876 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1883 <<<
+interface Hu0/5/0/40.1883 l2transport
+ description 0#IXS.15.66613_PLT-PESTANA-DCES_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1883
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1883
+   no interface TenGigE0/0/0/8.1883
+   interface Hu0/5/0/40.1883
+  exit
+no interface TenGigE0/0/0/8.1883 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1885 <<<
+interface Hu0/5/0/40.1885 l2transport
+ description :#IXS.10.196060_PLT-CMSINTRA_FE_3000/3000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1885
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1885
+   no interface TenGigE0/0/0/8.1885
+   interface Hu0/5/0/40.1885
+  exit
+no interface TenGigE0/0/0/8.1885 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1886 <<<
+interface Hu0/5/0/40.1886 l2transport
+ description 0#IXS.16.20424_PLT-AGEAS_BE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1886
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1886
+   no interface TenGigE0/0/0/8.1886
+   interface Hu0/5/0/40.1886
+  exit
+no interface TenGigE0/0/0/8.1886 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1899 <<<
+interface Hu0/5/0/40.1899 l2transport
+ description 0#IXS.19.97111_PLT-FARMINVESTE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1899
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1899
+   no interface TenGigE0/0/0/8.1899
+   interface Hu0/5/0/40.1899
+  exit
+no interface TenGigE0/0/0/8.1899 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1902 <<<
+interface Hu0/5/0/40.1902 l2transport
+ description 0#IXS.17.24882_PLT-CCAMC__2/2Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1902
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1902
+   no interface TenGigE0/0/0/8.1902
+   interface Hu0/5/0/40.1902
+  exit
+no interface TenGigE0/0/0/8.1902 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1904 <<<
+interface Hu0/5/0/40.1904 l2transport
+ description 0#IXS.17.9740_PLT-SUMMERCOLOURS__40/40Mbps
+ encapsulation dot1q 206 second-dot1q 1904
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1904
+   no interface TenGigE0/0/0/8.1904
+   interface Hu0/5/0/40.1904
+  exit
+no interface TenGigE0/0/0/8.1904 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1906 <<<
+interface Hu0/5/0/40.1906 l2transport
+ description 0#IXS.17.8008_PLT-EUROATLANTIC-VPNIP__100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1906
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1906
+   no interface TenGigE0/0/0/8.1906
+   interface Hu0/5/0/40.1906
+  exit
+no interface TenGigE0/0/0/8.1906 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1908 <<<
+interface Hu0/5/0/40.1908 l2transport
+ description 0#IXS.17.8007_PLT-EUROATLANTIC-PRIME__100/100Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1908
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1908
+   no interface TenGigE0/0/0/8.1908
+   interface Hu0/5/0/40.1908
+  exit
+no interface TenGigE0/0/0/8.1908 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_1910 <<<
+interface Hu0/5/0/40.1910 l2transport
+ description 0#IXS.17.26453_pingodoce_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1910
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_1910
+   no interface TenGigE0/0/0/8.1910
+   interface Hu0/5/0/40.1910
+  exit
+no interface TenGigE0/0/0/8.1910 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2120 <<<
+interface Hu0/5/0/40.2120 l2transport
+ description 0#IXS.19.14470_PLT-DIA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2120
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_2120
+   no interface TenGigE0/0/0/8.2120
+   interface Hu0/5/0/40.2120
+  exit
+no interface TenGigE0/0/0/8.2120 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2122 <<<
+interface Hu0/5/0/40.2122 l2transport
+ description 0#IXS.19.38230_PLT-JPIS-SCM_FE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 2122
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_2122
+   no interface TenGigE0/0/0/8.2122
+   interface Hu0/5/0/40.2122
+  exit
+no interface TenGigE0/0/0/8.2122 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2124 <<<
+interface Hu0/5/0/40.2124 l2transport
+ description 0#IXS.20.12857_PLT-MCDONALDS_BE_5/5Mbps
+ encapsulation dot1q 206 second-dot1q 2124
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_2124
+   no interface TenGigE0/0/0/8.2124
+   interface Hu0/5/0/40.2124
+  exit
+no interface TenGigE0/0/0/8.2124 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2181 <<<
+interface Hu0/5/0/40.2181 l2transport
+ description :#IXS.23.36740_PLT-GALP-DR_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2181
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_2181
+   no interface TenGigE0/0/0/10.2181
+   interface Hu0/5/0/40.2181
+  exit
+no interface TenGigE0/0/0/10.2181 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2328 <<<
+interface Hu0/5/0/40.2328 l2transport
+ description :#IXS.26.7068_PLT-NETJETS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2328
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_2328
+   no interface HundredGigE0/7/0/40.2328
+   interface Hu0/5/0/40.2328
+  exit
+no interface HundredGigE0/7/0/40.2328 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2353 <<<
+interface Hu0/5/0/40.2353 l2transport
+ description :#IXS.25.61224_PLT-WERFEN_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2353
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_2353
+   no interface HundredGigE0/7/0/40.2353
+   interface Hu0/5/0/40.2353
+  exit
+no interface HundredGigE0/7/0/40.2353 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2356 <<<
+interface Hu0/5/0/40.2356 l2transport
+ description :#IXS.25.61225_PLT-WERFEN_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2356
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_2356
+   no interface HundredGigE0/7/0/40.2356
+   interface Hu0/5/0/40.2356
+  exit
+no interface HundredGigE0/7/0/40.2356 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2377 <<<
+interface Hu0/5/0/40.2377 l2transport
+ description :#IXS.26.7067_PLT-NETJETS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2377
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_2377
+   no interface HundredGigE0/7/0/40.2377
+   interface Hu0/5/0/40.2377
+  exit
+no interface HundredGigE0/7/0/40.2377 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_2776 <<<
+interface Hu0/5/0/40.2776 l2transport
+ description :#IXS.24.48638_PLT-ICNF_BE_8/8Mbps
+ encapsulation dot1q 206 second-dot1q 2776
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_2776
+   no interface TenGigE0/0/0/10.2776
+   interface Hu0/5/0/40.2776
+  exit
+no interface TenGigE0/0/0/10.2776 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_7118 <<<
+interface Hu0/5/0/40.7118 l2transport
+ description 951004611#IXS.17.54352_PLT-HPA_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1713
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_7118
+   no interface TenGigE0/0/0/8.7118
+   interface Hu0/5/0/40.7118
+  exit
+no interface TenGigE0/0/0/8.7118 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v713 <<<
+interface Hu0/5/0/40.713 l2transport
+ description 0#IXS.16.14843_PLT-HIPOGEST_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 713
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v713
+   no interface TenGigE0/0/0/3.713
+   interface Hu0/5/0/40.713
+  exit
+no interface TenGigE0/0/0/3.713 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v723 <<<
+interface Hu0/5/0/40.723 l2transport
+ description 0#IXS.10.167661_PLT-CAMARA-SOLICITADORES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 723
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v723
+   no interface TenGigE0/0/0/3.723
+   interface Hu0/5/0/40.723
+  exit
+no interface TenGigE0/0/0/3.723 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v729 <<<
+interface Hu0/5/0/40.729 l2transport
+ description 0#IXS.12.32914_PLT-FFMS_FE_700/700Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 729
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_700Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v729
+   no interface TenGigE0/0/0/3.729
+   interface Hu0/5/0/40.729
+  exit
+no interface TenGigE0/0/0/3.729 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v731 <<<
+interface Hu0/5/0/40.731 l2transport
+ description 0#IXS.0.0_PLT-CCAgricola-VOIP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 731
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v731
+   no interface TenGigE0/0/0/3.731
+   interface Hu0/5/0/40.731
+  exit
+no interface TenGigE0/0/0/3.731 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v735 <<<
+interface Hu0/5/0/40.735 l2transport
+ description 0#IXS.10.165807_PLT-VORTAL-PRD_FE_1000/1000Mbps T:06
+ encapsulation dot1q 206 second-dot1q 735
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v735
+   no interface TenGigE0/0/0/3.735
+   interface Hu0/5/0/40.735
+  exit
+no interface TenGigE0/0/0/3.735 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1088 <<<
+interface Hu0/5/0/40.1088 l2transport
+ description :#IXS.24.60851_PLT-VILAGALE_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1088
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1088
+   no interface TenGigE0/0/0/10.1088
+   interface Hu0/5/0/40.1088
+  exit
+no interface TenGigE0/0/0/10.1088 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1199 <<<
+interface Hu0/5/0/40.1199 l2transport
+ description 0#IXS.11.258096_PLT-CIFIAL_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1199
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1199
+   no interface TenGigE0/0/0/3.1199
+   interface Hu0/5/0/40.1199
+  exit
+no interface TenGigE0/0/0/3.1199 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1291 <<<
+interface Hu0/5/0/40.1291 l2transport
+ description 0#IXS0.0_PLT-echiron__2/2Mbps T
+ encapsulation dot1q 206 second-dot1q 1291
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1291
+   no interface TenGigE0/0/0/3.1291
+   interface Hu0/5/0/40.1291
+  exit
+no interface TenGigE0/0/0/3.1291 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1299 <<<
+interface Hu0/5/0/40.1299 l2transport
+ description :#IXS.23.33613_PLT-FUNDACAO-CHAMPALIMAUD_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1299
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1299
+   no interface TenGigE0/0/0/10.1299
+   interface Hu0/5/0/40.1299
+  exit
+no interface TenGigE0/0/0/10.1299 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1301 <<<
+interface Hu0/5/0/40.1301 l2transport
+ description :#IXS.24.56306_PLT-RANGEL_MCLIENTE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1301
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1301
+   no interface TenGigE0/0/0/10.1301
+   interface Hu0/5/0/40.1301
+  exit
+no interface TenGigE0/0/0/10.1301 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1307 <<<
+interface Hu0/5/0/40.1307 l2transport
+ description 0#IXS0.0_PLT-bbvacorptv__1/1Mbps T
+ encapsulation dot1q 206 second-dot1q 1307
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1307
+   no interface TenGigE0/0/0/3.1307
+   interface Hu0/5/0/40.1307
+  exit
+no interface TenGigE0/0/0/3.1307 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1309 <<<
+interface Hu0/5/0/40.1309 l2transport
+ description 0#IXS.0.0_PLT-adecco__6/6Mbps
+ encapsulation dot1q 206 second-dot1q 1309
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_6Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1309
+   no interface TenGigE0/0/0/3.1309
+   interface Hu0/5/0/40.1309
+  exit
+no interface TenGigE0/0/0/3.1309 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1319 <<<
+interface Hu0/5/0/40.1319 l2transport
+ description 0#IXS.0.0_PLT-galp-entigere__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1319
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1319
+   no interface TenGigE0/0/0/3.1319
+   interface Hu0/5/0/40.1319
+  exit
+no interface TenGigE0/0/0/3.1319 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1321 <<<
+interface Hu0/5/0/40.1321 l2transport
+ description 0#IXS.0.0_PLT-PAs-VOIP-BE__8/8Mbps
+ encapsulation dot1q 206 second-dot1q 1321
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1321
+   no interface TenGigE0/0/0/3.1321
+   interface Hu0/5/0/40.1321
+  exit
+no interface TenGigE0/0/0/3.1321 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1327 <<<
+interface Hu0/5/0/40.1327 l2transport
+ description 0#IXS.0.0_PLT-AVIBOM_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1327
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1327
+   no interface TenGigE0/0/0/3.1327
+   interface Hu0/5/0/40.1327
+  exit
+no interface TenGigE0/0/0/3.1327 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1331 <<<
+interface Hu0/5/0/40.1331 l2transport
+ description 0#IXS.0.0_PLT-hipogest-hertz__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1331
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1331
+   no interface TenGigE0/0/0/3.1331
+   interface Hu0/5/0/40.1331
+  exit
+no interface TenGigE0/0/0/3.1331 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1335 <<<
+interface Hu0/5/0/40.1335 l2transport
+ description 0#IXS.10.167662_PLT-CAMARA-SOLICITADORES_BE_200/200mbps
+ encapsulation dot1q 206 second-dot1q 1335
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1335
+   no interface TenGigE0/0/0/3.1335
+   interface Hu0/5/0/40.1335
+  exit
+no interface TenGigE0/0/0/3.1335 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1339 <<<
+interface Hu0/5/0/40.1339 l2transport
+ description 0#IXS.0.0_PLT-IDC-PRT6SW01a-Lactogal-be_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1339
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1339
+   no interface TenGigE0/0/0/3.1339
+   interface Hu0/5/0/40.1339
+  exit
+no interface TenGigE0/0/0/3.1339 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1341 <<<
+interface Hu0/5/0/40.1341 l2transport
+ description 0#IXS.0.0_PLT-precision_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1341
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1341
+   no interface TenGigE0/0/0/3.1341
+   interface Hu0/5/0/40.1341
+  exit
+no interface TenGigE0/0/0/3.1341 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1343 <<<
+interface Hu0/5/0/40.1343 l2transport
+ description 0#IXS.0.0_PLT-e-abms-priv__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1343
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1343
+   no interface TenGigE0/0/0/3.1343
+   interface Hu0/5/0/40.1343
+  exit
+no interface TenGigE0/0/0/3.1343 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1345 <<<
+interface Hu0/5/0/40.1345 l2transport
+ description 0#IXS10.192408_PLT-GRUPOPESTANA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1345
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1345
+   no interface TenGigE0/0/0/3.1345
+   interface Hu0/5/0/40.1345
+  exit
+no interface TenGigE0/0/0/3.1345 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1347 <<<
+interface Hu0/5/0/40.1347 l2transport
+ description 0#IXS.0.0_PLT-auchansyn__500/500Mbps
+ encapsulation dot1q 206 second-dot1q 1347
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1347
+   no interface TenGigE0/0/0/3.1347
+   interface Hu0/5/0/40.1347
+  exit
+no interface TenGigE0/0/0/3.1347 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1349 <<<
+interface Hu0/5/0/40.1349 l2transport
+ description 0#IXS.0.0_PLT-EXICTOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1349
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1349
+   no interface TenGigE0/0/0/3.1349
+   interface Hu0/5/0/40.1349
+  exit
+no interface TenGigE0/0/0/3.1349 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1351 <<<
+interface Hu0/5/0/40.1351 l2transport
+ description 0#IXS.18.31455_PLT-ESCOLAS-CAMBRIDGE_BE_250/250Mbps
+ encapsulation dot1q 206 second-dot1q 1351
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_250Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1351
+   no interface TenGigE0/0/0/3.1351
+   interface Hu0/5/0/40.1351
+  exit
+no interface TenGigE0/0/0/3.1351 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1357 <<<
+interface Hu0/5/0/40.1357 l2transport
+ description :#IXS.11.212873_PLT-FUNDACAO-CHAMPALIMAUD_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1357
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1357
+   no interface TenGigE0/0/0/3.1357
+   interface Hu0/5/0/40.1357
+  exit
+no interface TenGigE0/0/0/3.1357 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1360 <<<
+interface Hu0/5/0/40.1360 l2transport
+ description 0#IXS.0.0_PLT-FFMS_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1360
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1360
+   no interface TenGigE0/0/0/3.1360
+   interface Hu0/5/0/40.1360
+  exit
+no interface TenGigE0/0/0/3.1360 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1363 <<<
+interface Hu0/5/0/40.1363 l2transport
+ description 0#IXS.0.0_PLT-vortalNW_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1363
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1363
+   no interface TenGigE0/0/0/3.1363
+   interface Hu0/5/0/40.1363
+  exit
+no interface TenGigE0/0/0/3.1363 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1371 <<<
+interface Hu0/5/0/40.1371 l2transport
+ description 0#IXS.0.0_PLT-PROMOSOFT-MC-BBIP__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1371
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1371
+   no interface TenGigE0/0/0/3.1371
+   interface Hu0/5/0/40.1371
+  exit
+no interface TenGigE0/0/0/3.1371 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1373 <<<
+interface Hu0/5/0/40.1373 l2transport
+ description 0#IXS.11.202999_PLT-CAMARA-SOLICITADORES_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1373
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1373
+   no interface TenGigE0/0/0/3.1373
+   interface Hu0/5/0/40.1373
+  exit
+no interface TenGigE0/0/0/3.1373 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1375 <<<
+interface Hu0/5/0/40.1375 l2transport
+ description 0#IXS.0.0_PLT-ferconsult_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1375
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1375
+   no interface TenGigE0/0/0/3.1375
+   interface Hu0/5/0/40.1375
+  exit
+no interface TenGigE0/0/0/3.1375 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1377 <<<
+interface Hu0/5/0/40.1377 l2transport
+ description 0#IXS.0.0_PLT-ONEY-BBIP__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1377
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1377
+   no interface TenGigE0/0/0/3.1377
+   interface Hu0/5/0/40.1377
+  exit
+no interface TenGigE0/0/0/3.1377 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1379 <<<
+interface Hu0/5/0/40.1379 l2transport
+ description 0#IXS.0.0_PLT-PROMOSOFT-BBIP__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1379
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1379
+   no interface TenGigE0/0/0/3.1379
+   interface Hu0/5/0/40.1379
+  exit
+no interface TenGigE0/0/0/3.1379 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1381 <<<
+interface Hu0/5/0/40.1381 l2transport
+ description 0#IXS.0.0_PLT-GJM-Hussell-BBIP__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1381
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1381
+   no interface TenGigE0/0/0/3.1381
+   interface Hu0/5/0/40.1381
+  exit
+no interface TenGigE0/0/0/3.1381 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1385 <<<
+interface Hu0/5/0/40.1385 l2transport
+ description 0#IXS.0.0_PLT-AUCHAN-ONEY__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1385
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1385
+   no interface TenGigE0/0/0/3.1385
+   interface Hu0/5/0/40.1385
+  exit
+no interface TenGigE0/0/0/3.1385 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1389 <<<
+interface Hu0/5/0/40.1389 l2transport
+ description 0#IXS.11.264817_PLT-RNE_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1389
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1389
+   no interface TenGigE0/0/0/3.1389
+   interface Hu0/5/0/40.1389
+  exit
+no interface TenGigE0/0/0/3.1389 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1392 <<<
+interface Hu0/5/0/40.1392 l2transport
+ description 0#IXS.0.0_PLT-FILINTO_BE_5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1392
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1392
+   no interface TenGigE0/0/0/3.1392
+   interface Hu0/5/0/40.1392
+  exit
+no interface TenGigE0/0/0/3.1392 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1394 <<<
+interface Hu0/5/0/40.1394 l2transport
+ description 0#IXS.0.0_PLT-Oney-AIDC-Sibs__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1394
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1394
+   no interface TenGigE0/0/0/3.1394
+   interface Hu0/5/0/40.1394
+  exit
+no interface TenGigE0/0/0/3.1394 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1396 <<<
+interface Hu0/5/0/40.1396 l2transport
+ description 0#IXS.0.0_PLT-Redware-AIDC-CTT__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1396
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1396
+   no interface TenGigE0/0/0/3.1396
+   interface Hu0/5/0/40.1396
+  exit
+no interface TenGigE0/0/0/3.1396 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1398 <<<
+interface Hu0/5/0/40.1398 l2transport
+ description 0#IXS.0.0_PLT-SLBenfica-AIDC__20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1398
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1398
+   no interface TenGigE0/0/0/3.1398
+   interface Hu0/5/0/40.1398
+  exit
+no interface TenGigE0/0/0/3.1398 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1400 <<<
+interface Hu0/5/0/40.1400 l2transport
+ description 0#IXS.0.0_PLT-ECHIRON__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1400
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1400
+   no interface TenGigE0/0/0/3.1400
+   interface Hu0/5/0/40.1400
+  exit
+no interface TenGigE0/0/0/3.1400 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1403 <<<
+interface Hu0/5/0/40.1403 l2transport
+ description :#IXS.23.37810_PLT-SIRESP-PRD_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1403
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1403
+   no interface TenGigE0/0/0/10.1403
+   interface Hu0/5/0/40.1403
+  exit
+no interface TenGigE0/0/0/10.1403 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1407 <<<
+interface Hu0/5/0/40.1407 l2transport
+ description 0#IXS.0.0_PLT-IPSERVE_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1407
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1407
+   no interface TenGigE0/0/0/3.1407
+   interface Hu0/5/0/40.1407
+  exit
+no interface TenGigE0/0/0/3.1407 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1412 <<<
+interface Hu0/5/0/40.1412 l2transport
+ description :#IXS.23.65709_PLT-RENAULT_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1412
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1412
+   no interface TenGigE0/0/0/10.1412
+   interface Hu0/5/0/40.1412
+  exit
+no interface TenGigE0/0/0/10.1412 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1419 <<<
+interface Hu0/5/0/40.1419 l2transport
+ description :#IXS.12.5199_PLT-UNICER_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1419
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1419
+   no interface TenGigE0/0/0/3.1419
+   interface Hu0/5/0/40.1419
+  exit
+no interface TenGigE0/0/0/3.1419 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1422 <<<
+interface Hu0/5/0/40.1422 l2transport
+ description :#IXS.23.77844_PLT-EDP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1422
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1422
+   no interface TenGigE0/0/0/10.1422
+   interface Hu0/5/0/40.1422
+  exit
+no interface TenGigE0/0/0/10.1422 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1425 <<<
+interface Hu0/5/0/40.1425 l2transport
+ description 0#IXS.12.5200_PLT-UNICER-PIC_BE_2000/2000Mbps
+ encapsulation dot1q 206 second-dot1q 1425
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1425
+   no interface TenGigE0/0/0/3.1425
+   interface Hu0/5/0/40.1425
+  exit
+no interface TenGigE0/0/0/3.1425 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1431 <<<
+interface Hu0/5/0/40.1431 l2transport
+ description 0#IXS.12.5201_PLT-UNICER-RPL_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1431
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1431
+   no interface TenGigE0/0/0/3.1431
+   interface Hu0/5/0/40.1431
+  exit
+no interface TenGigE0/0/0/3.1431 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1433 <<<
+interface Hu0/5/0/40.1433 l2transport
+ description 0#IXS.0.0_PLT-SPC_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1433
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1433
+   no interface TenGigE0/0/0/3.1433
+   interface Hu0/5/0/40.1433
+  exit
+no interface TenGigE0/0/0/3.1433 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1435 <<<
+interface Hu0/5/0/40.1435 l2transport
+ description 0#IXS.0.0_PLT-NMC_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1435
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1435
+   no interface TenGigE0/0/0/3.1435
+   interface Hu0/5/0/40.1435
+  exit
+no interface TenGigE0/0/0/3.1435 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1439 <<<
+interface Hu0/5/0/40.1439 l2transport
+ description 0#IXS.0.0_PLT-EDIFER_FE_3/3Mbps
+ encapsulation dot1q 206 second-dot1q 1439
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1439
+   no interface TenGigE0/0/0/3.1439
+   interface Hu0/5/0/40.1439
+  exit
+no interface TenGigE0/0/0/3.1439 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1441 <<<
+interface Hu0/5/0/40.1441 l2transport
+ description 0#IXS.0.0_PLT-CNF_FE_3/3Mbps
+ encapsulation dot1q 206 second-dot1q 1441
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1441
+   no interface TenGigE0/0/0/3.1441
+   interface Hu0/5/0/40.1441
+  exit
+no interface TenGigE0/0/0/3.1441 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1445 <<<
+interface Hu0/5/0/40.1445 l2transport
+ description 0#IXS.0.0_PLT-IPDJ_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1445
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1445
+   no interface TenGigE0/0/0/3.1445
+   interface Hu0/5/0/40.1445
+  exit
+no interface TenGigE0/0/0/3.1445 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1449 <<<
+interface Hu0/5/0/40.1449 l2transport
+ description 0#IXS.12.18236_PLT-ZAGOPE_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1449
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1449
+   no interface TenGigE0/0/0/3.1449
+   interface Hu0/5/0/40.1449
+  exit
+no interface TenGigE0/0/0/3.1449 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1451 <<<
+interface Hu0/5/0/40.1451 l2transport
+ description 0#IXS.12.18238_PLT-ZAGOPE_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1451
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1451
+   no interface TenGigE0/0/0/3.1451
+   interface Hu0/5/0/40.1451
+  exit
+no interface TenGigE0/0/0/3.1451 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1453 <<<
+interface Hu0/5/0/40.1453 l2transport
+ description 0#IXS.0.0_PLT-SPC_FE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1453
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1453
+   no interface TenGigE0/0/0/3.1453
+   interface Hu0/5/0/40.1453
+  exit
+no interface TenGigE0/0/0/3.1453 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1455 <<<
+interface Hu0/5/0/40.1455 l2transport
+ description 0#IXS.0.0_PLT-CCAM_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1455
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1455
+   no interface TenGigE0/0/0/3.1455
+   interface Hu0/5/0/40.1455
+  exit
+no interface TenGigE0/0/0/3.1455 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1457 <<<
+interface Hu0/5/0/40.1457 l2transport
+ description 0#IXS0.0_PLT-CCAMA_BE_4/4Mbps T
+ encapsulation dot1q 206 second-dot1q 1457
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1457
+   no interface TenGigE0/0/0/3.1457
+   interface Hu0/5/0/40.1457
+  exit
+no interface TenGigE0/0/0/3.1457 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1460 <<<
+interface Hu0/5/0/40.1460 l2transport
+ description 0#IXS0.0_PLT-ZagopeDC_BE_40/40Mbps T
+ encapsulation dot1q 206 second-dot1q 1460
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1460
+   no interface TenGigE0/0/0/3.1460
+   interface Hu0/5/0/40.1460
+  exit
+no interface TenGigE0/0/0/3.1460 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1465 <<<
+interface Hu0/5/0/40.1465 l2transport
+ description 0#IXS0.0_PLT-fundacaofms_BE_2/2Mbps T
+ encapsulation dot1q 206 second-dot1q 1465
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1465
+   no interface TenGigE0/0/0/3.1465
+   interface Hu0/5/0/40.1465
+  exit
+no interface TenGigE0/0/0/3.1465 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1469 <<<
+interface Hu0/5/0/40.1469 l2transport
+ description IXS.12.20877_PLT-WALKCLINICS_BE_30/30mbps
+ encapsulation dot1q 206 second-dot1q 1469
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1469
+   no interface TenGigE0/0/0/3.1469
+   interface Hu0/5/0/40.1469
+  exit
+no interface TenGigE0/0/0/3.1469 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1473 <<<
+interface Hu0/5/0/40.1473 l2transport
+ description IXS.12.32909_PLT-FFMS_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 1473
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1473
+   no interface TenGigE0/0/0/3.1473
+   interface Hu0/5/0/40.1473
+  exit
+no interface TenGigE0/0/0/3.1473 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1475 <<<
+interface Hu0/5/0/40.1475 l2transport
+ description :#IXS.24.24150_PLT-GALP-SDWAN_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1475
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1475
+   no interface TenGigE0/0/0/10.1475
+   interface Hu0/5/0/40.1475
+  exit
+no interface TenGigE0/0/0/10.1475 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1482 <<<
+interface Hu0/5/0/40.1482 l2transport
+ description 0#IXS0.0_PLT-benficasibs__1/1Mbps T
+ encapsulation dot1q 206 second-dot1q 1482
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1482
+   no interface TenGigE0/0/0/3.1482
+   interface Hu0/5/0/40.1482
+  exit
+no interface TenGigE0/0/0/3.1482 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1485 <<<
+interface Hu0/5/0/40.1485 l2transport
+ description IXS.13.1264_PLT-BCPSMSGLOBALCHANNEL_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1485
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1485
+   no interface TenGigE0/0/0/3.1485
+   interface Hu0/5/0/40.1485
+  exit
+no interface TenGigE0/0/0/3.1485 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1489 <<<
+interface Hu0/5/0/40.1489 l2transport
+ description :#PSE-FE01_FE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1489
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1489
+   no interface TenGigE0/0/0/10.1489
+   interface Hu0/5/0/40.1489
+  exit
+no interface TenGigE0/0/0/10.1489 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1495 <<<
+interface Hu0/5/0/40.1495 l2transport
+ description 0#IXS0.0_PLT-gpestana_prt6_FE_200/200Mbps T
+ encapsulation dot1q 206 second-dot1q 1495
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1495
+   no interface TenGigE0/0/0/3.1495
+   interface Hu0/5/0/40.1495
+  exit
+no interface TenGigE0/0/0/3.1495 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1497 <<<
+interface Hu0/5/0/40.1497 l2transport
+ description 0#IXS0.0_PLT-gpestana_prt6_FE_30/30Mbps T
+ encapsulation dot1q 206 second-dot1q 1497
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1497
+   no interface TenGigE0/0/0/3.1497
+   interface Hu0/5/0/40.1497
+  exit
+no interface TenGigE0/0/0/3.1497 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1499 <<<
+interface Hu0/5/0/40.1499 l2transport
+ description 0#IXS0.0_PLT-zagope_BE_30/30Mbps T
+ encapsulation dot1q 206 second-dot1q 1499
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1499
+   no interface TenGigE0/0/0/3.1499
+   interface Hu0/5/0/40.1499
+  exit
+no interface TenGigE0/0/0/3.1499 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1501 <<<
+interface Hu0/5/0/40.1501 l2transport
+ description IXS.13.1262_PLT-BCPSMSGLOBALCHANNEL_FE_10/10mbps T:06
+ encapsulation dot1q 206 second-dot1q 1501
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1501
+   no interface TenGigE0/0/0/3.1501
+   interface Hu0/5/0/40.1501
+  exit
+no interface TenGigE0/0/0/3.1501 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1504 <<<
+interface Hu0/5/0/40.1504 l2transport
+ description IXS.19.10811_PLT-CMSINTRA_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1504
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1504
+   no interface TenGigE0/0/0/3.1504
+   interface Hu0/5/0/40.1504
+  exit
+no interface TenGigE0/0/0/3.1504 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1509 <<<
+interface Hu0/5/0/40.1509 l2transport
+ description 0#IXS.12.55938_PLT-CCAMM_BE_2/2Mbps T
+ encapsulation dot1q 206 second-dot1q 1509
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1509
+   no interface TenGigE0/0/0/3.1509
+   interface Hu0/5/0/40.1509
+  exit
+no interface TenGigE0/0/0/3.1509 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1511 <<<
+interface Hu0/5/0/40.1511 l2transport
+ description 0#IXS.19.31660_PLT-SOGRAPE_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 1511
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1511
+   no interface TenGigE0/0/0/3.1511
+   interface Hu0/5/0/40.1511
+  exit
+no interface TenGigE0/0/0/3.1511 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1514 <<<
+interface Hu0/5/0/40.1514 l2transport
+ description IXS.13.11583_PLT-Grupo-Pestana_BE_4/4Mbps T
+ encapsulation dot1q 206 second-dot1q 1514
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1514
+   no interface TenGigE0/0/0/3.1514
+   interface Hu0/5/0/40.1514
+  exit
+no interface TenGigE0/0/0/3.1514 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1516 <<<
+interface Hu0/5/0/40.1516 l2transport
+ description IXS.13.8614_PLT-Grupo-Pestana_BE_10/10mbps T
+ encapsulation dot1q 206 second-dot1q 1516
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1516
+   no interface TenGigE0/0/0/3.1516
+   interface Hu0/5/0/40.1516
+  exit
+no interface TenGigE0/0/0/3.1516 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1518 <<<
+interface Hu0/5/0/40.1518 l2transport
+ description 0#IXS.13.14044_PLT-UNICER-PIC_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1518
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1518
+   no interface TenGigE0/0/0/3.1518
+   interface Hu0/5/0/40.1518
+  exit
+no interface TenGigE0/0/0/3.1518 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1520 <<<
+interface Hu0/5/0/40.1520 l2transport
+ description IXS.13.6810_PLT-ADVITA_FE_20mbps-TELEPAC T:08
+ encapsulation dot1q 206 second-dot1q 1520
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1520
+   no interface TenGigE0/0/0/3.1520
+   interface Hu0/5/0/40.1520
+  exit
+no interface TenGigE0/0/0/3.1520 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1523 <<<
+interface Hu0/5/0/40.1523 l2transport
+ description IXS.13.15258_PLT-BBIC-Interl-PLT-Internas_VPN_6/6mbps T
+ encapsulation dot1q 206 second-dot1q 1523
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_6Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1523
+   no interface TenGigE0/0/0/3.1523
+   interface Hu0/5/0/40.1523
+  exit
+no interface TenGigE0/0/0/3.1523 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1528 <<<
+interface Hu0/5/0/40.1528 l2transport
+ description IXS.13.12648_GALP-IBERICA_VPN_10mbps
+ encapsulation dot1q 206 second-dot1q 1528
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1528
+   no interface TenGigE0/0/0/3.1528
+   interface Hu0/5/0/40.1528
+  exit
+no interface TenGigE0/0/0/3.1528 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1531 <<<
+interface Hu0/5/0/40.1531 l2transport
+ description 0#IXS0.0_PLT-GALP-galpedificios__120/120Mbps T
+ encapsulation dot1q 206 second-dot1q 1531
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_120Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1531
+   no interface TenGigE0/0/0/3.1531
+   interface Hu0/5/0/40.1531
+  exit
+no interface TenGigE0/0/0/3.1531 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1533 <<<
+interface Hu0/5/0/40.1533 l2transport
+ description IXS.12.56558_PLT-CAMARA-SOLICITADORES_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1533
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1533
+   no interface TenGigE0/0/0/3.1533
+   interface Hu0/5/0/40.1533
+  exit
+no interface TenGigE0/0/0/3.1533 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1540 <<<
+interface Hu0/5/0/40.1540 l2transport
+ description 0#IXS.13.15254_PLT-NMC_FE_10/10Mbps T
+ encapsulation dot1q 206 second-dot1q 1540
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1540
+   no interface TenGigE0/0/0/3.1540
+   interface Hu0/5/0/40.1540
+  exit
+no interface TenGigE0/0/0/3.1540 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1547 <<<
+interface Hu0/5/0/40.1547 l2transport
+ description IXS.13.48003_PLT-LOTACOR-MC__10/10Mbps T
+ encapsulation dot1q 206 second-dot1q 1547
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1547
+   no interface TenGigE0/0/0/3.1547
+   interface Hu0/5/0/40.1547
+  exit
+no interface TenGigE0/0/0/3.1547 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1551 <<<
+interface Hu0/5/0/40.1551 l2transport
+ description IXS.12.9443_PLT-HUSSEL-RECHEIO-CASH-CARRY_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1551
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1551
+   no interface TenGigE0/0/0/3.1551
+   interface Hu0/5/0/40.1551
+  exit
+no interface TenGigE0/0/0/3.1551 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1553 <<<
+interface Hu0/5/0/40.1553 l2transport
+ description IXS.13.7606_PLT-CLEANPIPES-BCP-REPORTS_BE_20/20Mbps T
+ encapsulation dot1q 206 second-dot1q 1553
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1553
+   no interface TenGigE0/0/0/3.1553
+   interface Hu0/5/0/40.1553
+  exit
+no interface TenGigE0/0/0/3.1553 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1555 <<<
+interface Hu0/5/0/40.1555 l2transport
+ description IXS.14.12694_BARCLAYS-Multicliente__10/10Mbps T~
+ encapsulation dot1q 206 second-dot1q 1555
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1555
+   no interface TenGigE0/0/0/3.1555
+   interface Hu0/5/0/40.1555
+  exit
+no interface TenGigE0/0/0/3.1555 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1560 <<<
+interface Hu0/5/0/40.1560 l2transport
+ description 0#IXS0.13.22844_PLT-GALP__10/10Mbps T
+ encapsulation dot1q 206 second-dot1q 1560
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1560
+   no interface TenGigE0/0/0/3.1560
+   interface Hu0/5/0/40.1560
+  exit
+no interface TenGigE0/0/0/3.1560 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1562 <<<
+interface Hu0/5/0/40.1562 l2transport
+ description IXS.13.35644_PLT-ADENE-PRD_BE_100/100Mbps T
+ encapsulation dot1q 206 second-dot1q 1562
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1562
+   no interface TenGigE0/0/0/3.1562
+   interface Hu0/5/0/40.1562
+  exit
+no interface TenGigE0/0/0/3.1562 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1564 <<<
+interface Hu0/5/0/40.1564 l2transport
+ description IXS.10.156284_PLT-ADENE-PRD_FE_100/100Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1564
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1564
+   no interface TenGigE0/0/0/3.1564
+   interface Hu0/5/0/40.1564
+  exit
+no interface TenGigE0/0/0/3.1564 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1566 <<<
+interface Hu0/5/0/40.1566 l2transport
+ description IXS.13.14597_PLT-CCAM-CENTRAL_FE_50/50mbps T:06
+ encapsulation dot1q 206 second-dot1q 1566
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1566
+   no interface TenGigE0/0/0/3.1566
+   interface Hu0/5/0/40.1566
+  exit
+no interface TenGigE0/0/0/3.1566 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1570 <<<
+interface Hu0/5/0/40.1570 l2transport
+ description 0#IXS0.0_PLT-WEDO_FE_12/12Mbps T
+ encapsulation dot1q 206 second-dot1q 1570
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1570
+   no interface TenGigE0/0/0/3.1570
+   interface Hu0/5/0/40.1570
+  exit
+no interface TenGigE0/0/0/3.1570 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1578 <<<
+interface Hu0/5/0/40.1578 l2transport
+ description IXS.13.41156_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1578
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1578
+   no interface TenGigE0/0/0/3.1578
+   interface Hu0/5/0/40.1578
+  exit
+no interface TenGigE0/0/0/3.1578 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1580 <<<
+interface Hu0/5/0/40.1580 l2transport
+ description IXS.13.41173_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1580
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1580
+   no interface TenGigE0/0/0/3.1580
+   interface Hu0/5/0/40.1580
+  exit
+no interface TenGigE0/0/0/3.1580 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1582 <<<
+interface Hu0/5/0/40.1582 l2transport
+ description IXS.13.41819_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1582
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1582
+   no interface TenGigE0/0/0/3.1582
+   interface Hu0/5/0/40.1582
+  exit
+no interface TenGigE0/0/0/3.1582 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1584 <<<
+interface Hu0/5/0/40.1584 l2transport
+ description IXS.13.43896_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1584
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1584
+   no interface TenGigE0/0/0/3.1584
+   interface Hu0/5/0/40.1584
+  exit
+no interface TenGigE0/0/0/3.1584 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1586 <<<
+interface Hu0/5/0/40.1586 l2transport
+ description IXS.13.43327_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1586
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1586
+   no interface TenGigE0/0/0/3.1586
+   interface Hu0/5/0/40.1586
+  exit
+no interface TenGigE0/0/0/3.1586 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1588 <<<
+interface Hu0/5/0/40.1588 l2transport
+ description IXS.13.43259_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1588
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1588
+   no interface TenGigE0/0/0/3.1588
+   interface Hu0/5/0/40.1588
+  exit
+no interface TenGigE0/0/0/3.1588 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1590 <<<
+interface Hu0/5/0/40.1590 l2transport
+ description IXS.13.45046_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1590
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1590
+   no interface TenGigE0/0/0/3.1590
+   interface Hu0/5/0/40.1590
+  exit
+no interface TenGigE0/0/0/3.1590 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1592 <<<
+interface Hu0/5/0/40.1592 l2transport
+ description IXS.13.45128_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1592
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1592
+   no interface TenGigE0/0/0/3.1592
+   interface Hu0/5/0/40.1592
+  exit
+no interface TenGigE0/0/0/3.1592 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1594 <<<
+interface Hu0/5/0/40.1594 l2transport
+ description IXS.13.48734_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1594
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1594
+   no interface TenGigE0/0/0/3.1594
+   interface Hu0/5/0/40.1594
+  exit
+no interface TenGigE0/0/0/3.1594 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1598 <<<
+interface Hu0/5/0/40.1598 l2transport
+ description IXS.10.170877_PAcores-Multicliente__4/4Mbps T
+ encapsulation dot1q 206 second-dot1q 1598
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1598
+   no interface TenGigE0/0/0/3.1598
+   interface Hu0/5/0/40.1598
+  exit
+no interface TenGigE0/0/0/3.1598 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1600 <<<
+interface Hu0/5/0/40.1600 l2transport
+ description IXS.14.7945_CASINO-ESTORIL_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1600
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1600
+   no interface TenGigE0/0/0/3.1600
+   interface Hu0/5/0/40.1600
+  exit
+no interface TenGigE0/0/0/3.1600 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1615 <<<
+interface Hu0/5/0/40.1615 l2transport
+ description IXS.14.6755_PLT-sibsxotsial-Multicliente__1/1Mbps T
+ encapsulation dot1q 206 second-dot1q 1615
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1615
+   no interface TenGigE0/0/0/3.1615
+   interface Hu0/5/0/40.1615
+  exit
+no interface TenGigE0/0/0/3.1615 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1617 <<<
+interface Hu0/5/0/40.1617 l2transport
+ description IXS.20.6162_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1617
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1617
+   no interface TenGigE0/0/0/3.1617
+   interface Hu0/5/0/40.1617
+  exit
+no interface TenGigE0/0/0/3.1617 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1624 <<<
+interface Hu0/5/0/40.1624 l2transport
+ description IXS.11.213107_PLT-CIN_FE_10/10mbps T:06
+ encapsulation dot1q 206 second-dot1q 1624
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1624
+   no interface TenGigE0/0/0/3.1624
+   interface Hu0/5/0/40.1624
+  exit
+no interface TenGigE0/0/0/3.1624 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1626 <<<
+interface Hu0/5/0/40.1626 l2transport
+ description IXS.14.8280_PLT-CCAM-CENTRAL_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1626
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1626
+   no interface TenGigE0/0/0/3.1626
+   interface Hu0/5/0/40.1626
+  exit
+no interface TenGigE0/0/0/3.1626 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1628 <<<
+interface Hu0/5/0/40.1628 l2transport
+ description IXS.13.49882_PLT-CIFIAL_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1628
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1628
+   no interface TenGigE0/0/0/3.1628
+   interface Hu0/5/0/40.1628
+  exit
+no interface TenGigE0/0/0/3.1628 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1633 <<<
+interface Hu0/5/0/40.1633 l2transport
+ description :#IXS.23.58195_PLT-EDP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1633
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1633
+   no interface TenGigE0/0/0/10.1633
+   interface Hu0/5/0/40.1633
+  exit
+no interface TenGigE0/0/0/10.1633 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1635 <<<
+interface Hu0/5/0/40.1635 l2transport
+ description IXS.17.84228_CA-SRV_EXT-GCHANNEL-BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1635
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1635
+   no interface TenGigE0/0/0/3.1635
+   interface Hu0/5/0/40.1635
+  exit
+no interface TenGigE0/0/0/3.1635 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1656 <<<
+interface Hu0/5/0/40.1656 l2transport
+ description 0#IX.S10.169603_PLT-AMORIM-NSO_BE_10/10Mbps T
+ encapsulation dot1q 206 second-dot1q 1656
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1656
+   no interface TenGigE0/0/0/3.1656
+   interface Hu0/5/0/40.1656
+  exit
+no interface TenGigE0/0/0/3.1656 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1661 <<<
+interface Hu0/5/0/40.1661 l2transport
+ description :#IXS.10.156212_PLT-INTERMARCHE_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1661
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1661
+   no interface TenGigE0/0/0/10.1661
+   interface Hu0/5/0/40.1661
+  exit
+no interface TenGigE0/0/0/10.1661 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1666 <<<
+interface Hu0/5/0/40.1666 l2transport
+ description :#IXS.00.0000_PLT-FUNDACAO-CHAMPALIMAUD_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1666
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1666
+   no interface TenGigE0/0/0/10.1666
+   interface Hu0/5/0/40.1666
+  exit
+no interface TenGigE0/0/0/10.1666 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1670 <<<
+interface Hu0/5/0/40.1670 l2transport
+ description :#IXS.25.5333_PLT-INFOSISTEMA2_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1670
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1670
+   no interface TenGigE0/0/0/10.1670
+   interface Hu0/5/0/40.1670
+  exit
+no interface TenGigE0/0/0/10.1670 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1686 <<<
+interface Hu0/5/0/40.1686 l2transport
+ description 0#IXS.15.53920_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 210 second-dot1q 1686
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1686
+   no interface TenGigE0/0/0/8.1686
+   interface Hu0/5/0/40.1686
+  exit
+no interface TenGigE0/0/0/8.1686 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1702 <<<
+interface Hu0/5/0/40.1702 l2transport
+ description :#IXS.23.18776_PLT-LUSA_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1702
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1702
+   no interface TenGigE0/0/0/10.1702
+   interface Hu0/5/0/40.1702
+  exit
+no interface TenGigE0/0/0/10.1702 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1721 <<<
+interface Hu0/5/0/40.1721 l2transport
+ description FPF.PC#IXS.19.70153_PLT-FPF_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1721
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1721
+   no interface TenGigE0/0/0/3.1721
+   interface Hu0/5/0/40.1721
+  exit
+no interface TenGigE0/0/0/3.1721 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1723 <<<
+interface Hu0/5/0/40.1723 l2transport
+ description ACCENTURE.PC#IXS.19.51355_PLT-ACCENTURE_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1723
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1723
+   no interface TenGigE0/0/0/3.1723
+   interface Hu0/5/0/40.1723
+  exit
+no interface TenGigE0/0/0/3.1723 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1728 <<<
+interface Hu0/5/0/40.1728 l2transport
+ description ACCENTURE.PC#IXS.19.51356_PLT-ACCENTURE_FE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1728
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1728
+   no interface TenGigE0/0/0/3.1728
+   interface Hu0/5/0/40.1728
+  exit
+no interface TenGigE0/0/0/3.1728 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1731 <<<
+interface Hu0/5/0/40.1731 l2transport
+ description ACCENTURE.PC#IXS.20.26371_PLT-ACCENTURE_FE_160/160Mbps
+ encapsulation dot1q 206 second-dot1q 1731
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1731
+   no interface TenGigE0/0/0/3.1731
+   interface Hu0/5/0/40.1731
+  exit
+no interface TenGigE0/0/0/3.1731 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1743 <<<
+interface Hu0/5/0/40.1743 l2transport
+ description ACCENTURE.PC#IXS.20.26369_PLT-ACCENTURE_BE_160/160Mbps
+ encapsulation dot1q 206 second-dot1q 1743
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1743
+   no interface TenGigE0/0/0/3.1743
+   interface Hu0/5/0/40.1743
+  exit
+no interface TenGigE0/0/0/3.1743 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1745 <<<
+interface Hu0/5/0/40.1745 l2transport
+ description IXS.19.10808_PLT-CMSINTRA_FE_3000/3000Mbps
+ encapsulation dot1q 206 second-dot1q 1745
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1745
+   no interface TenGigE0/0/0/3.1745
+   interface Hu0/5/0/40.1745
+  exit
+no interface TenGigE0/0/0/3.1745 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1749 <<<
+interface Hu0/5/0/40.1749 l2transport
+ description IXS.19.61684_PLT-CMSINTRA_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1749
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1749
+   no interface TenGigE0/0/0/3.1749
+   interface Hu0/5/0/40.1749
+  exit
+no interface TenGigE0/0/0/3.1749 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1752 <<<
+interface Hu0/5/0/40.1752 l2transport
+ description IXS.19.61691_PLT-CMSINTRA_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1752
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1752
+   no interface TenGigE0/0/0/3.1752
+   interface Hu0/5/0/40.1752
+  exit
+no interface TenGigE0/0/0/3.1752 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1770 <<<
+interface Hu0/5/0/40.1770 l2transport
+ description #IXS.21.36658_PLT-PESTANA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1770
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1770
+   no interface TenGigE0/0/0/3.1770
+   interface Hu0/5/0/40.1770
+  exit
+no interface TenGigE0/0/0/3.1770 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1772 <<<
+interface Hu0/5/0/40.1772 l2transport
+ description IXS.21.45107_PLT-PESTANA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1772
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1772
+   no interface TenGigE0/0/0/3.1772
+   interface Hu0/5/0/40.1772
+  exit
+no interface TenGigE0/0/0/3.1772 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1774 <<<
+interface Hu0/5/0/40.1774 l2transport
+ description IXS.21.35375_PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1774
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1774
+   no interface TenGigE0/0/0/3.1774
+   interface Hu0/5/0/40.1774
+  exit
+no interface TenGigE0/0/0/3.1774 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1776 <<<
+interface Hu0/5/0/40.1776 l2transport
+ description IXS.21.50296_PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1776
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1776
+   no interface TenGigE0/0/0/3.1776
+   interface Hu0/5/0/40.1776
+  exit
+no interface TenGigE0/0/0/3.1776 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1778 <<<
+interface Hu0/5/0/40.1778 l2transport
+ description IXS.21.50303_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1778
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1778
+   no interface TenGigE0/0/0/3.1778
+   interface Hu0/5/0/40.1778
+  exit
+no interface TenGigE0/0/0/3.1778 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1781 <<<
+interface Hu0/5/0/40.1781 l2transport
+ description IXS.21.50344_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1781
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1781
+   no interface TenGigE0/0/0/3.1781
+   interface Hu0/5/0/40.1781
+  exit
+no interface TenGigE0/0/0/3.1781 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1783 <<<
+interface Hu0/5/0/40.1783 l2transport
+ description IXS.21.50352_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1783
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1783
+   no interface TenGigE0/0/0/3.1783
+   interface Hu0/5/0/40.1783
+  exit
+no interface TenGigE0/0/0/3.1783 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1785 <<<
+interface Hu0/5/0/40.1785 l2transport
+ description IXS.21.50436_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1785
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1785
+   no interface TenGigE0/0/0/3.1785
+   interface Hu0/5/0/40.1785
+  exit
+no interface TenGigE0/0/0/3.1785 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1787 <<<
+interface Hu0/5/0/40.1787 l2transport
+ description IXS.21.50437_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1787
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1787
+   no interface TenGigE0/0/0/3.1787
+   interface Hu0/5/0/40.1787
+  exit
+no interface TenGigE0/0/0/3.1787 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1789 <<<
+interface Hu0/5/0/40.1789 l2transport
+ description IXS.21.50357_PLT-CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1789
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1789
+   no interface TenGigE0/0/0/3.1789
+   interface Hu0/5/0/40.1789
+  exit
+no interface TenGigE0/0/0/3.1789 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1791 <<<
+interface Hu0/5/0/40.1791 l2transport
+ description IXS.21.50439_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1791
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1791
+   no interface TenGigE0/0/0/3.1791
+   interface Hu0/5/0/40.1791
+  exit
+no interface TenGigE0/0/0/3.1791 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1793 <<<
+interface Hu0/5/0/40.1793 l2transport
+ description IXS.21.50441_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1793
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1793
+   no interface TenGigE0/0/0/3.1793
+   interface Hu0/5/0/40.1793
+  exit
+no interface TenGigE0/0/0/3.1793 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1795 <<<
+interface Hu0/5/0/40.1795 l2transport
+ description IXS.21.50363_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1795
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1795
+   no interface TenGigE0/0/0/3.1795
+   interface Hu0/5/0/40.1795
+  exit
+no interface TenGigE0/0/0/3.1795 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1797 <<<
+interface Hu0/5/0/40.1797 l2transport
+ description IXS.21.50325_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1797
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1797
+   no interface TenGigE0/0/0/3.1797
+   interface Hu0/5/0/40.1797
+  exit
+no interface TenGigE0/0/0/3.1797 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1799 <<<
+interface Hu0/5/0/40.1799 l2transport
+ description IXS.21.48295_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1799
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1799
+   no interface TenGigE0/0/0/3.1799
+   interface Hu0/5/0/40.1799
+  exit
+no interface TenGigE0/0/0/3.1799 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1801 <<<
+interface Hu0/5/0/40.1801 l2transport
+ description IXS.21.37519_PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1801
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1801
+   no interface TenGigE0/0/0/3.1801
+   interface Hu0/5/0/40.1801
+  exit
+no interface TenGigE0/0/0/3.1801 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1803 <<<
+interface Hu0/5/0/40.1803 l2transport
+ description IXS.21.37517_PLT-BANCOECONOMICO_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1803
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1803
+   no interface TenGigE0/0/0/3.1803
+   interface Hu0/5/0/40.1803
+  exit
+no interface TenGigE0/0/0/3.1803 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1805 <<<
+interface Hu0/5/0/40.1805 l2transport
+ description IXS.21.37520_PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1805
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1805
+   no interface TenGigE0/0/0/3.1805
+   interface Hu0/5/0/40.1805
+  exit
+no interface TenGigE0/0/0/3.1805 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1807 <<<
+interface Hu0/5/0/40.1807 l2transport
+ description IXS.21.50442_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1807
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1807
+   no interface TenGigE0/0/0/3.1807
+   interface Hu0/5/0/40.1807
+  exit
+no interface TenGigE0/0/0/3.1807 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1809 <<<
+interface Hu0/5/0/40.1809 l2transport
+ description :#IXS.00.0000_PLT-NOVABASE_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1809
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1809
+   no interface TenGigE0/0/0/10.1809
+   interface Hu0/5/0/40.1809
+  exit
+no interface TenGigE0/0/0/10.1809 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1811 <<<
+interface Hu0/5/0/40.1811 l2transport
+ description IXS.21.27008_PLT-SATA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1811
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1811
+   no interface TenGigE0/0/0/3.1811
+   interface Hu0/5/0/40.1811
+  exit
+no interface TenGigE0/0/0/3.1811 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1816 <<<
+interface Hu0/5/0/40.1816 l2transport
+ description :#IXS.21.74917_PLT-AICFD_FE_300/300Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1816
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1816
+   no interface TenGigE0/0/0/10.1816
+   interface Hu0/5/0/40.1816
+  exit
+no interface TenGigE0/0/0/10.1816 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1819 <<<
+interface Hu0/5/0/40.1819 l2transport
+ description :#IXS.21.74916_PLT-AICFD_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1819
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1819
+   no interface TenGigE0/0/0/10.1819
+   interface Hu0/5/0/40.1819
+  exit
+no interface TenGigE0/0/0/10.1819 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1825 <<<
+interface Hu0/5/0/40.1825 l2transport
+ description :#IXS.24.41775_PLT-GALP-SDWAN-VOZ_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1825
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1825
+   no interface TenGigE0/0/0/10.1825
+   interface Hu0/5/0/40.1825
+  exit
+no interface TenGigE0/0/0/10.1825 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1842 <<<
+interface Hu0/5/0/40.1842 l2transport
+ description :#IXS.25.1084_PLT-CWO_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1842
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1842
+   no interface TenGigE0/0/0/10.1842
+   interface Hu0/5/0/40.1842
+  exit
+no interface TenGigE0/0/0/10.1842 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1847 <<<
+interface Hu0/5/0/40.1847 l2transport
+ description :#IXS.00.0000_PLT-SAPB1-MULTITENANT-MERIDIAN_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1847
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1847
+   no interface TenGigE0/0/0/10.1847
+   interface Hu0/5/0/40.1847
+  exit
+no interface TenGigE0/0/0/10.1847 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1865 <<<
+interface Hu0/5/0/40.1865 l2transport
+ description 0#IXS.15.43302_PLT-REN-Multicliente__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1865
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1865
+   no interface TenGigE0/0/0/8.1865
+   interface Hu0/5/0/40.1865
+  exit
+no interface TenGigE0/0/0/8.1865 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1874 <<<
+interface Hu0/5/0/40.1874 l2transport
+ description :#IXS.23.28314_PLT-INFORMA-DB_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1874
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1874
+   no interface TenGigE0/0/0/10.1874
+   interface Hu0/5/0/40.1874
+  exit
+no interface TenGigE0/0/0/10.1874 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1879 <<<
+interface Hu0/5/0/40.1879 l2transport
+ description :#IXS.23.2102_PLT-CMSINTRA-SOC_FE_30/30Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1879
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1879
+   no interface TenGigE0/0/0/10.1879
+   interface Hu0/5/0/40.1879
+  exit
+no interface TenGigE0/0/0/10.1879 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1888 <<<
+interface Hu0/5/0/40.1888 l2transport
+ description IXS.16.58514_PLT-CA-SERVIGOS_FE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1888
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1888
+   no interface TenGigE0/0/0/3.1888
+   interface Hu0/5/0/40.1888
+  exit
+no interface TenGigE0/0/0/3.1888 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1893 <<<
+interface Hu0/5/0/40.1893 l2transport
+ description :#IXS.22.63225_PLT-CEPSA-CORE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1893
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1893
+   no interface TenGigE0/0/0/10.1893
+   interface Hu0/5/0/40.1893
+  exit
+no interface TenGigE0/0/0/10.1893 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1896 <<<
+interface Hu0/5/0/40.1896 l2transport
+ description :#IXS.22.63227_PLT-CEPSA-NET_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1896
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1896
+   no interface TenGigE0/0/0/10.1896
+   interface Hu0/5/0/40.1896
+  exit
+no interface TenGigE0/0/0/10.1896 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1907 <<<
+interface Hu0/5/0/40.1907 l2transport
+ description WICP#IXS.18.4275_PLT-WICP_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1907
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1907
+   no interface TenGigE0/0/0/3.1907
+   interface Hu0/5/0/40.1907
+  exit
+no interface TenGigE0/0/0/3.1907 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1923 <<<
+interface Hu0/5/0/40.1923 l2transport
+ description IXS.20.6190_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1923
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1923
+   no interface TenGigE0/0/0/3.1923
+   interface Hu0/5/0/40.1923
+  exit
+no interface TenGigE0/0/0/3.1923 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1926 <<<
+interface Hu0/5/0/40.1926 l2transport
+ description IXS.20.6191_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1926
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1926
+   no interface TenGigE0/0/0/3.1926
+   interface Hu0/5/0/40.1926
+  exit
+no interface TenGigE0/0/0/3.1926 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1929 <<<
+interface Hu0/5/0/40.1929 l2transport
+ description IXS.21.51080_PLT-PESTANA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1929
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1929
+   no interface TenGigE0/0/0/3.1929
+   interface Hu0/5/0/40.1929
+  exit
+no interface TenGigE0/0/0/3.1929 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1930 <<<
+interface Hu0/5/0/40.1930 l2transport
+ description 0#IXS.18.42556_PLT-OMGPORTUGAL_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1930
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1930
+   no interface TenGigE0/0/0/8.1930
+   interface Hu0/5/0/40.1930
+  exit
+no interface TenGigE0/0/0/8.1930 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1936 <<<
+interface Hu0/5/0/40.1936 l2transport
+ description 0#IXS.19.89500_PLT-CAMARA-SOLICITADORES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1936
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1936
+   no interface TenGigE0/0/0/3.1936
+   interface Hu0/5/0/40.1936
+  exit
+no interface TenGigE0/0/0/3.1936 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1951 <<<
+interface Hu0/5/0/40.1951 l2transport
+ description IXS.22.25689_PLT-CASERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1951
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1951
+   no interface TenGigE0/0/0/3.1951
+   interface Hu0/5/0/40.1951
+  exit
+no interface TenGigE0/0/0/3.1951 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1953 <<<
+interface Hu0/5/0/40.1953 l2transport
+ description IXS.22.25688_PLT-CASERVICOS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1953
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1953
+   no interface TenGigE0/0/0/3.1953
+   interface Hu0/5/0/40.1953
+  exit
+no interface TenGigE0/0/0/3.1953 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1956 <<<
+interface Hu0/5/0/40.1956 l2transport
+ description :#IXS.19.89501_PLT-CAMARA-SOLICITADORES_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1956
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1956
+   no interface TenGigE0/0/0/3.1956
+   interface Hu0/5/0/40.1956
+  exit
+no interface TenGigE0/0/0/3.1956 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1962 <<<
+interface Hu0/5/0/40.1962 l2transport
+ description IXS.21.11764_PLT-PORTMAR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1962
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1962
+   no interface TenGigE0/0/0/3.1962
+   interface Hu0/5/0/40.1962
+  exit
+no interface TenGigE0/0/0/3.1962 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1966 <<<
+interface Hu0/5/0/40.1966 l2transport
+ description 0#IXS.20.33368_PLT-CIN_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1966
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1966
+   no interface TenGigE0/0/0/3.1966
+   interface Hu0/5/0/40.1966
+  exit
+no interface TenGigE0/0/0/3.1966 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1973 <<<
+interface Hu0/5/0/40.1973 l2transport
+ description :#IXS.23.60642_PRT6_MERC-PRIME1_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1973
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1973
+   no interface TenGigE0/0/0/10.1973
+   interface Hu0/5/0/40.1973
+  exit
+no interface TenGigE0/0/0/10.1973 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1975 <<<
+interface Hu0/5/0/40.1975 l2transport
+ description IXS.20.27886_PLT-CTT_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1975
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1975
+   no interface TenGigE0/0/0/3.1975
+   interface Hu0/5/0/40.1975
+  exit
+no interface TenGigE0/0/0/3.1975 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1981 <<<
+interface Hu0/5/0/40.1981 l2transport
+ description IXS.21.6658_PLT-FUNDAGCO-CHAMPALIMAUD_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1981
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1981
+   no interface TenGigE0/0/0/3.1981
+   interface Hu0/5/0/40.1981
+  exit
+no interface TenGigE0/0/0/3.1981 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1987 <<<
+interface Hu0/5/0/40.1987 l2transport
+ description :#IXS.10.168104_ALTIS-FE-B_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1987
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1987
+   no interface TenGigE0/0/0/10.1987
+   interface Hu0/5/0/40.1987
+  exit
+no interface TenGigE0/0/0/10.1987 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1991 <<<
+interface Hu0/5/0/40.1991 l2transport
+ description IXS.20.48350_PLT-PROSEGUR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1991
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1991
+   no interface TenGigE0/0/0/3.1991
+   interface Hu0/5/0/40.1991
+  exit
+no interface TenGigE0/0/0/3.1991 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1994 <<<
+interface Hu0/5/0/40.1994 l2transport
+ description :#IXS.20.60530_PLT-VILAGALE_FE_300/300Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1994
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1994
+   no interface TenGigE0/0/0/3.1994
+   interface Hu0/5/0/40.1994
+  exit
+no interface TenGigE0/0/0/3.1994 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v1997 <<<
+interface Hu0/5/0/40.1997 l2transport
+ description IXS.20.65371_PLT-MCDONALDS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1997
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v1997
+   no interface TenGigE0/0/0/3.1997
+   interface Hu0/5/0/40.1997
+  exit
+no interface TenGigE0/0/0/3.1997 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2005 <<<
+interface Hu0/5/0/40.2005 l2transport
+ description IXS.21.11723_PLT-CIMPOR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2005
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2005
+   no interface TenGigE0/0/0/3.2005
+   interface Hu0/5/0/40.2005
+  exit
+no interface TenGigE0/0/0/3.2005 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2008 <<<
+interface Hu0/5/0/40.2008 l2transport
+ description IXS.21.13231_PLT-JMDB_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2008
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2008
+   no interface TenGigE0/0/0/3.2008
+   interface Hu0/5/0/40.2008
+  exit
+no interface TenGigE0/0/0/3.2008 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2011 <<<
+interface Hu0/5/0/40.2011 l2transport
+ description :#IXS.22.41509_PLT-BANCO-INVEST_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2011
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2011
+   no interface TenGigE0/0/0/10.2011
+   interface Hu0/5/0/40.2011
+  exit
+no interface TenGigE0/0/0/10.2011 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2013 <<<
+interface Hu0/5/0/40.2013 l2transport
+ description :#IXS.21.69847_PLT-SFMS_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2013
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2013
+   no interface TenGigE0/0/0/10.2013
+   interface Hu0/5/0/40.2013
+  exit
+no interface TenGigE0/0/0/10.2013 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2017 <<<
+interface Hu0/5/0/40.2017 l2transport
+ description :#IXS.21.69828_PLT-SFMS_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2017
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2017
+   no interface TenGigE0/0/0/10.2017
+   interface Hu0/5/0/40.2017
+  exit
+no interface TenGigE0/0/0/10.2017 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2044 <<<
+interface Hu0/5/0/40.2044 l2transport
+ description :#IXS.22.27028_PLT-CA-SERVICOS-CONTACTCENTER_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2044
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2044
+   no interface TenGigE0/0/0/10.2044
+   interface Hu0/5/0/40.2044
+  exit
+no interface TenGigE0/0/0/10.2044 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2049 <<<
+interface Hu0/5/0/40.2049 l2transport
+ description :#IXS.21.43302_PLT-CMSINTRA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2049
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2049
+   no interface TenGigE0/0/0/10.2049
+   interface Hu0/5/0/40.2049
+  exit
+no interface TenGigE0/0/0/10.2049 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2052 <<<
+interface Hu0/5/0/40.2052 l2transport
+ description :#IXS.22.18208_PLT-CASERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2052
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2052
+   no interface TenGigE0/0/0/10.2052
+   interface Hu0/5/0/40.2052
+  exit
+no interface TenGigE0/0/0/10.2052 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2057 <<<
+interface Hu0/5/0/40.2057 l2transport
+ description :#IXS.22.37324_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2057
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2057
+   no interface TenGigE0/0/0/10.2057
+   interface Hu0/5/0/40.2057
+  exit
+no interface TenGigE0/0/0/10.2057 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2060 <<<
+interface Hu0/5/0/40.2060 l2transport
+ description :#IXS.11.264816_RNEXPRESSO-FE-B_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 2060
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2060
+   no interface TenGigE0/0/0/10.2060
+   interface Hu0/5/0/40.2060
+  exit
+no interface TenGigE0/0/0/10.2060 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2063 <<<
+interface Hu0/5/0/40.2063 l2transport
+ description :#IXS.22.42954_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2063
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2063
+   no interface TenGigE0/0/0/10.2063
+   interface Hu0/5/0/40.2063
+  exit
+no interface TenGigE0/0/0/10.2063 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2066 <<<
+interface Hu0/5/0/40.2066 l2transport
+ description :#IXS.22.42953_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2066
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2066
+   no interface TenGigE0/0/0/10.2066
+   interface Hu0/5/0/40.2066
+  exit
+no interface TenGigE0/0/0/10.2066 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2069 <<<
+interface Hu0/5/0/40.2069 l2transport
+ description :#IXS.22.42955_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2069
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2069
+   no interface TenGigE0/0/0/10.2069
+   interface Hu0/5/0/40.2069
+  exit
+no interface TenGigE0/0/0/10.2069 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2072 <<<
+interface Hu0/5/0/40.2072 l2transport
+ description :#IXS.22.42959_PLT-ADP-SUPDOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2072
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2072
+   no interface TenGigE0/0/0/10.2072
+   interface Hu0/5/0/40.2072
+  exit
+no interface TenGigE0/0/0/10.2072 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2075 <<<
+interface Hu0/5/0/40.2075 l2transport
+ description :#IXS.24.14196_PLT-GESTAO-MULTICLIENTE-DOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2075
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2075
+   no interface TenGigE0/0/0/10.2075
+   interface Hu0/5/0/40.2075
+  exit
+no interface TenGigE0/0/0/10.2075 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2078 <<<
+interface Hu0/5/0/40.2078 l2transport
+ description :#IXS.23.4427_PLT-UNICER-PIC_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 2078
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2078
+   no interface TenGigE0/0/0/10.2078
+   interface Hu0/5/0/40.2078
+  exit
+no interface TenGigE0/0/0/10.2078 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2083 <<<
+interface Hu0/5/0/40.2083 l2transport
+ description :#IXS.22.42957_PLT-ADP-SUPDOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2083
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2083
+   no interface TenGigE0/0/0/10.2083
+   interface Hu0/5/0/40.2083
+  exit
+no interface TenGigE0/0/0/10.2083 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2086 <<<
+interface Hu0/5/0/40.2086 l2transport
+ description :#IXS.22.42956_PLT-ADP-SUPDOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2086
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2086
+   no interface TenGigE0/0/0/10.2086
+   interface Hu0/5/0/40.2086
+  exit
+no interface TenGigE0/0/0/10.2086 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2089 <<<
+interface Hu0/5/0/40.2089 l2transport
+ description :#IXS.22.42958_PLT-ADP-SUPDOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2089
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2089
+   no interface TenGigE0/0/0/10.2089
+   interface Hu0/5/0/40.2089
+  exit
+no interface TenGigE0/0/0/10.2089 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2092 <<<
+interface Hu0/5/0/40.2092 l2transport
+ description :#IXS.22.55888_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2092
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2092
+   no interface TenGigE0/0/0/10.2092
+   interface Hu0/5/0/40.2092
+  exit
+no interface TenGigE0/0/0/10.2092 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2095 <<<
+interface Hu0/5/0/40.2095 l2transport
+ description :#IXS.22.55877_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2095
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2095
+   no interface TenGigE0/0/0/10.2095
+   interface Hu0/5/0/40.2095
+  exit
+no interface TenGigE0/0/0/10.2095 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2099 <<<
+interface Hu0/5/0/40.2099 l2transport
+ description :#IXS.24.19876_PLT-UNICER-PIC_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2099
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2099
+   no interface TenGigE0/0/0/10.2099
+   interface Hu0/5/0/40.2099
+  exit
+no interface TenGigE0/0/0/10.2099 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2106 <<<
+interface Hu0/5/0/40.2106 l2transport
+ description IXS.20.19722_PLT-PA-CALLMANAGER_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2106
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2106
+   no interface TenGigE0/0/0/3.2106
+   interface Hu0/5/0/40.2106
+  exit
+no interface TenGigE0/0/0/3.2106 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2108 <<<
+interface Hu0/5/0/40.2108 l2transport
+ description IXS.20.25445_PLT-JMR_FE_1000/1000Mbps T:06
+ encapsulation dot1q 206 second-dot1q 2108
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2108
+   no interface TenGigE0/0/0/3.2108
+   interface Hu0/5/0/40.2108
+  exit
+no interface TenGigE0/0/0/3.2108 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2110 <<<
+interface Hu0/5/0/40.2110 l2transport
+ description DBO-GST#IXS.20.25452_PLT-JMR_BE_50/50Mbps T
+ encapsulation dot1q 206 second-dot1q 2110
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2110
+   no interface TenGigE0/0/0/3.2110
+   interface Hu0/5/0/40.2110
+  exit
+no interface TenGigE0/0/0/3.2110 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2112 <<<
+interface Hu0/5/0/40.2112 l2transport
+ description 0#IXS.18.47959_PLT-FARMINVESTE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2112
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2112
+   no interface TenGigE0/0/0/8.2112
+   interface Hu0/5/0/40.2112
+  exit
+no interface TenGigE0/0/0/8.2112 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2114 <<<
+interface Hu0/5/0/40.2114 l2transport
+ description :#IXS.18.47961_PLT-FARMINVESTE_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2114
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2114
+   no interface TenGigE0/0/0/8.2114
+   interface Hu0/5/0/40.2114
+  exit
+no interface TenGigE0/0/0/8.2114 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2116 <<<
+interface Hu0/5/0/40.2116 l2transport
+ description 0#IXS0.0_PLT-FARMINVESTE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2116
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2116
+   no interface TenGigE0/0/0/8.2116
+   interface Hu0/5/0/40.2116
+  exit
+no interface TenGigE0/0/0/8.2116 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2129 <<<
+interface Hu0/5/0/40.2129 l2transport
+ description IXS.20.95329_PLT-JMR_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2129
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2129
+   no interface TenGigE0/0/0/3.2129
+   interface Hu0/5/0/40.2129
+  exit
+no interface TenGigE0/0/0/3.2129 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2132 <<<
+interface Hu0/5/0/40.2132 l2transport
+ description :#IXS.22.66122_PLT-CIN_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2132
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2132
+   no interface TenGigE0/0/0/10.2132
+   interface Hu0/5/0/40.2132
+  exit
+no interface TenGigE0/0/0/10.2132 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2137 <<<
+interface Hu0/5/0/40.2137 l2transport
+ description :#IXS.21.74849_PLT-ROBOT-PRD_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2137
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2137
+   no interface TenGigE0/0/0/10.2137
+   interface Hu0/5/0/40.2137
+  exit
+no interface TenGigE0/0/0/10.2137 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2139 <<<
+interface Hu0/5/0/40.2139 l2transport
+ description :#IXS.21.74848_PLT-ROBOT-PRD_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2139
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2139
+   no interface TenGigE0/0/0/10.2139
+   interface Hu0/5/0/40.2139
+  exit
+no interface TenGigE0/0/0/10.2139 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2142 <<<
+interface Hu0/5/0/40.2142 l2transport
+ description #IXS.20.106773_PLT-HUSSEL-RECHEIO-CASH-CARRY_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 2142
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2142
+   no interface TenGigE0/0/0/3.2142
+   interface Hu0/5/0/40.2142
+  exit
+no interface TenGigE0/0/0/3.2142 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2144 <<<
+interface Hu0/5/0/40.2144 l2transport
+ description :#IXS.23.23098_PLT-INFORMA-DB_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2144
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2144
+   no interface TenGigE0/0/0/10.2144
+   interface Hu0/5/0/40.2144
+  exit
+no interface TenGigE0/0/0/10.2144 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2147 <<<
+interface Hu0/5/0/40.2147 l2transport
+ description :#IXS.22.51563_PLT-MASSIMO-ZANETTI_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2147
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2147
+   no interface TenGigE0/0/0/10.2147
+   interface Hu0/5/0/40.2147
+  exit
+no interface TenGigE0/0/0/10.2147 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2150 <<<
+interface Hu0/5/0/40.2150 l2transport
+ description :#IXS.22.51619_PLT-MASSIMO-ZANETTI_VOZ_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2150
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2150
+   no interface TenGigE0/0/0/10.2150
+   interface Hu0/5/0/40.2150
+  exit
+no interface TenGigE0/0/0/10.2150 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2153 <<<
+interface Hu0/5/0/40.2153 l2transport
+ description :#IXS.22.51569_PLT-MASSIMO-ZANETTI_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2153
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2153
+   no interface TenGigE0/0/0/10.2153
+   interface Hu0/5/0/40.2153
+  exit
+no interface TenGigE0/0/0/10.2153 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2156 <<<
+interface Hu0/5/0/40.2156 l2transport
+ description :#IXS.23.36791_PLT-INCM_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2156
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2156
+   no interface TenGigE0/0/0/10.2156
+   interface Hu0/5/0/40.2156
+  exit
+no interface TenGigE0/0/0/10.2156 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2159 <<<
+interface Hu0/5/0/40.2159 l2transport
+ description :#IXS.23.43929_PLT-ESCOLAS-CAMBRIDGE_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2159
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2159
+   no interface TenGigE0/0/0/10.2159
+   interface Hu0/5/0/40.2159
+  exit
+no interface TenGigE0/0/0/10.2159 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2162 <<<
+interface Hu0/5/0/40.2162 l2transport
+ description :#IXS.23.29878_PLT-CLOUDMANAGER-PRD_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2162
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2162
+   no interface TenGigE0/0/0/10.2162
+   interface Hu0/5/0/40.2162
+  exit
+no interface TenGigE0/0/0/10.2162 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2169 <<<
+interface Hu0/5/0/40.2169 l2transport
+ description :#IXS.23.41756_PLT-EUROPASSISTANCE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2169
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2169
+   no interface TenGigE0/0/0/10.2169
+   interface Hu0/5/0/40.2169
+  exit
+no interface TenGigE0/0/0/10.2169 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2173 <<<
+interface Hu0/5/0/40.2173 l2transport
+ description :#IXS.23.41748_PLT-EUROPASSISTANCE_FE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2173
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2173
+   no interface TenGigE0/0/0/10.2173
+   interface Hu0/5/0/40.2173
+  exit
+no interface TenGigE0/0/0/10.2173 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2177 <<<
+interface Hu0/5/0/40.2177 l2transport
+ description :#IXS.23.49274_PLT-CEMAH-PRD_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 2177
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2177
+   no interface TenGigE0/0/0/10.2177
+   interface Hu0/5/0/40.2177
+  exit
+no interface TenGigE0/0/0/10.2177 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2192 <<<
+interface Hu0/5/0/40.2192 l2transport
+ description :#IXS.25.38488_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2192
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2192
+   no interface HundredGigE0/7/0/40.2192
+   interface Hu0/5/0/40.2192
+  exit
+no interface HundredGigE0/7/0/40.2192 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2211 <<<
+interface Hu0/5/0/40.2211 l2transport
+ description :#IXS.23.46444_PLT-FUN-CHAMPALIMAUD_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 2211
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2211
+   no interface TenGigE0/0/0/10.2211
+   interface Hu0/5/0/40.2211
+  exit
+no interface TenGigE0/0/0/10.2211 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2214 <<<
+interface Hu0/5/0/40.2214 l2transport
+ description :#IXS.23.57802_PLT-FUN-CHAMPALIMAUD_MGMT_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2214
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2214
+   no interface TenGigE0/0/0/10.2214
+   interface Hu0/5/0/40.2214
+  exit
+no interface TenGigE0/0/0/10.2214 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2333 <<<
+interface Hu0/5/0/40.2333 l2transport
+ description :#IXS.25.38487_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2333
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2333
+   no interface HundredGigE0/7/0/40.2333
+   interface Hu0/5/0/40.2333
+  exit
+no interface HundredGigE0/7/0/40.2333 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2343 <<<
+interface Hu0/5/0/40.2343 l2transport
+ description :#IXS.23.54152_PLT-BANCO-INVEST_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2343
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2343
+   no interface TenGigE0/0/0/10.2343
+   interface Hu0/5/0/40.2343
+  exit
+no interface TenGigE0/0/0/10.2343 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2348 <<<
+interface Hu0/5/0/40.2348 l2transport
+ description :#IXS.25.38486_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2348
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2348
+   no interface HundredGigE0/7/0/40.2348
+   interface Hu0/5/0/40.2348
+  exit
+no interface HundredGigE0/7/0/40.2348 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2371 <<<
+interface Hu0/5/0/40.2371 l2transport
+ description :#IXS.25.38482_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2371
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2371
+   no interface HundredGigE0/7/0/40.2371
+   interface Hu0/5/0/40.2371
+  exit
+no interface HundredGigE0/7/0/40.2371 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2381 <<<
+interface Hu0/5/0/40.2381 l2transport
+ description :#IXS.25.38485_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2381
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2381
+   no interface HundredGigE0/7/0/40.2381
+   interface Hu0/5/0/40.2381
+  exit
+no interface HundredGigE0/7/0/40.2381 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2472 <<<
+interface Hu0/5/0/40.2472 l2transport
+ description :#IXS.23.54151_PLT-BANCO-INVEST_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2472
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2472
+   no interface TenGigE0/0/0/10.2472
+   interface Hu0/5/0/40.2472
+  exit
+no interface TenGigE0/0/0/10.2472 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2476 <<<
+interface Hu0/5/0/40.2476 l2transport
+ description :#IXS.24.37346_PLT-IGFE_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2476
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2476
+   no interface TenGigE0/0/0/10.2476
+   interface Hu0/5/0/40.2476
+  exit
+no interface TenGigE0/0/0/10.2476 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2523 <<<
+interface Hu0/5/0/40.2523 l2transport
+ description :#IXS.23.66463_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2523
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2523
+   no interface TenGigE0/0/0/10.2523
+   interface Hu0/5/0/40.2523
+  exit
+no interface TenGigE0/0/0/10.2523 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2589 <<<
+interface Hu0/5/0/40.2589 l2transport
+ description :#IXS.24.21453_PLT-CASAPEIXOTO-DR_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2589
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2589
+   no interface TenGigE0/0/0/10.2589
+   interface Hu0/5/0/40.2589
+  exit
+no interface TenGigE0/0/0/10.2589 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2602 <<<
+interface Hu0/5/0/40.2602 l2transport
+ description :#IXS.24.3201_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2602
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2602
+   no interface TenGigE0/0/0/10.2602
+   interface Hu0/5/0/40.2602
+  exit
+no interface TenGigE0/0/0/10.2602 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2608 <<<
+interface Hu0/5/0/40.2608 l2transport
+ description :#IXS.24.21457_PLT-CASAPEIXOTO-DR_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2608
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2608
+   no interface TenGigE0/0/0/10.2608
+   interface Hu0/5/0/40.2608
+  exit
+no interface TenGigE0/0/0/10.2608 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2632 <<<
+interface Hu0/5/0/40.2632 l2transport
+ description :#IXS.24.43013_PLT-CASAPEIXOTO_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2632
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2632
+   no interface TenGigE0/0/0/10.2632
+   interface Hu0/5/0/40.2632
+  exit
+no interface TenGigE0/0/0/10.2632 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2646 <<<
+interface Hu0/5/0/40.2646 l2transport
+ description :#IXS.24.8568_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2646
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2646
+   no interface TenGigE0/0/0/10.2646
+   interface Hu0/5/0/40.2646
+  exit
+no interface TenGigE0/0/0/10.2646 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2662 <<<
+interface Hu0/5/0/40.2662 l2transport
+ description :#IXS.23.71466_PLT-IFAP_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2662
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2662
+   no interface TenGigE0/0/0/10.2662
+   interface Hu0/5/0/40.2662
+  exit
+no interface TenGigE0/0/0/10.2662 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2680 <<<
+interface Hu0/5/0/40.2680 l2transport
+ description :#IXS.25.38477_PLT-IGEFE-CA_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2680
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2680
+   no interface HundredGigE0/7/0/40.2680
+   interface Hu0/5/0/40.2680
+  exit
+no interface HundredGigE0/7/0/40.2680 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2682 <<<
+interface Hu0/5/0/40.2682 l2transport
+ description :#IXS.25.4587_PLT-IFAP_FE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2682
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2682
+   no interface HundredGigE0/7/0/40.2682
+   interface Hu0/5/0/40.2682
+  exit
+no interface HundredGigE0/7/0/40.2682 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2806 <<<
+interface Hu0/5/0/40.2806 l2transport
+ description :#IXS.26.4184_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2806
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2806
+   no interface HundredGigE0/7/0/40.2806
+   interface Hu0/5/0/40.2806
+  exit
+no interface HundredGigE0/7/0/40.2806 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2811 <<<
+interface Hu0/5/0/40.2811 l2transport
+ description :#IXS.26.4188_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2811
+ rewrite ingress tag pop 2 symmetric
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2811
+   no interface HundredGigE0/7/0/40.2811
+   interface Hu0/5/0/40.2811
+  exit
+no interface HundredGigE0/7/0/40.2811 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2817 <<<
+interface Hu0/5/0/40.2817 l2transport
+ description :#IXS.24.32469_PLT-UNICER-PIC_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2817
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2817
+   no interface TenGigE0/0/0/10.2817
+   interface Hu0/5/0/40.2817
+  exit
+no interface TenGigE0/0/0/10.2817 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2968 <<<
+interface Hu0/5/0/40.2968 l2transport
+ description IXS.20.41070_PLT-SCML_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2968
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2968
+   no interface TenGigE0/0/0/3.2968
+   interface Hu0/5/0/40.2968
+  exit
+no interface TenGigE0/0/0/3.2968 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2972 <<<
+interface Hu0/5/0/40.2972 l2transport
+ description IXS.20.41077_PLT-SCML_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2972
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2972
+   no interface TenGigE0/0/0/3.2972
+   interface Hu0/5/0/40.2972
+  exit
+no interface TenGigE0/0/0/3.2972 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2978 <<<
+interface Hu0/5/0/40.2978 l2transport
+ description :#IXS.21.74685_PLT-BBVA-GRAVACAO_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2978
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2978
+   no interface TenGigE0/0/0/10.2978
+   interface Hu0/5/0/40.2978
+  exit
+no interface TenGigE0/0/0/10.2978 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2982 <<<
+interface Hu0/5/0/40.2982 l2transport
+ description :#IXS.22.13119_PLT-BBVA_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2982
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2982
+   no interface TenGigE0/0/0/10.2982
+   interface Hu0/5/0/40.2982
+  exit
+no interface TenGigE0/0/0/10.2982 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2984 <<<
+interface Hu0/5/0/40.2984 l2transport
+ description :#IXS.21.70354_PLT-BBVA_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2984
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2984
+   no interface TenGigE0/0/0/10.2984
+   interface Hu0/5/0/40.2984
+  exit
+no interface TenGigE0/0/0/10.2984 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v2988 <<<
+interface Hu0/5/0/40.2988 l2transport
+ description :#IXS.22.76642_PLT-BBVA-GRAVACAO_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2988
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v2988
+   no interface TenGigE0/0/0/10.2988
+   interface Hu0/5/0/40.2988
+  exit
+no interface TenGigE0/0/0/10.2988 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v3974 <<<
+interface Hu0/5/0/40.3974 l2transport
+ description IXS.19.43120_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 3974
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v3974
+   no interface TenGigE0/0/0/3.3974
+   interface Hu0/5/0/40.3974
+  exit
+no interface TenGigE0/0/0/3.3974 l2transport
+
+!
+! >>> MIGRACAO P2P: prt6_v6813 <<<
+interface Hu0/5/0/40.6813 l2transport
+ description :#IXS.24.24149_PLT-GALP-SDWAN_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1813
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+l2vpn
+ xconnect group prt6
+  p2p prt6_v6813
+   no interface TenGigE0/0/0/10.6813
+   interface Hu0/5/0/40.6813
+  exit
+no interface TenGigE0/0/0/10.6813 l2transport
+

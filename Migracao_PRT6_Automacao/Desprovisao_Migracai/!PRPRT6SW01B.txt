@@ -1,0 +1,20 @@
+!PRPRT6SW01B
+!
+Configure Terminal
+!
+!
+default interface GigabitEthernet0/20
+default interface GigabitEthernet0/21
+!
+Interface GigabitEthernet0/20
+ shutdown
+Interface GigabitEthernet0/21
+ shutdown
+exit
+!
+interface GigabitEthernet0/46
+ switchport trunk allowed vlan remove 1469
+exit
+!
+no vlan 1469
+!

@@ -1,0 +1,15 @@
+!PCPRT6SW01B
+!
+Configure Terminal
+!
+interface TenGigabitEthernet13/2
+switchport trunk allowed vlan remove 1469
+switchport trunk allowed vlan remove 1514
+!
+interface Gi11/32
+switchport trunk allowed vlan remove 1469
+!
+no vlan 1469
+!
+no vlan 1514
+!

@@ -1,0 +1,2098 @@
+! === SCRIPT DE PROVISIONAMENTO (ID: 0001) ===
+interface Hu0/5/0/40.5154 l2transport
+ description 0#IXS.14.1415_PLT-VDC-100000224_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1154
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_140Mbps
+interface Hu0/5/0/40.5166 l2transport
+ description 0#IXS.13.37498_PLT-VDC-1032812-1027020-PRIME_FE_3/3Mbps T:05
+ encapsulation dot1q 210 second-dot1q 1166
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+interface Hu0/5/0/40.5172 l2transport
+ description 0#IXS.14.248_PLT-CONTISYSTEMS_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1172
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5182 l2transport
+ description 0#IXS.14.5120_PLT-CIMAL-HOUSING-PRIME_FE_2/2Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1182
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5186 l2transport
+ description 0#IXS.13.44727 _PLT-MERCAINOX-PRD-PRIME_FE_20/20mbps T:06
+ encapsulation dot1q 210 second-dot1q 1186
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.5190 l2transport
+ description 0#IXS.14.101_PLT-MNRF_BE_2/2Mbps
+ encapsulation dot1q 210 second-dot1q 1190
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5191 l2transport
+ description 0#IXS.14.100_PLT-MNRF-PRIME_FE_2/2mbps T:06
+ encapsulation dot1q 210 second-dot1q 1191
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5194 l2transport
+ description 0#IXS.13.43450_PLT-BPG_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1194
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5195 l2transport
+ description 0#IXS.13.47341_PLT-DOCAPESCA_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1195
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5199 l2transport
+ description 0#IXS.13.43412_PLT-gisp-PRIME_FE_50/50mbps T:06
+ encapsulation dot1q 210 second-dot1q 1199
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5202 l2transport
+ description 0#IXS.13.8616_PLT-AMORIM_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1202
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5210 l2transport
+ description IXS.11.279821_PLT-PORTEXICTOS_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1210
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5211 l2transport
+ description :#IXS0.0_PLT_BE_2/2Mbps
+ encapsulation dot1q 210 second-dot1q 1211
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5213 l2transport
+ description :#IXS.18.73718_PLT-TICKETLINE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1213
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5215 l2transport
+ description :#IXS.12.56832_PLT-CMCOVILHA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1215
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5216 l2transport
+ description 0#IXS.12.57762_PLT-TRANSPORTESFLORENCIOSILVA_BE_150/150Mbps
+ encapsulation dot1q 210 second-dot1q 1216
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_150Mbps
+interface Hu0/5/0/40.5218 l2transport
+ description :#IXS.13.16935_PLT-CMC-PRD_BE_1000Mbps/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1218
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5223 l2transport
+ description :#IXS17.81556_PLT-BPAE_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1223
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5226 l2transport
+ description 0#IXS.0_PLT-CIBERACORES__1/1Mbps T
+ encapsulation dot1q 210 second-dot1q 1226
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.5227 l2transport
+ description 0#IXS.13.18553_PLT-NATURA-PRD_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1227
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5229 l2transport
+ description 0#IXS.0.0_PLT-TXTCAOPEDRA__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1229
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5230 l2transport
+ description 0#IXS.12.6952_PLT-VIPHOTELS_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1230
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5233 l2transport
+ description 0#IXS.0.0_PLT-Altitude-PRIME_FE_2/2Mbps
+ encapsulation dot1q 210 second-dot1q 1233
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5237 l2transport
+ description :#IXS.12.20602_PLT-TICKETLINE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1237
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5238 l2transport
+ description 0#IXS.0.0_PLT-FPF_FE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1238
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5239 l2transport
+ description 0#IXS.0.0_PLT-LUSITANIA_BE_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 1239
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.5241 l2transport
+ description 0#IXS.10.188769_PLT-GALILEO-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1241
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5247 l2transport
+ description 0#IXS.0.0_PLT-CMSTC__100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1247
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5249 l2transport
+ description 0#IXS.0.0_PLT-FPF_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1249
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5251 l2transport
+ description 0#IXS.12.46322_PLT-CONCEITO_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1251
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.5252 l2transport
+ description 0#IXS.0.0_PLT-DSE__5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1252
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5253 l2transport
+ description #IXS.12.50397_PLT-JEFAR_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1253
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5254 l2transport
+ description #IXS.12.50387_PLT-JEFAR_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1254
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5255 l2transport
+ description 0#IXS.12.50227_PLT-FNAC-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1255
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5256 l2transport
+ description 0#IXS.12.50194_PLT-FNAC_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1256
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5257 l2transport
+ description 0#IXS.12.20928_PLT-SYSNOVARE_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1257
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5259 l2transport
+ description 0#IXS.0.0_PLT-CHIRON-pfsende_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1259
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5260 l2transport
+ description 0#IXS.12.50488_PLT-VDC-1026988_FE_250/250mbps T:06
+ encapsulation dot1q 210 second-dot1q 1260
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_250Mbps
+interface Hu0/5/0/40.5261 l2transport
+ description 0#IXS.12.50492_PLT-VDC-1026988_BE_500/500mbps
+ encapsulation dot1q 210 second-dot1q 1261
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.5264 l2transport
+ description 0#IXS.0.0_PLT-EPUL_PRIME_FE_12/12Mbps
+ encapsulation dot1q 210 second-dot1q 1264
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+interface Hu0/5/0/40.5265 l2transport
+ description 0#IXS.0.0_PLT-EPUL_BE_120/120Mbps
+ encapsulation dot1q 210 second-dot1q 1265
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_120Mbps
+interface Hu0/5/0/40.5269 l2transport
+ description 0#IXS.13.3090_PLT-PAGINASAMARELAS-PRIME_FE_200/200Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1269
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5270 l2transport
+ description 0#IXS.12.58022_PLT-PAGINASAMARELAS_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1270
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5271 l2transport
+ description 0#IXS.13.031_PLT-HERDADE-ESPORAO-PRIME_FE_5/5Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1271
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5272 l2transport
+ description 0#IXS.13.034_PLT-HERDADE-ESPORAO_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1272
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.5277 l2transport
+ description 0#IXS.0.0_PLT-BARBOT_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1277
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5282 l2transport
+ description 0#IXS.13.16455_PLT-SCML-PRIME_FE_10/1Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1282
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5288 l2transport
+ description 0#IXS.13.20362_PLT-ENTRAJUDA-PRIME_FE_10/10Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1288
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5291 l2transport
+ description :#IXS.13.11092_PLT-CIF_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1291
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.5293 l2transport
+ description :#IXS.13.11231_PLT-CIF_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1293
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5294 l2transport
+ description :#IXS.13.11233_PLT-CIF_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1294
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5295 l2transport
+ description :#IXS.13.11254_PLT-CIF_BE_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 1295
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.5296 l2transport
+ description 0#IXS.13.7654_PLT-WIPRO_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1296
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5350 l2transport
+ description 0#IXS.13.12343_PLT-Ifogest-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1350
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5351 l2transport
+ description 0#IXS.13.12333_PLT-Ifogest_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1351
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5352 l2transport
+ description 0#IXS.13.17320_Parteico_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1352
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5353 l2transport
+ description 0#IXS.13.17313_Parteico-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1353
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5355 l2transport
+ description 0#IXS.13.19889_PLT-OI-PRIME_FE_12/12mbps T:06
+ encapsulation dot1q 210 second-dot1q 1355
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+interface Hu0/5/0/40.5356 l2transport
+ description 0#IXS.13.14127_PLT-VDC-100000025-PRIME_FE_1/1mbps T:06
+ encapsulation dot1q 210 second-dot1q 1356
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.5357 l2transport
+ description 0#IXS.13.14128_PLT-VDC-100000025_BE_1/1mbps
+ encapsulation dot1q 210 second-dot1q 1357
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.5363 l2transport
+ description 0#IXS.13.25700_PLT-IGFEJ_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1363
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.5371 l2transport
+ description 0#IXS.13.32648_AFL_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1371
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5372 l2transport
+ description 0#IXS.13.32647_PLT-AFL-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1372
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5374 l2transport
+ description 0#IXS.13.35430_PLT-lactogal_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1374
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5375 l2transport
+ description :#IXS.13.39358_PLT-NIW_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1375
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5379 l2transport
+ description :#IXS.13.39356_PLT-NIW_FE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1379
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5380 l2transport
+ description 0#IXS.13.41063_PLT-LIDERA-PRD-PRIME_FE_5/5mbps T:06
+ encapsulation dot1q 210 second-dot1q 1380
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5381 l2transport
+ description 0#IXS.13.42347_PLT-SCML-PRD-PRIME_FE_1/1mbps T:06
+ encapsulation dot1q 210 second-dot1q 1381
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.5386 l2transport
+ description 0#IXS.13.27710_PLT-VIDEOVIG-SMS-PRD-PRIME_FE_1000/1000Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1386
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5390 l2transport
+ description 0#IXS.0.0_PLT-CBA-PRIME_FE_16/16Mbps
+ encapsulation dot1q 210 second-dot1q 1390
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_16Mbps
+interface Hu0/5/0/40.5391 l2transport
+ description 0#IXS.12.46321_PLT-CONCEITO_FE_300/300Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1391
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.5392 l2transport
+ description 0#IXS.0.0_PLT-BI4ALL-PRIME_FE_10/10Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1392
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5472 l2transport
+ description 0#IXS.12.57761_PLT-TRANSPORTESFLORENCIOSILVA_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1472
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5476 l2transport
+ description 0#IXS.12.56841_PLT-CMCOVILHA-PRIME_FE_50/50Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1476
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5487 l2transport
+ description 0#IXS.13.6191_PLT-MULTICENCO-PRIME_FE_100/100mbps T:06
+ encapsulation dot1q 210 second-dot1q 1487
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5496 l2transport
+ description 0#IXS.13.18140_PLT-AP-AMBIENTE_BE_2/2Mbps
+ encapsulation dot1q 210 second-dot1q 1496
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.5497 l2transport
+ description 0#IXS.13.19343_PLT-TRANSDEV_BE_1/1Mbps
+ encapsulation dot1q 210 second-dot1q 1497
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.5540 l2transport
+ description :#IXS0.0_PLT-PLMJ_BE_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 1540
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.5542 l2transport
+ description IXS.11.284765_PLT-VDC-1022461_BE_25/25mbps
+ encapsulation dot1q 210 second-dot1q 1542
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_25Mbps
+interface Hu0/5/0/40.5737 l2transport
+ description 0#IXS.13.43751_PLT-EUROWALLET-PRIME_FE_12/12mbps T:06
+ encapsulation dot1q 210 second-dot1q 1737
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+interface Hu0/5/0/40.5739 l2transport
+ description 0#IXS.13.41809_PLT-PLURAL_FE_30/30mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1739
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5740 l2transport
+ description 0#IXS.13.41808_PLT-PLURAL_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1740
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5748 l2transport
+ description 0#IXS.13.44464_PLT-VDC-100000186-PRIME_FE_12/12mbps T:06
+ encapsulation dot1q 210 second-dot1q 1748
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+interface Hu0/5/0/40.5752 l2transport
+ description 0#IXS.13.50283_PLT-ISA-PRIME_FE_30/30mbps T:06
+ encapsulation dot1q 210 second-dot1q 1752
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+interface Hu0/5/0/40.5754 l2transport
+ description PLT-CIMA-PRD#IXS.14.4191_PLT-CIMA-PRD-PRIME_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1754
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5755 l2transport
+ description PLT-CIMA-PRD#IXS.14.4200_PLT-CIMA-PRD_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1755
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5787 l2transport
+ description :# IXS.25.15789_PLT-MAI-ELEICOES_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1758
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5760 l2transport
+ description 0#IXS.14.3677_PLT-SAGE_BE_100/100mbps
+ encapsulation dot1q 210 second-dot1q 1760
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5765 l2transport
+ description 0#IXS.14.234_PLT-GFI_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1765
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.5771 l2transport
+ description 0#IXS.14.1755_PLT-CLF-PRIME_FE_5/5mbps T:06
+ encapsulation dot1q 210 second-dot1q 1771
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5772 l2transport
+ description 0#IXS.14.1756_PLT-CLF_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1772
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.5773 l2transport
+ description 0#IXS.13.12333_PLT-Jimpisoft-PRIME_FE_30/30mbps T:06
+ encapsulation dot1q 210 second-dot1q 1773
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+interface Hu0/5/0/40.5783 l2transport
+ description 0#IXS.14.15732_PLT-AREAINFINITAS_FE_300/300Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1783
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.5786 l2transport
+ description 0#IXS.14.15733_PLT-AREAINFINITAS_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1786
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.5788 l2transport
+ description 0#IXS.13.47217_PLT-MACDONALD-PRIME_FE_260/260Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1788
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_260Mbps
+interface Hu0/5/0/40.5790 l2transport
+ description 0#IXS.13.47225_PLT-MACDONALD_BE_360/360Mbps
+ encapsulation dot1q 210 second-dot1q 1790
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_360Mbps
+interface Hu0/5/0/40.5791 l2transport
+ description 0#IXS.14.27095_PLT-HDES_FE_20/20Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1802
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.5792 l2transport
+ description :#IXS.14.15827_PLT-HDESPD_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1803
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.5841 l2transport
+ description 0#IXS.14.48769_PLT-SBC-PT-OI_BE_10/10mbps
+ encapsulation dot1q 210 second-dot1q 1841
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5846 l2transport
+ description 0#IXS.0.0_PLT-VPN-CTT-VV-CTT__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1846
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5848 l2transport
+ description 0#IXS.0.0_PLT-VPN-SRV-VV-INTERNET__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1848
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5850 l2transport
+ description 0#IXS.14.57002_MMARQUES-CRESPO_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1850
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.5873 l2transport
+ description 0#IXS.16.22027_PLT-VDC-100001009_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1873
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5900 l2transport
+ description IXS.14.72261_ICFB-QA-AIDC_FE_200/200Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1900
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5966 l2transport
+ description 0#IXS.15.16041_PLT-SCML-PRIME_FE_60/60mbps T:06
+ encapsulation dot1q 210 second-dot1q 1966
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_60Mbps
+interface Hu0/5/0/40.5980 l2transport
+ description ABACO-VAR3F#IXS.14.66599_PLT-VAR3F_FE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1980
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.5011 l2transport
+ description APB#IXS.17.19530_PLT-APB-PRD_BE_400/400Mpbs
+ encapsulation dot1q 210 second-dot1q 2011
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.5013 l2transport
+ description APB#IXS.17.19526_PLT-APB-PRD_FE_400/400Mpbs_T:01
+ encapsulation dot1q 210 second-dot1q 2013
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.5243 l2transport
+ description IXS.12.32984_PLT-GALILEO_BE_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 2111
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.5621 l2transport
+ description 0#IXS.14.14784_PLT-PA-ESCONTACT_BE_30/30mbps
+ encapsulation dot1q 210 second-dot1q 1621
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+interface Hu0/5/0/40.5847 l2transport
+ description :#IXS.14.7744_PLT-UNIVEG_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1847
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.5962 l2transport
+ description 0#IXS.15.3581_PLT-NBANCO-GLOBALCHANNEL_BE_5/5mbps
+ encapsulation dot1q 210 second-dot1q 1962
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7049 l2transport
+ description 951007423-MERC.PLT-HIA#IXS.20.86702_PLT-HIA_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1110
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7059 l2transport
+ description 951003171#IXS.16.47532_PLT-FNAC-GCHANNEL__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1146
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7075 l2transport
+ description 951005771#IXS.19.11479_PLT-MERC.GCHANNEL-AGEAS.INT-VPNIP__5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1100
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7076 l2transport
+ description 951003577#IXS.11.200872_PLT-AUCHAN-PICOAS_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1586
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7078 l2transport
+ description 951003581#IXS.15.37734_PLT-AUCHAN-PICOAS_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1588
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7119 l2transport
+ description 0#IXS.19.11441_PLT-AGEAS__5/5Mbps T
+ encapsulation dot1q 210 second-dot1q 1101
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7120 l2transport
+ description 951006048#IXS.19.33929_PLT-VILT_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1102
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7121 l2transport
+ description 951006251#IXS.19.38482_PLT-AGEAS-TEAMS_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1103
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7122 l2transport
+ description 951006253-AGEASDC#IXS.19.38432_PLT-AGEAS-TEAMS_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1104
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7123 l2transport
+ description 951006255#IXS.19.69067_PLT-MCDONALDS_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1105
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7124 l2transport
+ description 951006257#IXS.19.69066_PLT-MCDONALDS_BE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1106
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7700 l2transport
+ description 951010552#IXS.22.53111_PLT-CATORRESVEDRA_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1072
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7069 l2transport
+ description 951003325-AGEAS#IXS.16.58248_PLT-AGEAS_BE_30/30Mbps
+ encapsulation dot1q 210 second-dot1q 1483
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+interface Hu0/5/0/40.1671 l2transport
+ description :#IXS.24.18957_PLT-MAREC_BE_4000/4000Mbps
+ encapsulation dot1q 210 second-dot1q 1671
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4000Mbps
+interface Hu0/5/0/40.1674 l2transport
+ description :#IXS.24.18956_PLT-MAREC_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1674
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.2102 l2transport
+ description :#IXS.12.55848_PLT-MASTERNAUT-FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2102
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.2103 l2transport
+ description :#IXS.00.0000_PLT-ADVANCECARE_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2103
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7011 l2transport
+ description 951002407-SOPROPE.PLT-SOPROPE#IXS.15.26520_PLT-SOPROPE_FE_100Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1074
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7012 l2transport
+ description 951002409-SOPROPE#IXS.15.26522_PLT-SOPROPE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1077
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7018 l2transport
+ description 951002459-SPRINGWATER.HOUSING#IXS.15.29864_PLT-SPRINGWATER_BE_10Mbps
+ encapsulation dot1q 210 second-dot1q 1085
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7019 l2transport
+ description 951002461-SPRINGWATER.HOUSING#IXS.15.29876_PLT-SPRINGWATER_BE_10Mbps
+ encapsulation dot1q 210 second-dot1q 1086
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7020 l2transport
+ description 951002473-SATA.PC-PRD#IXS.15.27991_PLT-SATA-PRD_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 3899
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7021 l2transport
+ description 951002477#IXS.15.29875_PLT-SAGE_FE_50/50Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1088
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7024 l2transport
+ description 951002539#IXS.15.37830_PLT-BPI-CLOUD_FE_100Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1090
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7028 l2transport
+ description 951002590#IXS.16.21581_PLT-BIAL-VDC__400/400Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1093
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.7030 l2transport
+ description 951002599#IXS.15.41461_PLT-PORTEXICTOS_BE_2/2Mbps
+ encapsulation dot1q 210 second-dot1q 1095
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+interface Hu0/5/0/40.7033 l2transport
+ description 951002840#IXS.15.61916_PLT-JANELADIGITAL_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1099
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7039 l2transport
+ description 950002913#IXS.16.11828_PLT-CONSOLA-WEB-SOC__10/10Mbps T:05
+ encapsulation dot1q 210 second-dot1q 1121
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7041 l2transport
+ description 951002923#IXS0.0_PLT-STAROTEIS_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 2514
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7042 l2transport
+ description 951004254#IXS.17.23686_PLT-GALP-EDIFICIOS-PIC__160/160Mbps
+ encapsulation dot1q 210 second-dot1q 1118
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+interface Hu0/5/0/40.7043 l2transport
+ description 951002953#IXS.16.8246_PLT-TELEPIZZA-PRD_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1124
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7044 l2transport
+ description 951002956#IXS.16.14512_PLT-MBCP-MBCPADVMAIL-PRIME__100/100Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1125
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7045 l2transport
+ description 951002958#IXS.16.14522_PLT-MBCP-MBCPADVMAIL-VPNIP__100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1126
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7046 l2transport
+ description 950002960#IXS.16.18159PT_PLT.DBO.GST__50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1127
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7052 l2transport
+ description 951004256#IXS.17.23687_PLT-GALP-IBERICA__50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1140
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7053 l2transport
+ description 951004258#IXS.17.23688_PLT-GALP-VPNIP__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1750
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7054 l2transport
+ description 951003087#IXS.16.37295_PLT-FIGUEIRAPRAIA-VPNIP__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1141
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7055 l2transport
+ description 951003096#IXS.12.30634_PLT_NABEIRO-VPNIP__100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1142
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7056 l2transport
+ description 951003152#IXS.16.44013_PLT-OREY-TELEPAC__200/200Mbps T:08
+ encapsulation dot1q 210 second-dot1q 1143
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7057 l2transport
+ description 951003154#IXS.16.44016_PLT-OREY.VPNIP__1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1144
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7060 l2transport
+ description 951003173#IXS.16.50333_PLT-CTT-GCHANNEL-PIC__3/3Mbps
+ encapsulation dot1q 210 second-dot1q 1147
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+interface Hu0/5/0/40.7061 l2transport
+ description 951003206#IXS.16.53474_PLT-PT-AMS-PRIME__500/500Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1158
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7065 l2transport
+ description 951003266#IXS.16.48034_PLT-AGEAS_BE_4000/4000Mbps
+ encapsulation dot1q 210 second-dot1q 1258
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4000Mbps
+interface Hu0/5/0/40.7066 l2transport
+ description 951003268#IXS.16.21580_PLT-BIAL_FE_600/600Mbps_T:03
+ encapsulation dot1q 210 second-dot1q 1366
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_600Mbps
+interface Hu0/5/0/40.7067 l2transport
+ description 951003299#IXS.16.56204_PLT-SAUDE24-AIDC_FE_500/500Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1369
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7068 l2transport
+ description 951003301-SAUDE24#IXS.16.56226_PLT-SAUDE24_BE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1377
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7071 l2transport
+ description 951003413#IXS.16.61733_PLT-WebSummit-VPNIP__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1581
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7072 l2transport
+ description 951003554#IXS.16.60867_PLT-MERC.GCHANNEL-PRD-INT-FW__10/10Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1582
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7079 l2transport
+ description 951003583#IXS.16.68620_PLT-DGEEC-DGEEC-PRIME_FE_20/20Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1589
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7080 l2transport
+ description 951003585#IXS.16.68617_PLT-DGEEC-VPNIP-ME-NORTE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1601
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7081 l2transport
+ description 951003587#IXS.16.68618_PLT-DGEEC-VPNIP-LVT_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1612
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7082 l2transport
+ description 951003589#IXS.16.68619_PLT-DGEEC-VPNIP-CAA_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1616
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7083 l2transport
+ description 951003591#IXS.16.68616_PLT-DGEEC-VPNIP-2045_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1700
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7084 l2transport
+ description 0#IXS.16.73492_PLT-HDP-CROWN-ALGARVE_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1367
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7085 l2transport
+ description 0#IXS.16.73491_PLT-HDP-CROWN-ALGARVE_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1368
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7086 l2transport
+ description 951003663#IXS.17.275_PLT-DGEEC-VPNIP-VOZ_BE_1/1Mbps
+ encapsulation dot1q 210 second-dot1q 1724
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.7090 l2transport
+ description 951003730#IXS.17.5042_PLT-DGEEC-VPNIP-ORGANISMOS_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1866
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7091 l2transport
+ description 951003750#IXS.17.3560_PLT-FEDRAX-PRIME__400/400Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1868
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.7092 l2transport
+ description 951004535#IXS.17.21064_PLT-LUIS-SIMOES_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1871
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7093 l2transport
+ description 951004537#IXS.17.21164_PLT-LUIS-SIMOES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1876
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7094 l2transport
+ description 951004541#IXS.17.41136_PLT-AGEAS-VPNIP__10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1897
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7095 l2transport
+ description 951004597#IXS.17.50162_PLT-MERC-PLT-SAAS-GLOBALCHANNEL-SAAS__200/200Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1092
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7096 l2transport
+ description 951003809#IXS.16.70134_PLT-2045-VPNIP__200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1887
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7098 l2transport
+ description 951004139#IXS.17.11922_PLT-ALTITUDE-AIDC_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 2451
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7099 l2transport
+ description 951004141#IXS.17.12794_PLT-ALTITUDE-PTNET__100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2453
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7100 l2transport
+ description 951004143#IXS.17.5398_PLT-Montepio-MERC.GCHANNE-INT-VPNIP__5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1888
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7101 l2transport
+ description 951004260#IXS.17.23689_PLT-GALP-SIBS-PIC__1/1Mbps T
+ encapsulation dot1q 210 second-dot1q 1806
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.7102 l2transport
+ description 951004265#IXS.17.20070_PLT-COOPLECNORTE-PRD_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1889
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7103 l2transport
+ description 951004267#IXS.17.20068_PLT-COOPLECNORTE-PRD_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1890
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7106 l2transport
+ description 951004283#IXS.17.28056_PLT-SAUDE24_FE2_120/120Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1619
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_120Mbps
+interface Hu0/5/0/40.7110 l2transport
+ description 951004366#IXS.17.26029_PLT-_OREY-PC-PRD_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1025
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7114 l2transport
+ description 951004533#IXS.17.33515_ORDEMDOSNOTARIOS_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1061
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7115 l2transport
+ description 951004539#IXS.17.33516_PLT-ORDEMDOSNOTARIOS_FE_200/200Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1886
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7116 l2transport
+ description 951004568#IXS.17.21165_PLT-LUISSIMOES-FW_FE_200/200Mbps T:06
+ encapsulation dot1q 210 second-dot1q 1898
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7117 l2transport
+ description 951004570#IXS.17.21166_PLT-LUISSIMOES_FW_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1931
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7125 l2transport
+ description 951006304#IXS.19.69774_PLT-WIPRO_FE_200/200Mbp_T:06
+ encapsulation dot1q 210 second-dot1q 1107
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7126 l2transport
+ description 951006684#IXS.20.1515_PLT-CARAVELA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1108
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7127 l2transport
+ description 951006743#IXS.20.6541_PLT-ORDEMDOSNOTARIOS_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1109
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7488 l2transport
+ description 951004682#IXS.17.71053_PLT-ACCENTURE-AGEAS_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 2053
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7489 l2transport
+ description 951004684#IXS.17.71075_PLT-AGEAS_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 2055
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7490 l2transport
+ description 951004745#IXS.17.51646_PLT-GALP-INET_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 2057
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7491 l2transport
+ description 951004755#IXS.17.45414_PLT-MULTICENCO_FE_20/20Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1027
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7492 l2transport
+ description 951004757#IXS.17.45427_PLT-MULTICENCO_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 2060
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7493 l2transport
+ description 951004759#IXS.17.45422_PLT-MULTICENCO-VOIP_BE_1/1Mbps
+ encapsulation dot1q 210 second-dot1q 2062
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.7494 l2transport
+ description 951004772#IXS.17.84086_PLT-CA-GLOBALCHANNEL-PIC_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 2065
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7495 l2transport
+ description 951004786#IXS.17.64437_PLT-CENFIM-PRD_BE_400/400Mbps
+ encapsulation dot1q 210 second-dot1q 2067
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.7496 l2transport
+ description 951004788#IXS.17.64465_PLT-CENFIM-PRD_FE_400/400Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2069
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+interface Hu0/5/0/40.7497 l2transport
+ description 951004802#IXS.17.37704_PLT-TIMORTELECOM_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2072
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7499 l2transport
+ description 951004837#IXS.18.6455_PLT-ZEUGMA-Cloud_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2079
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7501 l2transport
+ description 951004929#IXS.17.76809_PLT-MFCR-PRD_FE_4/4Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2090
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.7502 l2transport
+ description 951004931#IXS.0.0_PLT-MFCR-PRD_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2092
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7503 l2transport
+ description 951004933#IXS.18.16338_PLT-BdPortugal_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2094
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7504 l2transport
+ description 951005106#IXS.18.36167_PLT-GALP-VIDEOCONFERENCE-PRD_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2106
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7505 l2transport
+ description 951005108#IXS.18.36166_PLT-GALP-VIDEOCONFERENCE-PRD_BE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2108
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7510 l2transport
+ description 951005359#IXS.18.37609_PLT-PRODIPANI_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2113
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7514 l2transport
+ description 951005497#IXS.18.40136_PLT-AQUAPOR_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1485
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7515 l2transport
+ description 951005499#IXS.18.40132_PLT-AQUAPOR_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 1835
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7518 l2transport
+ description 951005509#IXS.18.59349_PLT-SVALE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2123
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7519 l2transport
+ description 951005520#IXS.18.63365_PLT-SVALE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 2003
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7521 l2transport
+ description 951005499#IXS.18.40135_PLT-AQUAPOR_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1729
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7522 l2transport
+ description 951005562#IXS.18.40133_PLT-AQUAPOR_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 2127
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7523 l2transport
+ description 951005600#IXS.18.50388_PLT-AGEAS_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1148
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7527 l2transport
+ description 951005622#IXS.0_PLT-D4B-PRD_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2136
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7529 l2transport
+ description 951005628-PROLATO.PC-PRD#IXS.18.82646_PLT-PROLATO_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2139
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7530 l2transport
+ description 951005773#IXS.18.87595_PLT-ADENE_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1219
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7531 l2transport
+ description 951005776#IXS.18.87640_PLT-ADENE_BE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1384
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7532 l2transport
+ description 951005809#IXS.19.49215_PLT-HPA_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1529
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7533 l2transport
+ description 951005813#IXS.19.7077_PLT-VISAODOTEMPO_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1856
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7535 l2transport
+ description 951005884#IXS.19.17736_PLT-BPO-SAMS_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1862
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7536 l2transport
+ description 951005888#IXS.19.21128_PLT-METACASE_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1864
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7537 l2transport
+ description 951005922#IXS.19.15768_PLT-ARMAZENS-REIS-PRD_FE_300/300Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1279
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7538 l2transport
+ description 951005924#IXS.19.15769_PLT-ARMAZENS-REIS-PRD_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1481
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7539 l2transport
+ description 951005928#IXS.19.31660_PLT-SOGRAPE_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 1867
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7540 l2transport
+ description 951005932#IXS.19.11491_PLT-ALTITUDE-CALLCENTER-PIC_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2168
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7541 l2transport
+ description 951005934#IXS.19.11433_PLT-ALTITUDE-CALLCENTER-PIC_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2170
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7542 l2transport
+ description 951005936#IXS.19.11417_PLT-ALTITUDE-CALLCENTER-PIC_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2172
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7544 l2transport
+ description 951006028#IXS.19.23584_PLT-VISAODOTEMPO_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2175
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7545 l2transport
+ description 951006058#IXS.19.8949_PLT-ALTITUDE-CALLCENTER-PIC_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 2185
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7549 l2transport
+ description 951006221#IXS.19.58515_PLT-FUNDACAO-CHAMPALIMAUD_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2023
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7551 l2transport
+ description 951006316#IXS.19.52584_PLT-SGLCORPORATE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2031
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7552 l2transport
+ description 951006318#IXS.19.52585_PLT-SGLCORPORATE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 2207
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7553 l2transport
+ description 951006329#IXS.19.68535_PLT-SATA-ALTITUDE_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2210
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7554 l2transport
+ description 951006342#IXS.19.76841_PLT-GIINSURANCE_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 2214
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7555 l2transport
+ description 951006344#IXS.19.84460_PLT-McDonalds_BE_160/160Mbps
+ encapsulation dot1q 210 second-dot1q 2212
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+interface Hu0/5/0/40.7557 l2transport
+ description 951006586#IXS.19.80866_PLT-FARMINVESTE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2230
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7558 l2transport
+ description 951006588#IXS.19.80848_PLT-FARMINVESTE_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 2232
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7559 l2transport
+ description 951006770#IXS.20.5191_PLT-DIVULTEC_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1278
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7560 l2transport
+ description 951006774#IXS.19.100047_PLT-SOPROPE-FW_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1303
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7561 l2transport
+ description 951006881# IXS.19.100147_PLT-SOPROPE-FW_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2248
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7571 l2transport
+ description 951006919#IXS.20.2728_PLT-SMAS-MAFRA_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2266
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7572 l2transport
+ description 951006921#IXS.20.2727_PLT-SMAS-MAFRA_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 2268
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7573 l2transport
+ description 951006931#IXS.20.33474_PLT-2045_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2270
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7574 l2transport
+ description 951006933#IXS.20.33216_PLT-2045_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 2272
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7576 l2transport
+ description 951006947#IXS.20.27498_PLT-BES_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2276
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7577 l2transport
+ description 951006953#IXS.20.27499_PLT-BES_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2278
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7579 l2transport
+ description 951006957#IXS.19.97305_PLT-SLBENFICA_BE_2000/2000Mbps
+ encapsulation dot1q 210 second-dot1q 2282
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7580 l2transport
+ description 951006959#IXS.19.97306_PLT-SLBENFICA_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2284
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7583 l2transport
+ description 951006969#IXS.19.88522_PLT-GCHANNEL-BNPPARIBAS_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 2290
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7585 l2transport
+ description 951006989#IXS.20.42768_PLT-HCS-IMT_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1723
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7586 l2transport
+ description 951006991#IXS.20.43065_PLT-IMT_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1777
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7589 l2transport
+ description 951007011#IXS.20.25674_PLT-SpringWater_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2074
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7590 l2transport
+ description 951007073#IXS.20.65320_PLT-IMT_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 2292
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7591 l2transport
+ description 951007075#IXS.20.65210_PLT-IPSERVE_BE_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 2379
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.7594 l2transport
+ description 951007284#IXS.20.58893_PLT-FARMINVEST_FE_250/250Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2422
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_250Mbps
+interface Hu0/5/0/40.7595 l2transport
+ description 951007286#IXS.20.67949_PLT-FARMINVEST_BE_250/250Mbps
+ encapsulation dot1q 210 second-dot1q 2431
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_250Mbps
+interface Hu0/5/0/40.7596 l2transport
+ description 951007288#IXS.20.69810_PLT-INFORMA-DB_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 2436
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7598 l2transport
+ description 951007301#IXS.20.52741_PLT-BRISA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 2466
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7599 l2transport
+ description 951007303#PLT-CMC-PRD_FE
+ encapsulation dot1q 2613
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7600 l2transport
+ description 951007309#IXS.20.62479 _PLT-CA-SERVICOS_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2655
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7602 l2transport
+ description 951007323#IXS.18.18491_PLT-GALP-DR_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 2674
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7604 l2transport
+ description 951007435#IXS.20.25802_PLT-WAMOS_BE_1/1Mbps
+ encapsulation dot1q 210 second-dot1q 2676
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+interface Hu0/5/0/40.7605 l2transport
+ description 951007437#IXS.23.27019_PLT-HIA_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1316
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7609 l2transport
+ description 951007453#IXS.20.96762_PLT-BGP_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2678
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7610 l2transport
+ description 951007455#IXS.20.96763_PLT-BGP_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 2689
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7611 l2transport
+ description 951007457#IXS.20.93332_PLT-EMAC_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2748
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7612 l2transport
+ description 951007459#IXS.20.93349_PLT-EMAC_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 3192
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7613 l2transport
+ description 951007463#IXS.20.101579_PLT-MAI_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 3480
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7617 l2transport
+ description 951007545#IXS.21.10229_PLT-CHTAD_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 3487
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7618 l2transport
+ description 951007583#IXS.21.12675_PLT-AUCHAN-PICOAS_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1076
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7619 l2transport
+ description 951007585#IXS.21.12676_PLT-AUCHAN-PICOAS_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1836
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7620 l2transport
+ description 951007587#IXS.20.88355_PLT-DPV-PICCOV_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 3560
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7622 l2transport
+ description 951007595#IXS.21.5346_PLT-CREATE-BUSINESS_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 3616
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7623 l2transport
+ description 951007597#IXS.21.5373_PLT-CREATE-BUSINESS_BE_3000/3000Mbps
+ encapsulation dot1q 210 second-dot1q 3666
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3000Mbps
+interface Hu0/5/0/40.7624 l2transport
+ description 951007599#IXS.21.5380_PLT-CREATE-BUSINESS_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1011
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7625 l2transport
+ description 951007613#IXS.16.81151_PLT-CREATE-BUSINESS_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1013
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7628 l2transport
+ description 951007633#IXS.21.10923_PLT-AUTOADESIVOS_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1023
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7630 l2transport
+ description 951007659#IXS.21.5043_PLT-DOCAPESCA_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 1725
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7631 l2transport
+ description 951007661#IXS.21.5049_PLT-DOCAPESCA_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1935
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7632 l2transport
+ description 951007663#IXS.21.4921_PLT-DOCAPESCA_BE_40/40Mbps
+ encapsulation dot1q 210 second-dot1q 2056
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+interface Hu0/5/0/40.7633 l2transport
+ description 951007665#IXS.21.5050_PLT-DOCAPESCA_FE_40/40Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 881
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+interface Hu0/5/0/40.7635 l2transport
+ description 951007697#IXS.21.25738_PLT-WFM-B2B_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 883
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7638 l2transport
+ description 951007711#IXS.21.42243_PLT-SPMS_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 889
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7639 l2transport
+ description 951007717#IXS.21.43843_PLT-RNA_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 891
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7640 l2transport
+ description 951007719#IXS.21.43841_PLT-RNA_FE_20/20Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 893
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7641 l2transport
+ description 951007741#IXS.21.26388_PLT-HDP-CROWN-ALGARVE_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 895
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7642 l2transport
+ description 951007745#IXS.21.26384_PLT-HDP-CROWN-ALGARVE_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 897
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7643 l2transport
+ description 951007931#IXS.21.38915_PLT-INCM_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 899
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7644 l2transport
+ description 951007933#IXS.21.41264_PLT-BAS3INV_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 902
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7645 l2transport
+ description 951007935#IXS.21.41263_PLT-BAS3INV_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 907
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7646 l2transport
+ description 951007943#IXS.21.58772_PLT-PAULSTRICKERSA-DR_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 909
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7647 l2transport
+ description 951007951#IXS.21.25737_PLT-WFM-B2B_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 911
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7648 l2transport
+ description 951007971#IXS.21.50532_PLT-AGEAS_BE_160/160Mbps
+ encapsulation dot1q 210 second-dot1q 913
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7649 l2transport
+ description 951007973#IXS.21.50519_PLT-AGEAS_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 915
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7651 l2transport
+ description 951007983#IXS.21.70337_PLT-WFM-B2B_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 919
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7652 l2transport
+ description 951007987#IXS.21.65601_PLT-PESTANA_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 921
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7653 l2transport
+ description 951007989#IXS.21.49253_PLT-MLIMITS-DR_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 923
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7654 l2transport
+ description 951007991#IXS.21.49254_PLT-MLIMITS-DR_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 925
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7655 l2transport
+ description 951008001#IXS.21.75956_PLT-AGEAS_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 927
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7656 l2transport
+ description 951008007#IXS.21.81021_PLT-AGEAS_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 929
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7657 l2transport
+ description 951008011#IXS.21.79561_PLT-AUCHAN-PICOAS_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 931
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7658 l2transport
+ description 951008013#IXS.21.79588_PLT-AUCHAN-PICOAS_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 933
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+interface Hu0/5/0/40.7661 l2transport
+ description 951008150#IXS.21.81741_PLT-AGEAS_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 939
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7662 l2transport
+ description 951008152#IXS.21.81774_PLT-AGEAS_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 941
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7663 l2transport
+ description 951008164#IXS.21.75754_PLT-WFM-B2B_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 943
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7664 l2transport
+ description 951008168#IXS.21.79713_PLT-HIFLY_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 945
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7665 l2transport
+ description 951008170#IXS.21.83804_PLT-UNICAMBIO_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 947
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7666 l2transport
+ description 951008172#IXS.21.83810_PLT-UNICAMBIO_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 949
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7667 l2transport
+ description 951008174#IXS.21.81777_PLT-PAULSTRICKERSA-DR_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 951
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7668 l2transport
+ description 951008182#IXS.21.75752_PLT-WFM-B2B_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 935
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7669 l2transport
+ description 951008188#IXS.21.89478_PLT-FUNDACAO-CHAMPALIMAUD_FE_10/10Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 937
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7670 l2transport
+ description 951008190#IXS.21.89479_PLT-FUNDACAO-CHAMPALIMAUD_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 953
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7671 l2transport
+ description 951008200#IXS.21.88379_PLT-PESTANA-CA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 955
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7672 l2transport
+ description 951008202#IXS.21.88378_PLT-PESTANA-CA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 957
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7673 l2transport
+ description 951008204#IXS.21.88377_PLT-PESTANA-CA_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 959
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7674 l2transport
+ description 951008214#IXS.21.94475_PLT-RMDSS_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 961
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7675 l2transport
+ description 951008218#IXS.21.13333_PLT-ERT-TEXTIL_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 963
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7676 l2transport
+ description 951008222#IXS.21.81605_PLT-ROBBIALAC_BE_800/800Mbps
+ encapsulation dot1q 210 second-dot1q 965
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_800Mbps
+interface Hu0/5/0/40.7677 l2transport
+ description 951008224#IXS.21.48435_PLT-ROBBIALAC_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 967
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7678 l2transport
+ description 951008226#IXS.21.75461_PLT-CRISAL_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 969
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7679 l2transport
+ description 951008228#IXS.21.75455_PLT-CRISAL_FE_10/10Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 971
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7680 l2transport
+ description 951008232#IXS.21.86238_PLT-GFI-INETUM_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 973
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7681 l2transport
+ description 951008274#IXS.22.692_PLT-MUDUM_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 975
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7682 l2transport
+ description 951008276#IXS.22.694_PLT-MUDUM_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1470
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7683 l2transport
+ description 951008272#IXS.22.13595_PLT-MUDUM_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 1478
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7684 l2transport
+ description 951008278#IXS.22.13557_PLT-MUDUM_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1484
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7685 l2transport
+ description 951008286#IXS.22.17447_PLT-ORDEMDOSNOTARIOS_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1625
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7686 l2transport
+ description 951008314#IXS.21.94616_PLT-CEPSA_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1491
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7687 l2transport
+ description 951008316#IXS.22.322_PLT-CEPSA_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1794
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7688 l2transport
+ description 951008318#IXS.21.94618_PLT-CEPSA_BE_5/5Mbps
+ encapsulation dot1q 210 second-dot1q 1995
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+interface Hu0/5/0/40.7689 l2transport
+ description 951008320#IXS.21.94617_PLT-CEPSA_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1997
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7690 l2transport
+ description 951008323#IXS.22.323_PLT-CEPSA_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2401
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7691 l2transport
+ description 951008342#IXS.22.24803_PLT-SCML_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1583
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7692 l2transport
+ description 951010404#IXS.22.35780_PLT-FORCHEM_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1585
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7693 l2transport
+ description 951010420#IXS.22.45352_PLT-RESPOL2_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1083
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7694 l2transport
+ description 951010422#IXS.22.45347_PLT-RESPOL2_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1972
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7695 l2transport
+ description 951010424#IXS.22.42597_PLT-RCSANCHES_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1974
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7696 l2transport
+ description 951010426#IXS.22.42598_PLT-RCSANCHES_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1976
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7697 l2transport
+ description 951010436#IXS.22.37248_PLT-INCM_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 2078
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7698 l2transport
+ description 951010442#IXS.22.36435_PLT-INCM_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1393
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7701 l2transport
+ description 951010554#IXS.22.58785_PLT-MAH_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1073
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7702 l2transport
+ description 951010560#IXS.22.55451_PLT-2045_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1060
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7703 l2transport
+ description 951010562#IXS.22.55453_PLT-2025_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1187
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7704 l2transport
+ description 951010604#IXS.22.80917_PLT-FONTEOS_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1358
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7705 l2transport
+ description 951010606#IXS.22.80916_PLT-FONTEOS_FE_10/10Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1452
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7706 l2transport
+ description 951010764#IXS.22.64340_PLT-AMBIMED_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1217
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7707 l2transport
+ description 951010776#IXS.23.10556_PLT-CA-SEGUROS_FE_20/20Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1196
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7708 l2transport
+ description 951010778#IXS.23.10557_PLT-CA-SEGUROS_BE_20/20Mbps
+ encapsulation dot1q 210 second-dot1q 1365
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7712 l2transport
+ description 951010915#IXS.12.6951_PLT-VIPHOTELS_FE_1000/1000_T:06
+ encapsulation dot1q 210 second-dot1q 905
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7713 l2transport
+ description :#IXS.23.51434_PLT-ALRAA_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1171
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7714 l2transport
+ description 951011003#IXS.23.60634_PRT10-MERC-PRIME1_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1370
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7715 l2transport
+ description 951011069#IXS.23.41955_PLT-LINK-CONSULTING-PRD_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1243
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7716 l2transport
+ description 951011079#IXS.23.41957_PLT-LINK-CONSULTING-PRD_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1527
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7717 l2transport
+ description 951011114#IXS.23.35550_PLT-ALTICE-FTTH_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 1156
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7718 l2transport
+ description 951011116#IXS.23.56540_PLT-ALTICE-FTTH_FE_50/50Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1398
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7719 l2transport
+ description 951011155#IXS.23.64148_PLT-NIW_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1162
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7720 l2transport
+ description 951011157#IXS.24.5256_PLT-ORSYSTEMS_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1402
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7721 l2transport
+ description 951011161#IXS.23.73243_PLT-PETROTEC-DR_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1416
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7722 l2transport
+ description 951011163#IXS.23.73238_PLT-PETROTEC-DR_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1418
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7723 l2transport
+ description 951011165#IXS.23.76334_PLT-CEDIS_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1424
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7724 l2transport
+ description 951011167#IXS.23.76327_PLT-CEDIS_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1426
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7725 l2transport
+ description 951011211#IXS.23.44574_PLT-TBFILES_BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1428
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7726 l2transport
+ description 951011213#IXS.23.44911_PLT-TBFILES_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1430
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7727 l2transport
+ description 951011227#IXS.24.5256_PLT-MEOENERGIA_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1649
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7728 l2transport
+ description 951011233#IXS.24.16752_PLT-UMANXPERT_FE_20/20Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1652
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+interface Hu0/5/0/40.7729 l2transport
+ description 951011251#IXS.24.26169_PLT-LINK-CONSULTING-PRD_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1658
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7730 l2transport
+ description 951011253#IXS.24.18425_PLT-ATLANTICONLINE_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1657
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+interface Hu0/5/0/40.7731 l2transport
+ description 951011255#IXS.24.18424_PLT-ATLANTICONLINE_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1656
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7733 l2transport
+ description #IXS.16.48046_PLT-AGEAS_FE_8000/8000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1676
+ rewrite ingress tag pop 2 symmetric
+interface Hu0/5/0/40.7734 l2transport
+ description #IXS.16.48047_PLT-AGEAS_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1677
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7735 l2transport
+ description 951003266#IXS.16.48034_PLT-AGEAS_BE_8000/8000Mbps
+ encapsulation dot1q 210 second-dot1q 1678
+ rewrite ingress tag pop 2 symmetric
+interface Hu0/5/0/40.7736 l2transport
+ description :#PLT-CMC-PRD
+ encapsulation dot1q 1666
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7737 l2transport
+ description 0#IXS.24.59358_PLT-IMPRESA_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1681
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7738 l2transport
+ description #PLT-AUCHAN-PICOAS
+ encapsulation dot1q 1933
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7739 l2transport
+ description :#IXS.24.44283_PLT-AMBIMED_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1684
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7740 l2transport
+ description :#IXS.24.44280_PLT-AMBIMED_BE2_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 1686
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+interface Hu0/5/0/40.7742 l2transport
+ description :#IXS.24.68423_PLT-DGITA_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1692
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7743 l2transport
+ description :#IXS.24.68422_PLT-DGITA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1689
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7744 l2transport
+ description :#IXS.24.66079_PLT-OCC-TOCONLINE_FE_4000/4000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3189
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4000Mbps
+interface Hu0/5/0/40.7745 l2transport
+ description :#IXS.25.3337_PLT-SATA_BE2_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1696
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7746 l2transport
+ description :#IXS.25.3336_PLT-SATA_FE2_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1698
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7747 l2transport
+ description :#IXS.24.66884_PLT-LUSIGEL_BE_50/50Mbps
+ encapsulation dot1q 210 second-dot1q 3613
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+interface Hu0/5/0/40.7748 l2transport
+ description PLT-RETABET_FE
+ encapsulation dot1q 1699
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7749 l2transport
+ description :#IXS.25.6907_PLT-2045-2045SEGUR-BE2_4/4Mbps
+ encapsulation dot1q 210 second-dot1q 3617
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+interface Hu0/5/0/40.7750 l2transport
+ description #IXS.25.10115_PLT-TRUST_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 3621
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7751 l2transport
+ description IXS.25.10114_PLT-TRUST_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3622
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+interface Hu0/5/0/40.7752 l2transport
+ description :#IXS.25.9536_PLT-LINK-CONSULTING-PRD_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3625
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Gbps
+interface Hu0/5/0/40.7753 l2transport
+ description :#IXS.25.9537_PLT-LINK-CONSULTING-PRD_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 3627
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7754 l2transport
+ description :#IXS.25.20505_PLT-SERVILUSA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 3629
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7755 l2transport
+ description :#IXS.25.20503_PLT-SERVILUSA_FE_10/10Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3630
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+interface Hu0/5/0/40.7756 l2transport
+ description #IXS.25.27323_PLT-SOVENA-SDWAN_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 3641
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7757 l2transport
+ description #IXS.25.27316_PLT-SOVENA-SDWAN_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3637
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7758 l2transport
+ description #IXS.25.27322_PLT-SOVENA-SDWAN_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3639
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+interface Hu0/5/0/40.7759 l2transport
+ description :#IXS.25.25868_PLT-AGS-PRD_FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3650
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+interface Hu0/5/0/40.7760 l2transport
+ description #PLT-EDPGESTAO_AIDC_FE
+ encapsulation dot1q 3645
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7761 l2transport
+ description #PLT-EDPGESTAO_AIDC_BE
+ encapsulation dot1q 3643
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7762 l2transport
+ description PLT-ANACOM-FE
+ encapsulation dot1q 3479
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7763 l2transport
+ description #PLT-SUMMERCOLOURS_AIDC-BE
+ encapsulation dot1q 3654
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7764 l2transport
+ description #PLT-SUMMERCOLOURS_AIDC_FE
+ encapsulation dot1q 3656
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7765 l2transport
+ description #PLT-BPG_AIDC-BE
+ encapsulation dot1q 3651
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7766 l2transport
+ description AGEAS-ONECLINICS-BE
+ encapsulation dot1q 1688
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7767 l2transport
+ description PLT-LINK-CON_BE2
+ encapsulation dot1q 2256
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7768 l2transport
+ description PLT-LINK-CONSULTING
+ encapsulation dot1q 1131
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7769 l2transport
+! service-policy output SHAPE_1000Mbps
+ description IXS.25.38530_PLT-BAS3INV_BE_1000/1000Mbps
+ encapsulation dot1q 3658
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7770 l2transport
+! service-policy output SHAPE_1000Mbps
+ description IXS.25.38529_PLT-BAS3INV_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 3660
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7773 l2transport
+ description DRJOAQUIMCHAVES-FE
+ encapsulation dot1q 1232
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7774 l2transport
+ description PLT-JMR-FE
+ encapsulation dot1q 1053
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7775 l2transport
+ description PLT-JMR-BE
+ encapsulation dot1q 1050
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7776 l2transport
+! service-policy output SHAPE_200Mbps
+ description #PLT-NIW_AIDC_FE
+ encapsulation dot1q 3526
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7777 l2transport
+! service-policy output SHAPE_1000Mbps
+ description #PLT-SGF_AIDC-BE
+ encapsulation dot1q 3662
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7778 l2transport
+ description MEOENERGIA-ENERGYLABS-BE
+ encapsulation dot1q 1049
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7779 l2transport
+ description CMC-PRD-FE3
+ encapsulation dot1q 1052
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7780 l2transport
+ description CMC-PRD-BE3
+ encapsulation dot1q 1068
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7781 l2transport
+ description :#IXS.26.12968_PLT-SALUS_BE_500/500Mbps
+ encapsulation dot1q 1173
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7782 l2transport
+ description :#IXS.26.12953_PLT-SALUS_FE_200/200Mbps_T:06
+ encapsulation dot1q 1174
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7783 l2transport
+! service-policy output SHAPE_1000Mbps
+ description :#IXS.26.10319_PLT-CMMOITA_AIDC-BE_1000/1000Mbps
+ encapsulation dot1q 3403
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7784 l2transport
+! service-policy output SHAPE_1000Mbps
+ description :#IXS.26.10291_PLT-CMMOITA_AIDC-FE_1000/1000Mbps_T:06
+ encapsulation dot1q 3437
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7785 l2transport
+ description PLT-MEO-VDCS-FE
+ encapsulation dot1q 2707
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7786 l2transport
+ description #PLT-HDPALGARVE_BE
+ encapsulation dot1q 2710
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7787 l2transport
+ description PLT-NIW-RIGOR-BE
+ encapsulation dot1q 1667
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7788 l2transport
+ description PLT-FARMINVEST_BE
+ encapsulation dot1q 1838
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7789 l2transport
+ description PLT-FARMINVEST-FE
+ encapsulation dot1q 1839
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7790 l2transport
+ description :#IXS.25.56048_PLT-MAI_HDM_BE_200/200Mbps
+ encapsulation dot1q 2713
+ rewrite ingress tag pop 1 symmetric
+interface Hu0/5/0/40.7791 l2transport
+ description PLT-SGF-FE
+ encapsulation dot1q 1129
+ rewrite ingress tag pop 1 symmetric

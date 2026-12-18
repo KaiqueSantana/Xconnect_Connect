@@ -1,0 +1,20 @@
+!PCAIDCRT01B
+!
+Configure terminal
+!
+l2vpn xconnect group prt6
+ p2p prt6_v1469
+  No interface TenGigE0/0/0/1.1469 
+  No interface TenGigE0/0/0/3.1469 
+ p2p prt6_v1514
+  No interface TenGigE0/0/0/1.1514 
+  No interface TenGigE0/0/0/3.1514 
+ exit
+no p2p prt6_v1469
+no p2p prt6_v1514
+!
+No interface TenGigE0/0/0/1.1469 l2transport
+No interface TenGigE0/0/0/3.1469 l2transport
+!
+No interface TenGigE0/0/0/1.1514 l2transport
+No interface TenGigE0/0/0/3.1514 l2transport

@@ -1,0 +1,7049 @@
+!!START_INT:TenGigE0/0/0/1.700
+
+Mon May 25 15:05:54.185 GMT-1
+interface TenGigE0/0/0/1.700 l2transport
+ description PLT-HOTELALTIS_BE
+ encapsulation dot1q 700
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.700
+
+Mon May 25 15:05:56.099 GMT-1
+interface TenGigE0/0/0/3.700 l2transport
+ description 0#IXS.12.22675_PLT-HOTELALTIS_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 700
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.718
+
+Mon May 25 15:05:57.978 GMT-1
+interface TenGigE0/0/0/1.718 l2transport
+ description CCAgricola.Parceiro.1-BE
+ encapsulation dot1q 718
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.718
+
+Mon May 25 15:05:59.883 GMT-1
+interface TenGigE0/0/0/3.718 l2transport
+ description 0#IXS.0.0_PLT-CCAgricolaParceiro1_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 718
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.720
+
+Mon May 25 15:06:01.798 GMT-1
+interface TenGigE0/0/0/1.720 l2transport
+ description CCAgricola.Parceiro.2-BE
+ encapsulation dot1q 720
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.720
+
+Mon May 25 15:06:03.716 GMT-1
+interface TenGigE0/0/0/3.720 l2transport
+ description 0#IXS.0.0_PLT-CCAgricolaParceiro2_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 720
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.754
+
+Mon May 25 15:06:05.693 GMT-1
+interface TenGigE0/0/0/1.754 l2transport
+ description ROBOT_Euroatlantic
+ encapsulation dot1q 754
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.754
+
+Mon May 25 15:06:07.611 GMT-1
+interface TenGigE0/0/0/3.754 l2transport
+ description 0#IXS0.0_PLT-ROBOT-Euroatlantic__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 754
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.756
+
+Mon May 25 15:06:09.515 GMT-1
+interface TenGigE0/0/0/1.756 l2transport
+ description ROBOT_Robot
+ encapsulation dot1q 756
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.756
+
+Mon May 25 15:06:11.406 GMT-1
+interface TenGigE0/0/0/10.756 l2transport
+ description :#IXS.12.28454_PLT-ROBOT-PRD_BE_300/300mbps
+ encapsulation dot1q 206 second-dot1q 756
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.758
+
+Mon May 25 15:06:13.300 GMT-1
+interface TenGigE0/0/0/1.758 l2transport
+ description ROBOT_RobotInternet
+ encapsulation dot1q 758
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.758
+
+Mon May 25 15:06:15.191 GMT-1
+interface TenGigE0/0/0/10.758 l2transport
+ description :#IXS.12.2614_PLT-ROBOT-PRD_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 758
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.764
+
+Mon May 25 15:06:17.082 GMT-1
+interface TenGigE0/0/0/1.764 l2transport
+ description CCAgricola.be->VPN.CCAMFENACAM
+ encapsulation dot1q 764
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.764
+
+Mon May 25 15:06:18.966 GMT-1
+interface TenGigE0/0/0/3.764 l2transport
+ description 0#IXS.0.0_PLT-CCAgricolaVPN_be_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 764
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1122
+
+Mon May 25 15:06:20.858 GMT-1
+interface TenGigE0/0/0/1.1122 l2transport
+ description IXS.15.38595_SFR-MultiCLI_4/4mbps
+ encapsulation dot1q 1122
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1122
+
+Mon May 25 15:06:22.765 GMT-1
+interface TenGigE0/0/0/8.1122 l2transport
+ description 0#IXS.15.38595_PLT-SFR-MultiCLI__4/4mbps
+ encapsulation dot1q 206 second-dot1q 1122
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1124
+
+Mon May 25 15:06:24.678 GMT-1
+interface TenGigE0/0/0/1.1124 l2transport
+ description IXS.15.38604_SFR-MultiCLI_4/4mbps
+ encapsulation dot1q 1124
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1124
+
+Mon May 25 15:06:26.572 GMT-1
+interface TenGigE0/0/0/8.1124 l2transport
+ description 0#IXS.15.38604_PLT-SFR-MultiCLI__4/4mbps
+ encapsulation dot1q 206 second-dot1q 1124
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1126
+
+Mon May 25 15:06:28.466 GMT-1
+interface TenGigE0/0/0/1.1126 l2transport
+ description IXS.15.30211_PLT-ALRAA_BE_10/10Mbps
+ encapsulation dot1q 1126
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1126
+
+Mon May 25 15:06:30.373 GMT-1
+interface TenGigE0/0/0/8.1126 l2transport
+ description 0#IXS.15.30211_PLT-ALRAA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1126
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1132
+
+Mon May 25 15:06:32.256 GMT-1
+interface TenGigE0/0/0/1.1132 l2transport
+ description IXS.15.57166_CAGRICOLA-LOGS-10
+ encapsulation dot1q 1132
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1132
+
+Mon May 25 15:06:34.154 GMT-1
+interface TenGigE0/0/0/8.1132 l2transport
+ description 0#IXS.15.57166_PLT-CAGRICOLA-LOGS__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1132
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1135
+
+Mon May 25 15:06:36.050 GMT-1
+interface TenGigE0/0/0/1.1135 l2transport
+ description IXS.16.58260_AGEAS-NMC-10
+ encapsulation dot1q 1135
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1135
+
+Mon May 25 15:06:37.966 GMT-1
+interface TenGigE0/0/0/8.1135 l2transport
+ description 0#IXS.16.58260_PLT-AGEAS_BE_30/30Mbps Tdescription IXS.16.58260_PLT-AGEAS_BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1135
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1138
+
+Mon May 25 15:06:39.849 GMT-1
+interface TenGigE0/0/0/1.1138 l2transport
+ description IXS.16.59046_ACOREANA-MCLIENTE
+ encapsulation dot1q 1138
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1138
+
+Mon May 25 15:06:41.757 GMT-1
+interface TenGigE0/0/0/8.1138 l2transport
+ description 0#IXS.16.59046_PLT-ACOREANA-MCLIENTE__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1138
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1308
+
+Mon May 25 15:06:43.650 GMT-1
+interface TenGigE0/0/0/1.1308 l2transport
+ description PLT-AMA_FE
+ encapsulation dot1q 1308
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1308
+
+Mon May 25 15:06:45.541 GMT-1
+interface TenGigE0/0/0/10.1308 l2transport
+ description :#IXS.24.64268_PLT-AMA_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1308
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1318
+
+Mon May 25 15:06:47.427 GMT-1
+interface TenGigE0/0/0/1.1318 l2transport
+ description galp-entigere
+ encapsulation dot1q 1318
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1318
+
+Mon May 25 15:06:49.320 GMT-1
+interface TenGigE0/0/0/3.1318 l2transport
+ description 0#IXS.0.0_PLT-galp-entigere__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1318
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1320
+
+Mon May 25 15:06:51.244 GMT-1
+interface TenGigE0/0/0/1.1320 l2transport
+ description PAs-VOIP-BE
+ encapsulation dot1q 1320
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1320
+
+Mon May 25 15:06:53.135 GMT-1
+interface TenGigE0/0/0/3.1320 l2transport
+ description 0#IXS.0.0_PLT-PAs-VOIP_BE_8/8Mbps
+ encapsulation dot1q 206 second-dot1q 1320
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1326
+
+Mon May 25 15:06:55.023 GMT-1
+interface TenGigE0/0/0/1.1326 l2transport
+ description primedrinks
+ encapsulation dot1q 1326
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1326
+
+Mon May 25 15:06:56.916 GMT-1
+interface TenGigE0/0/0/3.1326 l2transport
+ description 0#IXS.0.0_PLT-Avibom_be_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1326
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1330
+
+Mon May 25 15:06:58.797 GMT-1
+interface TenGigE0/0/0/1.1330 l2transport
+ description hipogest-hertz
+ encapsulation dot1q 1330
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1330
+
+Mon May 25 15:07:00.695 GMT-1
+interface TenGigE0/0/0/3.1330 l2transport
+ description 0#IXS.0.0_PLT-hipogest-hertz__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1330
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1334
+
+Mon May 25 15:07:02.584 GMT-1
+interface TenGigE0/0/0/1.1334 l2transport
+ description CSOLICITADORES.BE
+ encapsulation dot1q 1334
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1334
+
+Mon May 25 15:07:04.476 GMT-1
+interface TenGigE0/0/0/3.1334 l2transport
+ description 0#IXS.10.167662_PLT-CAMARA-SOLICITADORES_BE_200/200mbps
+ encapsulation dot1q 206 second-dot1q 1334
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1338
+
+Mon May 25 15:07:06.392 GMT-1
+interface TenGigE0/0/0/1.1338 l2transport
+ description IDC-PRT6SW01a-Lactogal-be
+ encapsulation dot1q 1338
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1338
+
+Mon May 25 15:07:08.272 GMT-1
+interface TenGigE0/0/0/3.1338 l2transport
+ description 0#IXS.0.0_PLT-IDC-PRT6SW01a-Lactogal_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1338
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1342
+
+Mon May 25 15:07:10.164 GMT-1
+interface TenGigE0/0/0/1.1342 l2transport
+ description e-abms-priv
+ encapsulation dot1q 1342
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1342
+
+Mon May 25 15:07:12.074 GMT-1
+interface TenGigE0/0/0/3.1342 l2transport
+ description 0#IXS.0.0_PLT-e-abms-priv__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1342
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1344
+
+Mon May 25 15:07:13.962 GMT-1
+interface TenGigE0/0/0/1.1344 l2transport
+ description grupopestana-be IXS 10.192408
+ encapsulation dot1q 1344
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1344
+
+Mon May 25 15:07:15.832 GMT-1
+interface TenGigE0/0/0/3.1344 l2transport
+ description 0#IXS.10.192408_PLT-grupopestana_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1344
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1348
+
+Mon May 25 15:07:17.725 GMT-1
+interface TenGigE0/0/0/1.1348 l2transport
+ description Exictosfe
+ encapsulation dot1q 1348
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1348
+
+Mon May 25 15:07:19.631 GMT-1
+interface TenGigE0/0/0/3.1348 l2transport
+ description 0#IXS.0.0_PLT-EXICTOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1348
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1362
+
+Mon May 25 15:07:21.525 GMT-1
+interface TenGigE0/0/0/1.1362 l2transport
+ description vortalNWbe
+ encapsulation dot1q 1362
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1362
+
+Mon May 25 15:07:23.431 GMT-1
+interface TenGigE0/0/0/3.1362 l2transport
+ description 0#IXS.0.0_PLT-vortalNW_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1362
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1370
+
+Mon May 25 15:07:25.323 GMT-1
+interface TenGigE0/0/0/1.1370 l2transport
+ description PROMOSOFT-MC-BBIP
+ encapsulation dot1q 1370
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1370
+
+Mon May 25 15:07:27.230 GMT-1
+interface TenGigE0/0/0/3.1370 l2transport
+ description 0#IXS.0.0_PLT-PROMOSOFT-MC-BBIP__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1370
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1372
+
+Mon May 25 15:07:29.119 GMT-1
+interface TenGigE0/0/0/1.1372 l2transport
+ description CSOLICITADORES-ITIJ-BE
+ encapsulation dot1q 1372
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1372
+
+Mon May 25 15:07:31.027 GMT-1
+interface TenGigE0/0/0/3.1372 l2transport
+ description 0#IXS.11.202999_PLT-CAMARA-SOLICITADORES_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1372
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1374
+
+Mon May 25 15:07:32.919 GMT-1
+interface TenGigE0/0/0/1.1374 l2transport
+ description ferconsult-be
+ encapsulation dot1q 1374
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1374
+
+Mon May 25 15:07:34.806 GMT-1
+interface TenGigE0/0/0/3.1374 l2transport
+ description 0#IXS.0.0_PLT-ferconsult_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1374
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1376
+
+Mon May 25 15:07:36.686 GMT-1
+interface TenGigE0/0/0/1.1376 l2transport
+ description ONEY<->BBIP
+ encapsulation dot1q 1376
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1376
+
+Mon May 25 15:07:38.602 GMT-1
+interface TenGigE0/0/0/3.1376 l2transport
+ description 0#IXS.0.0_PLT-ONEY<->BBIP__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1376
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1378
+
+Mon May 25 15:07:40.495 GMT-1
+interface TenGigE0/0/0/1.1378 l2transport
+ description PROMOSOFT-10Mb-BBIP
+ encapsulation dot1q 1378
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1378
+
+Mon May 25 15:07:42.400 GMT-1
+interface TenGigE0/0/0/3.1378 l2transport
+ description 0#IXS.0.0_PLT-PROMOSOFT__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1378
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1380
+
+Mon May 25 15:07:44.309 GMT-1
+interface TenGigE0/0/0/1.1380 l2transport
+ description GJM-Hussell<->BBIP
+ encapsulation dot1q 1380
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1380
+
+Mon May 25 15:07:46.202 GMT-1
+interface TenGigE0/0/0/3.1380 l2transport
+ description 0#IXS.0.0_PLT-GJM-Hussell__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1380
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1384
+
+Mon May 25 15:07:48.093 GMT-1
+interface TenGigE0/0/0/1.1384 l2transport
+ description Achan-Oney
+ encapsulation dot1q 1384
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1384
+
+Mon May 25 15:07:49.979 GMT-1
+interface TenGigE0/0/0/3.1384 l2transport
+ description 0#IXS.0.0_PLT-Achan-Oney__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1384
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1388
+
+Mon May 25 15:07:51.868 GMT-1
+interface TenGigE0/0/0/1.1388 l2transport
+ description IXS.11.264817_PLT-RNE_BE_100/100mbps
+ encapsulation dot1q 1388
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1388
+
+Mon May 25 15:07:53.759 GMT-1
+interface TenGigE0/0/0/3.1388 l2transport
+ description 0#IXS.11.264817_PLT-RNE_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1388
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1391
+
+Mon May 25 15:07:55.660 GMT-1
+interface TenGigE0/0/0/1.1391 l2transport
+ description filintobe
+ encapsulation dot1q 1391
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1391
+
+Mon May 25 15:07:57.556 GMT-1
+interface TenGigE0/0/0/3.1391 l2transport
+ description 0#IXS.0.0_PLT-filintobe__5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1391
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1395
+
+Mon May 25 15:07:59.437 GMT-1
+interface TenGigE0/0/0/1.1395 l2transport
+ description Redware-AIDC-CTT
+ encapsulation dot1q 1395
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1395
+
+Mon May 25 15:08:01.320 GMT-1
+interface TenGigE0/0/0/3.1395 l2transport
+ description 0#IXS.0.0_PLT-Redware-AIDC-CTT__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1395
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1397
+
+Mon May 25 15:08:03.210 GMT-1
+interface TenGigE0/0/0/1.1397 l2transport
+ description SLBenfica-AIDC
+ encapsulation dot1q 1397
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1397
+
+Mon May 25 15:08:05.116 GMT-1
+interface TenGigE0/0/0/3.1397 l2transport
+ description 0#IXS.0.0_PLT-SLBenfica-AIDC__20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1397
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1399
+
+Mon May 25 15:08:07.008 GMT-1
+interface TenGigE0/0/0/1.1399 l2transport
+ description ECHIRON
+ encapsulation dot1q 1399
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1399
+
+Mon May 25 15:08:08.890 GMT-1
+interface TenGigE0/0/0/3.1399 l2transport
+ description 0#IXS.0.0_PLT-ECHIRON__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1399
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1406
+
+Mon May 25 15:08:10.782 GMT-1
+interface TenGigE0/0/0/1.1406 l2transport
+ description IPSERVE-BE
+ encapsulation dot1q 1406
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1406
+
+Mon May 25 15:08:12.663 GMT-1
+interface TenGigE0/0/0/3.1406 l2transport
+ description 0#IXS.0.0_PLT-IPSERVE_BE__100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1406
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1408
+
+Mon May 25 15:08:14.553 GMT-1
+interface TenGigE0/0/0/1.1408 l2transport
+ description IXS.21.18526_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 1408
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1408
+
+Mon May 25 15:08:16.437 GMT-1
+interface TenGigE0/0/0/3.1408 l2transport
+ description IXS.21.18526_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1408
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1428
+
+Mon May 25 15:08:18.339 GMT-1
+interface TenGigE0/0/0/1.1428 l2transport
+ description PLT-AMA_BE
+ encapsulation dot1q 1428
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1428
+
+Mon May 25 15:08:20.223 GMT-1
+interface TenGigE0/0/0/10.1428 l2transport
+ description :#IXS.24.64269_PLT-AMA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1428
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1446
+
+Mon May 25 15:08:22.118 GMT-1
+interface TenGigE0/0/0/1.1446 l2transport
+ description IXS.21.29515_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 1446
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1446
+
+Mon May 25 15:08:24.002 GMT-1
+interface TenGigE0/0/0/3.1446 l2transport
+ description IXS.21.29515_PLT-CA-SERVIGOS-EUROFLUXO_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1446
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1479
+
+Mon May 25 15:08:25.910 GMT-1
+interface TenGigE0/0/0/1.1479 l2transport
+ description PLT-AMA_BE2
+ encapsulation dot1q 1479
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1479
+
+Mon May 25 15:08:27.802 GMT-1
+interface TenGigE0/0/0/10.1479 l2transport
+ description :#IXS.25.7743_PLT-AMA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1479
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1491
+
+Mon May 25 15:08:29.710 GMT-1
+interface TenGigE0/0/0/1.1491 l2transport
+ description IXS.21.27028_PLT-PESTANA_GE_DBO_BE_10/10mbps
+ encapsulation dot1q 1491
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1491
+
+Mon May 25 15:08:31.614 GMT-1
+interface TenGigE0/0/0/3.1491 l2transport
+ description IXS.21.27028_PLT-PESTANA_GE_DBO_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1491
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1606
+
+Mon May 25 15:08:33.527 GMT-1
+interface TenGigE0/0/0/1.1606 l2transport
+ description IXS.21.18527_PLT-CA-SERVIGOS-EUROFLUXO_FE_100/100mbps
+ encapsulation dot1q 1606
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1606
+
+Mon May 25 15:08:35.436 GMT-1
+interface TenGigE0/0/0/3.1606 l2transport
+ description IXS.21.18527_PLT-CA-SERVIGOS-EUROFLUXO_FE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1606
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1636
+
+Mon May 25 15:08:37.328 GMT-1
+interface TenGigE0/0/0/1.1636 l2transport
+ description IXS.14.25840_PLT-ONEY_BE_2/2mbps
+ encapsulation dot1q 1636
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1636
+
+Mon May 25 15:08:39.238 GMT-1
+interface TenGigE0/0/0/3.1636 l2transport
+ description 0#IXS.14.25840_PLT-ONEY_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1636
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1638
+
+Mon May 25 15:08:41.131 GMT-1
+interface TenGigE0/0/0/1.1638 l2transport
+ description IXS.14.35428_PLT-510361242_IGFEJ_BE_4/4mbps
+ encapsulation dot1q 1638
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1638
+
+Mon May 25 15:08:43.024 GMT-1
+interface TenGigE0/0/0/3.1638 l2transport
+ description 0#IXS.14.35428_PLT-510361242-IGFEJ_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1638
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1644
+
+Mon May 25 15:08:44.928 GMT-1
+interface TenGigE0/0/0/1.1644 l2transport
+ description IXS.14.36861_PLT-galpwifi2_BE_1/1mbps
+ encapsulation dot1q 1644
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1644
+
+Mon May 25 15:08:46.849 GMT-1
+interface TenGigE0/0/0/3.1644 l2transport
+ description 0#IXS.14.36861_PLT-galpwifi2_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1644
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1657
+
+Mon May 25 15:08:48.763 GMT-1
+interface TenGigE0/0/0/1.1657 l2transport
+ description VORTAL-AZURE-FE_IXS.14.46823_10/10mbps
+ encapsulation dot1q 1657
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1657
+
+Mon May 25 15:08:50.656 GMT-1
+interface TenGigE0/0/0/3.1657 l2transport
+ description 0#IXS.14.46823_PLT-VORTAL-AZURE_FE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1657
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1667
+
+Mon May 25 15:08:52.548 GMT-1
+interface TenGigE0/0/0/1.1667 l2transport
+ description _PLT-PESTANA_GPESTANA_FE1
+ encapsulation dot1q 1667
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1667
+
+Mon May 25 15:08:54.440 GMT-1
+interface TenGigE0/0/0/10.1667 l2transport
+ description :#IXS.21.31393_PLT-PESTANA_GPESTANA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1667
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1687
+
+Mon May 25 15:08:56.333 GMT-1
+interface TenGigE0/0/0/1.1687 l2transport
+ description IXS.14.518_PLT-CALARANET_CSO_BE_10/10mbps
+ encapsulation dot1q 1687
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1687
+
+Mon May 25 15:08:58.217 GMT-1
+interface TenGigE0/0/0/8.1687 l2transport
+ description 0#IXS.14.518_PLT-CALARANET_CSO_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1687
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1689
+
+Mon May 25 15:09:00.098 GMT-1
+interface TenGigE0/0/0/1.1689 l2transport
+ description <TBD>_PLT-CALARANET_GLENA_BE_2/2mbps
+ encapsulation dot1q 1689
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1689
+
+Mon May 25 15:09:01.993 GMT-1
+interface TenGigE0/0/0/8.1689 l2transport
+ description 0#IXS0.0_PLT-CALARANET-GLENA_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1689
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1691
+
+Mon May 25 15:09:03.885 GMT-1
+interface TenGigE0/0/0/1.1691 l2transport
+ description IXS.16.54950_PLT-CLARANET_APS_BE_10/10mbps
+ encapsulation dot1q 1691
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1691
+
+Mon May 25 15:09:05.775 GMT-1
+interface TenGigE0/0/0/8.1691 l2transport
+ description IXS.16.54950_PLT-CLARANET-APS_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1691
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1703
+
+Mon May 25 15:09:07.651 GMT-1
+interface TenGigE0/0/0/1.1703 l2transport
+ description CLARANET_E-IXIS2-FE
+ encapsulation dot1q 1703
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1703
+
+Mon May 25 15:09:09.545 GMT-1
+interface TenGigE0/0/0/8.1703 l2transport
+ description :#IXS.16.54951_PLT-CLARANET-E-IXIS2_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1703
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1710
+
+Mon May 25 15:09:11.438 GMT-1
+interface TenGigE0/0/0/1.1710 l2transport
+ description PLT-DIA_FE
+ encapsulation dot1q 1710
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1710
+
+Mon May 25 15:09:13.320 GMT-1
+interface TenGigE0/0/0/8.1710 l2transport
+ description 0#IXS.17.10672_PLT-DIA_FE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1710
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1714
+
+Mon May 25 15:09:15.203 GMT-1
+interface TenGigE0/0/0/1.1714 l2transport
+ description PLT-DIA_BE
+ encapsulation dot1q 1714
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1714
+
+Mon May 25 15:09:17.094 GMT-1
+interface TenGigE0/0/0/8.1714 l2transport
+ description 0#IXS.10.156224_PLT-DIA_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1714
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1717
+
+Mon May 25 15:09:18.989 GMT-1
+interface TenGigE0/0/0/1.1717 l2transport
+ description IXS.22.55172_PLT-PESTANA_GPESTANA_BE2_1000/1000mbps
+ encapsulation dot1q 1717
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1717
+
+Mon May 25 15:09:20.872 GMT-1
+interface TenGigE0/0/0/3.1717 l2transport
+ description IXS.22.55172_PLT-PESTANA_GPESTANA_BE2_1000/1000mbps
+ encapsulation dot1q 206 second-dot1q 1717
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1732
+
+Mon May 25 15:09:22.764 GMT-1
+interface TenGigE0/0/0/1.1732 l2transport
+ description IXS.18.67943_PLT-ELECTRICIDADE-ACORES_FE_10/10Mbps
+ encapsulation dot1q 1732
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1732
+
+Mon May 25 15:09:24.667 GMT-1
+interface TenGigE0/0/0/8.1732 l2transport
+ description 0#IXS.18.67943_PLT-ELECTRICIDADE-ACORES_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1732
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1733
+
+Mon May 25 15:09:26.553 GMT-1
+interface TenGigE0/0/0/1.1733 l2transport
+ description MCLINETE#IXS.18.51209_PLT-BENSAUDE_BE_10/10Mbps
+ encapsulation dot1q 1733
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1733
+
+Mon May 25 15:09:28.434 GMT-1
+interface TenGigE0/0/0/8.1733 l2transport
+ description MCLINETE#IXS.18.51209_PLT-BENSAUDE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1733
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1735
+
+Mon May 25 15:09:30.354 GMT-1
+interface TenGigE0/0/0/1.1735 l2transport
+ description IXS.18.21004_UACORES-MCLIENTE_1/1mbps
+ encapsulation dot1q 1735
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1735
+
+Mon May 25 15:09:32.258 GMT-1
+interface TenGigE0/0/0/8.1735 l2transport
+ description 0#IXS.18.21004_PLT-UACORES-MCLIENTE__1/1mbps
+ encapsulation dot1q 206 second-dot1q 1735
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1738
+
+Mon May 25 15:09:34.162 GMT-1
+interface TenGigE0/0/0/1.1738 l2transport
+ description IXS.19.45105_PLT-SAUDE24_BE_50/50Mbps
+ encapsulation dot1q 1738
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1738
+
+Mon May 25 15:09:36.055 GMT-1
+interface TenGigE0/0/0/8.1738 l2transport
+ description 0#IXS.19.45105_PLT-SAUDE24_BE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1738
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1740
+
+Mon May 25 15:09:37.937 GMT-1
+interface TenGigE0/0/0/1.1740 l2transport
+ description IXS.19.49123_PLT-GESTAONEVADA_BE_10/10Mbps
+ encapsulation dot1q 1740
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1740
+
+Mon May 25 15:09:39.832 GMT-1
+interface TenGigE0/0/0/8.1740 l2transport
+ description 0#IXS.19.49123_PLT-GESTAONEVADA_BE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1740
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1764
+
+Mon May 25 15:09:41.734 GMT-1
+interface TenGigE0/0/0/1.1764 l2transport
+ description IXS.22.42667_PLT-PESTANA_GPESTANA_FE2_1000/1000mbps
+ encapsulation dot1q 1764
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1764
+
+Mon May 25 15:09:43.629 GMT-1
+interface TenGigE0/0/0/10.1764 l2transport
+ description :#IXS.22.42667_PLT-PESTANA_GPESTANA_FE2_1000/1000mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1764
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1767
+
+Mon May 25 15:09:45.536 GMT-1
+interface TenGigE0/0/0/1.1767 l2transport
+ description :#PLT-PESTANA
+ encapsulation dot1q 1767
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1767
+
+Mon May 25 15:09:47.427 GMT-1
+interface TenGigE0/0/0/3.1767 l2transport
+ description IXS.21.31378_PLT-PESTANA_GPESTANA_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1767
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1769
+
+Mon May 25 15:09:49.310 GMT-1
+interface TenGigE0/0/0/1.1769 l2transport
+ description :#PLT-PESTANA
+ encapsulation dot1q 1769
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1769
+
+Mon May 25 15:09:51.206 GMT-1
+interface TenGigE0/0/0/3.1769 l2transport
+ description #IXS.21.36658_PLT-PESTANA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1769
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1771
+
+Mon May 25 15:09:53.111 GMT-1
+interface TenGigE0/0/0/1.1771 l2transport
+ description PLT-PESTANA_BE_10/10Mbps
+ encapsulation dot1q 1771
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1771
+
+Mon May 25 15:09:55.017 GMT-1
+interface TenGigE0/0/0/3.1771 l2transport
+ description IXS.21.45107_PLT-PESTANA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1771
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1827
+
+Mon May 25 15:09:56.908 GMT-1
+interface TenGigE0/0/0/1.1827 l2transport
+ description PLT-ICNF
+ encapsulation dot1q 1827
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1827
+
+Mon May 25 15:09:58.802 GMT-1
+interface TenGigE0/0/0/10.1827 l2transport
+ description :#IXS.24.48635_PLT-ICNF_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1827
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1839
+
+Mon May 25 15:10:00.710 GMT-1
+interface TenGigE0/0/0/1.1839 l2transport
+ description PLT-JMDB
+ encapsulation dot1q 1839
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1839
+
+Mon May 25 15:10:02.608 GMT-1
+interface TenGigE0/0/0/3.1839 l2transport
+ description :#IXS.18.4821_PLT-JMDB_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1839
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1854
+
+Mon May 25 15:10:04.499 GMT-1
+interface TenGigE0/0/0/1.1854 l2transport
+ description PLT-CALIA
+ encapsulation dot1q 1854
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.1854
+
+Mon May 25 15:10:06.435 GMT-1
+interface HundredGigE0/7/0/40.1854 l2transport
+ description :#IXS.25.54984_PLT-CALIA_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1854
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1859
+
+Mon May 25 15:10:08.338 GMT-1
+interface TenGigE0/0/0/1.1859 l2transport
+ description IXS.15.50885_PLT-ACCENTURE_BE_20/20Mbps
+ encapsulation dot1q 1859
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1859
+
+Mon May 25 15:10:10.254 GMT-1
+interface TenGigE0/0/0/3.1859 l2transport
+ description 0#IXS.15.50885_PLT-ACCENTURE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1859
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1862
+
+Mon May 25 15:10:12.176 GMT-1
+interface TenGigE0/0/0/1.1862 l2transport
+ description IXS.15.34614_PLT-LOGOPLASTE_BE_10/10mbps
+ encapsulation dot1q 1862
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1862
+
+Mon May 25 15:10:14.107 GMT-1
+interface TenGigE0/0/0/8.1862 l2transport
+ description 0#IXS.15.34614_PLT-LOGOPLASTE_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1862
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1871
+
+Mon May 25 15:10:16.036 GMT-1
+interface TenGigE0/0/0/1.1871 l2transport
+ description IXS.15.45366_PLT-SAMS/SBSI_BE_30/30mbps
+ encapsulation dot1q 1871
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1871
+
+Mon May 25 15:10:17.945 GMT-1
+interface TenGigE0/0/0/8.1871 l2transport
+ description 0#IXS.15.45366_PLT-SAMS/SBSI_BE_30/30mbps
+ encapsulation dot1q 206 second-dot1q 1871
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1875
+
+Mon May 25 15:10:19.852 GMT-1
+interface TenGigE0/0/0/1.1875 l2transport
+ description PLT-SIRESP
+ encapsulation dot1q 1875
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1875
+
+Mon May 25 15:10:21.761 GMT-1
+interface TenGigE0/0/0/10.1875 l2transport
+ description :#IXS.24.52673_PLT-SIRESP_BE_5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1875
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1880
+
+Mon May 25 15:10:23.656 GMT-1
+interface TenGigE0/0/0/1.1880 l2transport
+ description IXS.15.66693_PLT-PESTANA_BE_20/20mbps
+ encapsulation dot1q 1880
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1880
+
+Mon May 25 15:10:25.570 GMT-1
+interface TenGigE0/0/0/8.1880 l2transport
+ description 0#IXS.15.66693_PLT-PESTANA_BE_20/20mbps
+ encapsulation dot1q 206 second-dot1q 1880
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1882
+
+Mon May 25 15:10:27.513 GMT-1
+interface TenGigE0/0/0/1.1882 l2transport
+ description IXS.15.66613_PLT-PESTANA_DCES_BE_4/4mbps
+ encapsulation dot1q 1882
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1882
+
+Mon May 25 15:10:29.398 GMT-1
+interface TenGigE0/0/0/8.1882 l2transport
+ description 0#IXS.15.66613_PLT-PESTANA_DCES_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1882
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1884
+
+Mon May 25 15:10:31.277 GMT-1
+interface TenGigE0/0/0/1.1884 l2transport
+ description PLT-CMSINTRA
+ encapsulation dot1q 1884
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1884
+
+Mon May 25 15:10:33.159 GMT-1
+interface TenGigE0/0/0/8.1884 l2transport
+ description :#IXS.10.196060_PLT-CMSINTRA_FE_3000/3000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1884
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1886
+
+Mon May 25 15:10:35.057 GMT-1
+interface TenGigE0/0/0/1.1886 l2transport
+ description PLT-AGEAS
+ encapsulation dot1q 1886
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1886
+
+Mon May 25 15:10:36.954 GMT-1
+interface TenGigE0/0/0/8.1886 l2transport
+ description 0#IXS.16.20424_PLT-AGEAS_BE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1886
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1898
+
+Mon May 25 15:10:38.835 GMT-1
+interface TenGigE0/0/0/1.1898 l2transport
+ description IXS.19.97111_PLT-FARMINVESTE_BE
+ encapsulation dot1q 1898
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1898
+
+Mon May 25 15:10:40.727 GMT-1
+interface TenGigE0/0/0/8.1898 l2transport
+ description 0#IXS.19.97111_PLT-FARMINVESTE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1898
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1902
+
+Mon May 25 15:10:42.620 GMT-1
+interface TenGigE0/0/0/1.1902 l2transport
+ description PLT-CCAMC-IXS.17.24882 T:06
+ encapsulation dot1q 1902
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1902
+
+Mon May 25 15:10:44.512 GMT-1
+interface TenGigE0/0/0/8.1902 l2transport
+ description 0#IXS.17.24882_PLT-CCAMC__2/2Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1902
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1904
+
+Mon May 25 15:10:46.393 GMT-1
+interface TenGigE0/0/0/1.1904 l2transport
+ description ROBOT-SUMMERCOLOURS#IXS.17.9740_PLT-SUMMERCOLOURS
+ encapsulation dot1q 1904
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1904
+
+Mon May 25 15:10:48.268 GMT-1
+interface TenGigE0/0/0/8.1904 l2transport
+ description 0#IXS.17.9740_PLT-SUMMERCOLOURS_40/40Mbps
+ encapsulation dot1q 206 second-dot1q 1904
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1906
+
+Mon May 25 15:10:50.158 GMT-1
+interface TenGigE0/0/0/1.1906 l2transport
+ description EUROATLANTIC-VPNIP-IXS.17.8008
+ encapsulation dot1q 1906
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1906
+
+Mon May 25 15:10:52.042 GMT-1
+interface TenGigE0/0/0/8.1906 l2transport
+ description 0#IXS.17.8008_PLT-EUROATLANTIC-VPNIP__100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1906
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1908
+
+Mon May 25 15:10:53.936 GMT-1
+interface TenGigE0/0/0/1.1908 l2transport
+ description EUROATLANTIC-PRIME-IXS.17.8007 T:06
+ encapsulation dot1q 1908
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1908
+
+Mon May 25 15:10:55.829 GMT-1
+interface TenGigE0/0/0/8.1908 l2transport
+ description 0#IXS.17.8007_PLTEUROATLANTIC-PRIME__100/100Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1908
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1909
+
+Mon May 25 15:10:57.738 GMT-1
+interface TenGigE0/0/0/1.1909 l2transport
+ description IXS.17.26453_pingodoce_BE_100/100mbps
+ encapsulation dot1q 1909
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1909
+
+Mon May 25 15:10:59.638 GMT-1
+interface TenGigE0/0/0/8.1909 l2transport
+ description 0#IXS.17.26453_pingodoce_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1909
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2119
+
+Mon May 25 15:11:01.535 GMT-1
+interface TenGigE0/0/0/1.2119 l2transport
+ description IXS.19.14470_PLT-DIA_BE
+ encapsulation dot1q 2119
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2119
+
+Mon May 25 15:11:03.441 GMT-1
+interface TenGigE0/0/0/8.2119 l2transport
+ description 0#IXS.19.14470_PLT-DIA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2119
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2121
+
+Mon May 25 15:11:05.333 GMT-1
+interface TenGigE0/0/0/1.2121 l2transport
+ description IXS.19.38230_PLT-JPIS-SCM-FE
+ encapsulation dot1q 2121
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2121
+
+Mon May 25 15:11:07.382 GMT-1
+interface TenGigE0/0/0/8.2121 l2transport
+ description 0#IXS.19.38230_PLT-JPIS-SCM_FE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 2121
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2123
+
+Mon May 25 15:11:09.402 GMT-1
+interface TenGigE0/0/0/1.2123 l2transport
+ description IXS.20.12857_PLT-MCDONALDS_BE_5/5Mbps
+ encapsulation dot1q 2123
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2123
+
+Mon May 25 15:11:11.288 GMT-1
+interface TenGigE0/0/0/8.2123 l2transport
+ description 0#IXS.20.12857_PLT-MCDONALDS_BE_5/5Mbps
+ encapsulation dot1q 206 second-dot1q 2123
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2180
+
+Mon May 25 15:11:13.203 GMT-1
+interface TenGigE0/0/0/1.2180 l2transport
+ description PLT-GALP-DR
+ encapsulation dot1q 2180
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2180
+
+Mon May 25 15:11:15.098 GMT-1
+interface TenGigE0/0/0/10.2180 l2transport
+ description :#IXS.23.36740_PLT-GALP-DR_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2180
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2327
+
+Mon May 25 15:11:16.988 GMT-1
+interface TenGigE0/0/0/1.2327 l2transport
+ description PLT-NETJETS
+ encapsulation dot1q 2327
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2327
+
+Mon May 25 15:11:18.881 GMT-1
+interface HundredGigE0/7/0/40.2327 l2transport
+ description :#IXS.26.7068_PLT-NETJETS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2327
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2352
+
+Mon May 25 15:11:20.768 GMT-1
+interface TenGigE0/0/0/1.2352 l2transport
+ description PLT-WERFEN
+ encapsulation dot1q 2352
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2352
+
+Mon May 25 15:11:22.653 GMT-1
+interface HundredGigE0/7/0/40.2352 l2transport
+ description :#IXS.25.61224_PLT-WERFEN_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2352
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2355
+
+Mon May 25 15:11:24.548 GMT-1
+interface TenGigE0/0/0/1.2355 l2transport
+ description PLT-WERFEN
+ encapsulation dot1q 2355
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2355
+
+Mon May 25 15:11:26.432 GMT-1
+interface HundredGigE0/7/0/40.2355 l2transport
+ description :#IXS.25.61225_PLT-WERFEN_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2355
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2376
+
+Mon May 25 15:11:28.337 GMT-1
+interface TenGigE0/0/0/1.2376 l2transport
+ description PLT-NETJETS
+ encapsulation dot1q 2376
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2376
+
+Mon May 25 15:11:30.219 GMT-1
+interface HundredGigE0/7/0/40.2376 l2transport
+ description :#IXS.26.7067_PLT-NETJETS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2376
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2775
+
+Mon May 25 15:11:32.110 GMT-1
+interface TenGigE0/0/0/1.2775 l2transport
+ description PLT-ICNF
+ encapsulation dot1q 2775
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2775
+
+Mon May 25 15:11:34.018 GMT-1
+interface TenGigE0/0/0/10.2775 l2transport
+ description :#IXS.24.48638_PLT-ICNF_BE_8/8Mbps
+ encapsulation dot1q 206 second-dot1q 2775
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.7118
+
+Mon May 25 15:11:35.922 GMT-1
+interface TenGigE0/0/0/1.7118 l2transport
+ description PLT-HPA
+ encapsulation dot1q 1713
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.7118
+
+Mon May 25 15:11:37.816 GMT-1
+interface TenGigE0/0/0/8.7118 l2transport
+ description 951004611#IXS.17.54352_PLT-HPA_BE_900/900Mbps
+ encapsulation dot1q 206 second-dot1q 1713
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.712
+
+Mon May 25 15:11:39.721 GMT-1
+interface TenGigE0/0/0/1.712 l2transport
+ description PLT-HIPOGEST
+ encapsulation dot1q 712
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.712
+
+Mon May 25 15:11:41.613 GMT-1
+interface TenGigE0/0/0/3.712 l2transport
+ description 0#IXS.16.14843_PLT-HIPOGEST_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 712
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.722
+
+Mon May 25 15:11:43.503 GMT-1
+interface TenGigE0/0/0/1.722 l2transport
+ description PLT-CAMARA-SOLICITADORES
+ encapsulation dot1q 722
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.722
+
+Mon May 25 15:11:45.415 GMT-1
+interface TenGigE0/0/0/3.722 l2transport
+ description 0#IXS.10.167661_PLT-CAMARA-SOLICITADORES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 722
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.728
+
+Mon May 25 15:11:47.321 GMT-1
+interface TenGigE0/0/0/1.728 l2transport
+ description IXS.12.32914_PLT-FFMS_FE_700/700Mbps
+ encapsulation dot1q 728
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.728
+
+Mon May 25 15:11:49.208 GMT-1
+interface TenGigE0/0/0/3.728 l2transport
+ description 0#IXS.12.32914_PLT-FFMS_FE_700/700Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 728
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_700Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.730
+
+Mon May 25 15:11:51.113 GMT-1
+interface TenGigE0/0/0/1.730 l2transport
+ description CCagricola.voip.be
+ encapsulation dot1q 730
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.730
+
+Mon May 25 15:11:53.006 GMT-1
+interface TenGigE0/0/0/3.730 l2transport
+ description 0#IXS.0.0_PLT-CCAgricola-VOIP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 730
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.734
+
+Mon May 25 15:11:54.900 GMT-1
+interface TenGigE0/0/0/1.734 l2transport
+ description PLT-VORTAL_FE
+ encapsulation dot1q 734
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.734
+
+Mon May 25 15:11:56.785 GMT-1
+interface TenGigE0/0/0/3.734 l2transport
+ description 0#IXS.10.165807_PLT-VORTAL-PRD_FE_1000/1000Mbps T:06
+ encapsulation dot1q 206 second-dot1q 734
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.776
+
+Mon May 25 15:11:58.693 GMT-1
+interface TenGigE0/0/0/1.776 l2transport
+ description controlinveste-fe
+ encapsulation dot1q 776
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.776
+
+Mon May 25 15:12:00.588 GMT-1
+interface TenGigE0/0/0/3.776 l2transport
+ description 0#IXS.0.0_PLT-controlinveste_fe_4/4Mbps
+ encapsulation dot1q 206 second-dot1q 776
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.798
+
+Mon May 25 15:12:02.476 GMT-1
+interface TenGigE0/0/0/1.798 l2transport
+ description MBCP.CLOUD.BE
+ encapsulation dot1q 798
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.798
+
+Mon May 25 15:12:04.369 GMT-1
+interface TenGigE0/0/0/3.798 l2transport
+ description 0#IXS.0.0_PLT-MBCPCLOUD_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 798
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.808
+
+Mon May 25 15:12:06.259 GMT-1
+interface TenGigE0/0/0/1.808 l2transport
+ description apeixoto-be
+ encapsulation dot1q 808
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.808
+
+Mon May 25 15:12:08.150 GMT-1
+interface TenGigE0/0/0/3.808 l2transport
+ description 0#IXS.0.0_PLT-APEIXOTO_BE_40/40Mbps
+ encapsulation dot1q 206 second-dot1q 808
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1087
+
+Mon May 25 15:12:10.034 GMT-1
+interface TenGigE0/0/0/1.1087 l2transport
+ description VILAGALE-BE
+ encapsulation dot1q 1087
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1087
+
+Mon May 25 15:12:11.927 GMT-1
+interface TenGigE0/0/0/10.1087 l2transport
+ description #IXS.24.60851_PLT-VILAGALE_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1087
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1198
+
+Mon May 25 15:12:13.823 GMT-1
+interface TenGigE0/0/0/1.1198 l2transport
+ description IXS.11.258096_PLT-CIFIAL_BE
+ encapsulation dot1q 1198
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1198
+
+Mon May 25 15:12:15.716 GMT-1
+interface TenGigE0/0/0/3.1198 l2transport
+ description 0#IXS.11.258096_PLT-CIFIAL_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1198
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1204
+
+Mon May 25 15:12:17.607 GMT-1
+interface TenGigE0/0/0/1.1204 l2transport
+ description megarede
+ encapsulation dot1q 1204
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1204
+
+Mon May 25 15:12:19.527 GMT-1
+interface TenGigE0/0/0/3.1204 l2transport
+ description 0#IXS.0.0_PLT-megarede__5/5Mbps
+ encapsulation dot1q 206 second-dot1q 1204
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_5Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1206
+
+Mon May 25 15:12:21.418 GMT-1
+interface TenGigE0/0/0/1.1206 l2transport
+ description puratos
+ encapsulation dot1q 1206
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1206
+
+Mon May 25 15:12:23.299 GMT-1
+interface TenGigE0/0/0/3.1206 l2transport
+ description 0#IXS.0.0_PLT-puratos__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1206
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1212
+
+Mon May 25 15:12:25.217 GMT-1
+interface TenGigE0/0/0/1.1212 l2transport
+ description galileo-cont
+ encapsulation dot1q 1212
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1212
+
+Mon May 25 15:12:27.124 GMT-1
+interface TenGigE0/0/0/3.1212 l2transport
+ description 0#IXS.0.0_PLT-galileo-conts__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1212
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1214
+
+Mon May 25 15:12:29.004 GMT-1
+interface TenGigE0/0/0/1.1214 l2transport
+ description nmc
+ encapsulation dot1q 1214
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1214
+
+Mon May 25 15:12:30.898 GMT-1
+interface TenGigE0/0/0/3.1214 l2transport
+ description 0#IXS.0.0_PLT-NMC_BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1214
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1216
+
+Mon May 25 15:12:32.792 GMT-1
+interface TenGigE0/0/0/1.1216 l2transport
+ description sol
+ encapsulation dot1q 1216
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1216
+
+Mon May 25 15:12:34.687 GMT-1
+interface TenGigE0/0/0/3.1216 l2transport
+ description 0#IXS.0.0_PLT-SOL__8/8Mbps
+ encapsulation dot1q 206 second-dot1q 1216
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_8Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1218
+
+Mon May 25 15:12:36.592 GMT-1
+interface TenGigE0/0/0/1.1218 l2transport
+ description itmi
+ encapsulation dot1q 1218
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1218
+
+Mon May 25 15:12:38.477 GMT-1
+interface TenGigE0/0/0/3.1218 l2transport
+ description 0#IXS.0.0_PLT-intermarche__200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1218
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1220
+
+Mon May 25 15:12:40.393 GMT-1
+interface TenGigE0/0/0/1.1220 l2transport
+ description scc
+ encapsulation dot1q 1220
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1220
+
+Mon May 25 15:12:42.275 GMT-1
+interface TenGigE0/0/0/3.1220 l2transport
+ description 0#IXS.0.0_PLT-SCC__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1220
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1226
+
+Mon May 25 15:12:44.168 GMT-1
+interface TenGigE0/0/0/1.1226 l2transport
+ description galileostar
+ encapsulation dot1q 1226
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1226
+
+Mon May 25 15:12:46.064 GMT-1
+interface TenGigE0/0/0/3.1226 l2transport
+ description 0#IXS.0.0_PLT-Galileostar__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1226
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1228
+
+Mon May 25 15:12:47.945 GMT-1
+interface TenGigE0/0/0/1.1228 l2transport
+ description geotur
+ encapsulation dot1q 1228
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1228
+
+Mon May 25 15:12:49.828 GMT-1
+interface TenGigE0/0/0/3.1228 l2transport
+ description 0#IXS.0.0_PLT-Geotur__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1228
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1230
+
+Mon May 25 15:12:51.713 GMT-1
+interface TenGigE0/0/0/1.1230 l2transport
+ description tui
+ encapsulation dot1q 1230
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1230
+
+Mon May 25 15:12:53.605 GMT-1
+interface TenGigE0/0/0/3.1230 l2transport
+ description 0#IXS.0.0_PLT-TUI__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1230
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1232
+
+Mon May 25 15:12:55.496 GMT-1
+interface TenGigE0/0/0/1.1232 l2transport
+ description abreu
+ encapsulation dot1q 1232
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1232
+
+Mon May 25 15:12:57.392 GMT-1
+interface TenGigE0/0/0/3.1232 l2transport
+ description 0#IXS.0.0_PLT-ABREU__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1232
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1234
+
+Mon May 25 15:12:59.277 GMT-1
+interface TenGigE0/0/0/1.1234 l2transport
+ description sibs
+ encapsulation dot1q 1234
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1234
+
+Mon May 25 15:13:01.170 GMT-1
+interface TenGigE0/0/0/3.1234 l2transport
+ description 0#IXS.0.0_PLT-SIBS__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1234
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1236
+
+Mon May 25 15:13:03.064 GMT-1
+interface TenGigE0/0/0/1.1236 l2transport
+ description sibs2
+ encapsulation dot1q 1236
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1236
+
+Mon May 25 15:13:04.965 GMT-1
+interface TenGigE0/0/0/3.1236 l2transport
+ description 0#IXS.0.0_PLT-SIBS2__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1236
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1238
+
+Mon May 25 15:13:06.874 GMT-1
+interface TenGigE0/0/0/1.1238 l2transport
+ description lusa2
+ encapsulation dot1q 1238
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1238
+
+Mon May 25 15:13:08.765 GMT-1
+interface TenGigE0/0/0/3.1238 l2transport
+ description 0#IXS.0.0_PLT-LUSA__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1238
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1242
+
+Mon May 25 15:13:10.659 GMT-1
+interface TenGigE0/0/0/1.1242 l2transport
+ description vortal
+ encapsulation dot1q 1242
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1242
+
+Mon May 25 15:13:12.557 GMT-1
+interface TenGigE0/0/0/3.1242 l2transport
+ description 0#IXS.0.0_PLT-VORTAL__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1242
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1256
+
+Mon May 25 15:13:14.459 GMT-1
+interface TenGigE0/0/0/1.1256 l2transport
+ description gps
+ encapsulation dot1q 1256
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1256
+
+Mon May 25 15:13:16.349 GMT-1
+interface TenGigE0/0/0/3.1256 l2transport
+ description 0#IXS.0.0_PLT-GPS__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1256
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1266
+
+Mon May 25 15:13:18.257 GMT-1
+interface TenGigE0/0/0/1.1266 l2transport
+ description escolas
+ encapsulation dot1q 1266
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1266
+
+Mon May 25 15:13:20.143 GMT-1
+interface TenGigE0/0/0/3.1266 l2transport
+ description 0#IXS.0.0_PLT-ESCOLAS__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1266
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1268
+
+Mon May 25 15:13:22.036 GMT-1
+interface TenGigE0/0/0/1.1268 l2transport
+ description grupolena
+ encapsulation dot1q 1268
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1268
+
+Mon May 25 15:13:23.948 GMT-1
+interface TenGigE0/0/0/3.1268 l2transport
+ description 0#IXS.0.0_PLT-grupolena__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1268
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1270
+
+Mon May 25 15:13:25.841 GMT-1
+interface TenGigE0/0/0/1.1270 l2transport
+ description sovena
+ encapsulation dot1q 1270
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1270
+
+Mon May 25 15:13:27.731 GMT-1
+interface TenGigE0/0/0/3.1270 l2transport
+ description 0#IXS.0.0_PLT-SOVENA__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1270
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1272
+
+Mon May 25 15:13:29.615 GMT-1
+interface TenGigE0/0/0/1.1272 l2transport
+ description galpedificios
+ encapsulation dot1q 1272
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1272
+
+Mon May 25 15:13:31.505 GMT-1
+interface TenGigE0/0/0/3.1272 l2transport
+ description 0#IXS.0.0_PLT-galpedificios__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1272
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1276
+
+Mon May 25 15:13:33.400 GMT-1
+interface TenGigE0/0/0/1.1276 l2transport
+ description PLT-CEPII-BE
+ encapsulation dot1q 1276
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1276
+
+Mon May 25 15:13:35.282 GMT-1
+interface TenGigE0/0/0/10.1276 l2transport
+ description :#IXS.24.26631_PLT-CEPII-BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1276
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1282
+
+Mon May 25 15:13:37.174 GMT-1
+interface TenGigE0/0/0/1.1282 l2transport
+ description fnac
+ encapsulation dot1q 1282
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1282
+
+Mon May 25 15:13:39.080 GMT-1
+interface TenGigE0/0/0/3.1282 l2transport
+ description 0#IXS.0.0_PLT-FNAC__100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1282
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1284
+
+Mon May 25 15:13:40.975 GMT-1
+interface TenGigE0/0/0/1.1284 l2transport
+ description PLT-AIP-BE
+ encapsulation dot1q 1284
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1284
+
+Mon May 25 15:13:42.893 GMT-1
+interface TenGigE0/0/0/10.1284 l2transport
+ description :#IXS.24.37398_PLT-AIP-BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1284
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1288
+
+Mon May 25 15:13:44.787 GMT-1
+interface TenGigE0/0/0/1.1288 l2transport
+ description me-out
+ encapsulation dot1q 1288
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1288
+
+Mon May 25 15:13:46.700 GMT-1
+interface TenGigE0/0/0/3.1288 l2transport
+ description 0#IXS.0.0_PLT-me-out__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1288
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1290
+
+Mon May 25 15:13:48.621 GMT-1
+interface TenGigE0/0/0/1.1290 l2transport
+ description echiron
+ encapsulation dot1q 1290
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1290
+
+Mon May 25 15:13:50.514 GMT-1
+interface TenGigE0/0/0/3.1290 l2transport
+ description 0#IXS.0.0_PLT-echiron__2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1290
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1296
+
+Mon May 25 15:13:52.397 GMT-1
+interface TenGigE0/0/0/1.1296 l2transport
+ description IXS.10.156260_PLT-BBBA_BE_4/4Mbps
+ encapsulation dot1q 1296
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1296
+
+Mon May 25 15:13:54.289 GMT-1
+interface TenGigE0/0/0/3.1296 l2transport
+ description 0#IXS.0.0_PLT-BBVA__50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1296
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1298
+
+Mon May 25 15:13:56.184 GMT-1
+interface TenGigE0/0/0/1.1298 l2transport
+ description PLT-FUNDACAO-CHAMPALIMAUD_200/200Mbps
+ encapsulation dot1q 1298
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1298
+
+Mon May 25 15:13:58.065 GMT-1
+interface TenGigE0/0/0/10.1298 l2transport
+ description :#IXS.23.33613_PLT-FUNDACAO-CHAMPALIMAUD_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1298
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1300
+
+Mon May 25 15:13:59.948 GMT-1
+interface TenGigE0/0/0/1.1300 l2transport
+ description :#IXS.24.56306_PLT-RANGEL_MCLIENTE_20/20Mbps
+ encapsulation dot1q 1300
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1300
+
+Mon May 25 15:14:01.832 GMT-1
+interface TenGigE0/0/0/10.1300 l2transport
+ description :#IXS.24.56306_PLT-RANGEL_MCLIENTE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1300
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1302
+
+Mon May 25 15:14:03.724 GMT-1
+interface TenGigE0/0/0/1.1302 l2transport
+ description amorim
+ encapsulation dot1q 1302
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1302
+
+Mon May 25 15:14:05.608 GMT-1
+interface TenGigE0/0/0/3.1302 l2transport
+ description 0#IXS.0.0_PLT-amorim__80/80Mbps
+ encapsulation dot1q 206 second-dot1q 1302
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_80Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1306
+
+Mon May 25 15:14:07.496 GMT-1
+interface TenGigE0/0/0/1.1306 l2transport
+ description montepio
+ encapsulation dot1q 1306
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1306
+
+Mon May 25 15:14:09.391 GMT-1
+interface TenGigE0/0/0/3.1306 l2transport
+ description 0#IXS.0.0_PLT-montepio__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1306
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1346
+
+Mon May 25 15:14:11.269 GMT-1
+interface TenGigE0/0/0/1.1346 l2transport
+ description PLT-WICP_BE
+ encapsulation dot1q 1346
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1346
+
+Mon May 25 15:14:13.165 GMT-1
+interface TenGigE0/0/0/3.1346 l2transport
+ description WICP#IXS.18.4275_PLT-WICP_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1346
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1350
+
+Mon May 25 15:14:15.081 GMT-1
+interface TenGigE0/0/0/1.1350 l2transport
+ description PLT-ESCOLAS-CAMBRIDGE _BE
+ encapsulation dot1q 1350
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1350
+
+Mon May 25 15:14:16.988 GMT-1
+interface TenGigE0/0/0/3.1350 l2transport
+ description 0#IXS.18.31455_PLT-ESCOLAS-CAMBRIDGE_BE_250/250Mbps
+ encapsulation dot1q 206 second-dot1q 1350
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_250Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1354
+
+Mon May 25 15:14:18.871 GMT-1
+interface TenGigE0/0/0/1.1354 l2transport
+ description IXS.18.69680_PLT-FFMS_BE_100/100Mbps
+ encapsulation dot1q 1354
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1354
+
+Mon May 25 15:14:20.759 GMT-1
+interface TenGigE0/0/0/3.1354 l2transport
+ description 0#IXS.0.0_PLT-FFMS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1354
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1356
+
+Mon May 25 15:14:22.653 GMT-1
+interface TenGigE0/0/0/1.1356 l2transport
+ description champalimaud-be
+ encapsulation dot1q 1356
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1356
+
+Mon May 25 15:14:24.544 GMT-1
+interface TenGigE0/0/0/3.1356 l2transport
+ description :#IXS.11.212873_PLT-FUNDACAO-CHAMPALIMAUD_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1356
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1402
+
+Mon May 25 15:14:26.428 GMT-1
+interface TenGigE0/0/0/1.1402 l2transport
+ description PLT-SIRESP-PRD_100/100Mbps
+ encapsulation dot1q 1402
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1402
+
+Mon May 25 15:14:28.321 GMT-1
+interface TenGigE0/0/0/10.1402 l2transport
+ description :#IXS.23.37810_PLT-SIRESP-PRD_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1402
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1411
+
+Mon May 25 15:14:30.223 GMT-1
+interface TenGigE0/0/0/1.1411 l2transport
+ description PLT-RENAULT_FE
+ encapsulation dot1q 1411
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1411
+
+Mon May 25 15:14:32.114 GMT-1
+interface TenGigE0/0/0/10.1411 l2transport
+ description :#IXS.23.65709_PLT-RENAULT_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1411
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1418
+
+Mon May 25 15:14:34.006 GMT-1
+interface TenGigE0/0/0/1.1418 l2transport
+ description PLT-UNICER-PIC_FE
+ encapsulation dot1q 1418
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1418
+
+Mon May 25 15:14:35.900 GMT-1
+interface TenGigE0/0/0/3.1418 l2transport
+ description :#IXS.12.5199_PLT-UNICER_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1418
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1421
+
+Mon May 25 15:14:37.804 GMT-1
+interface TenGigE0/0/0/1.1421 l2transport
+ description PLT-EDP
+ encapsulation dot1q 1421
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1421
+
+Mon May 25 15:14:39.705 GMT-1
+interface TenGigE0/0/0/10.1421 l2transport
+ description :#IXS.23.77844_PLT-EDP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1421
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1424
+
+Mon May 25 15:14:41.604 GMT-1
+interface TenGigE0/0/0/1.1424 l2transport
+ description PLT-UNICER-PIC_BE
+ encapsulation dot1q 1424
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1424
+
+Mon May 25 15:14:43.504 GMT-1
+interface TenGigE0/0/0/3.1424 l2transport
+ description 0#IXS.12.5200_PLT-UNICER-PIC_BE_2000/2000Mbps
+ encapsulation dot1q 206 second-dot1q 1424
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1430
+
+Mon May 25 15:14:45.425 GMT-1
+interface TenGigE0/0/0/1.1430 l2transport
+ description Unicer-BE-RPL
+ encapsulation dot1q 1430
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1430
+
+Mon May 25 15:14:47.308 GMT-1
+interface TenGigE0/0/0/3.1430 l2transport
+ description 0#IXS.12.5201_PLT-UNICER-RPL_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1430
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1434
+
+Mon May 25 15:14:49.189 GMT-1
+interface TenGigE0/0/0/1.1434 l2transport
+ description NMC-BE-AIDC-A
+ encapsulation dot1q 1434
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1434
+
+Mon May 25 15:14:51.054 GMT-1
+interface TenGigE0/0/0/3.1434 l2transport
+ description 0#IXS.0.0_PLT-NMC-BE-AIDC-A__50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1434
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1438
+
+Mon May 25 15:14:52.937 GMT-1
+interface TenGigE0/0/0/1.1438 l2transport
+ description EDIFER-FE
+ encapsulation dot1q 1438
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1438
+
+Mon May 25 15:14:54.828 GMT-1
+interface TenGigE0/0/0/3.1438 l2transport
+ description 0#IXS.0.0_PLT-EDIFER_BE_3/3Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1438
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1440
+
+Mon May 25 15:14:56.722 GMT-1
+interface TenGigE0/0/0/1.1440 l2transport
+ description CNF-FE
+ encapsulation dot1q 1440
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1440
+
+Mon May 25 15:14:58.631 GMT-1
+interface TenGigE0/0/0/3.1440 l2transport
+ description 0#IXS.0.0_PLT-CNF_FE_3/3Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1440
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1448
+
+Mon May 25 15:15:00.524 GMT-1
+interface TenGigE0/0/0/1.1448 l2transport
+ description IXS.12.18236-PLT-ZAGOPE-FE-50
+ encapsulation dot1q 1448
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1448
+
+Mon May 25 15:15:02.409 GMT-1
+interface TenGigE0/0/0/3.1448 l2transport
+ description 0#IXS.12.18236_PLT-ZAGOPE_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1448
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1450
+
+Mon May 25 15:15:04.325 GMT-1
+interface TenGigE0/0/0/1.1450 l2transport
+ description IXS.12.18238-PLT-ZAGOPE-BE-50
+ encapsulation dot1q 1450
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1450
+
+Mon May 25 15:15:06.256 GMT-1
+interface TenGigE0/0/0/3.1450 l2transport
+ description 0#IXS.12.18238_PLT-ZAGOPE_BE_1000/1000Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1450
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1452
+
+Mon May 25 15:15:08.167 GMT-1
+interface TenGigE0/0/0/1.1452 l2transport
+ description SPC-FE-AIDC-A
+ encapsulation dot1q 1452
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1452
+
+Mon May 25 15:15:10.072 GMT-1
+interface TenGigE0/0/0/3.1452 l2transport
+ description 0#IXS.0.0_PLT-SPC-AIDC-A_FE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1452
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1454
+
+Mon May 25 15:15:12.014 GMT-1
+interface TenGigE0/0/0/1.1454 l2transport
+ description CCAMC-BE
+ encapsulation dot1q 1454
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1454
+
+Mon May 25 15:15:13.932 GMT-1
+interface TenGigE0/0/0/3.1454 l2transport
+ description 0#IXS.0.0_PLT-CCAMC_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1454
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1456
+
+Mon May 25 15:15:15.848 GMT-1
+interface TenGigE0/0/0/1.1456 l2transport
+ description CCAMA-BE
+ encapsulation dot1q 1456
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1456
+
+Mon May 25 15:15:17.766 GMT-1
+interface TenGigE0/0/0/3.1456 l2transport
+ description 0#IXS.0.0_PLT-CCAMA_BE_4/4Mbps
+ encapsulation dot1q 206 second-dot1q 1456
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1459
+
+Mon May 25 15:15:19.684 GMT-1
+interface TenGigE0/0/0/1.1459 l2transport
+ description ZagopeDC-vpnip
+ encapsulation dot1q 1459
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1459
+
+Mon May 25 15:15:21.592 GMT-1
+interface TenGigE0/0/0/3.1459 l2transport
+ description 0#IXS0.0_PLT-ZagopeDC-vpnip__40/40Mbps
+ encapsulation dot1q 206 second-dot1q 1459
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_40Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1464
+
+Mon May 25 15:15:23.508 GMT-1
+interface TenGigE0/0/0/1.1464 l2transport
+ description fundacaofms_be
+ encapsulation dot1q 1464
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1464
+
+Mon May 25 15:15:25.417 GMT-1
+interface TenGigE0/0/0/3.1464 l2transport
+ description 0#IXS.0.0_PLT-fundacaofms_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1464
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1468
+
+Mon May 25 15:15:27.333 GMT-1
+interface TenGigE0/0/0/1.1468 l2transport
+ description IXS.12.20877_PLT-WALKCLINICS_BE_30/30mbps
+ encapsulation dot1q 1468
+ rewrite ingress tag pop 1 symmetric
+ shutdown
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1468
+
+Mon May 25 15:15:29.222 GMT-1
+interface TenGigE0/0/0/3.1468 l2transport
+ description 0#IXS.12.20877_PLT-WALKCLINICS_BE_30/30mbps
+ encapsulation dot1q 206 second-dot1q 1468
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1472
+
+Mon May 25 15:15:31.113 GMT-1
+interface TenGigE0/0/0/1.1472 l2transport
+ description IXS.12.32909_PLT-FFMS_BE_500/500Mbps
+ encapsulation dot1q 1472
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1472
+
+Mon May 25 15:15:33.007 GMT-1
+interface TenGigE0/0/0/3.1472 l2transport
+ description 0#IXS.12.32909_PLT-FFMS_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 1472
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1474
+
+Mon May 25 15:15:34.889 GMT-1
+interface TenGigE0/0/0/1.1474 l2transport
+ description PLT-GALP-SDWAN_FE
+ encapsulation dot1q 1474
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1474
+
+Mon May 25 15:15:36.772 GMT-1
+interface TenGigE0/0/0/10.1474 l2transport
+ description :#IXS.24.24150_PLT-GALP-SDWAN_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1474
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1481
+
+Mon May 25 15:15:38.666 GMT-1
+interface TenGigE0/0/0/1.1481 l2transport
+ description benficasibs
+ encapsulation dot1q 1481
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1481
+
+Mon May 25 15:15:40.547 GMT-1
+interface TenGigE0/0/0/3.1481 l2transport
+ description 0#IXS.0.0_PLT-benficasibs__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1481
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1484
+
+Mon May 25 15:15:42.428 GMT-1
+interface TenGigE0/0/0/1.1484 l2transport
+ description IXS.13.1264_PLT-BCPSMSGLOBALCHANNEL_BE_10/10mbps
+ encapsulation dot1q 1484
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1484
+
+Mon May 25 15:15:44.319 GMT-1
+interface TenGigE0/0/0/3.1484 l2transport
+ description 0#IXS.13.1264_PLT-BCPSMSGLOBALCHANNEL_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1484
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1488
+
+Mon May 25 15:15:46.230 GMT-1
+interface TenGigE0/0/0/1.1488 l2transport
+ description PSE-FE01
+ encapsulation dot1q 1488
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1488
+
+Mon May 25 15:15:48.109 GMT-1
+interface TenGigE0/0/0/10.1488 l2transport
+ description :#PSE-FE01_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1488
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1494
+
+Mon May 25 15:15:50.000 GMT-1
+interface TenGigE0/0/0/1.1494 l2transport
+ description gpestana_prt6_fe1
+ encapsulation dot1q 1494
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1494
+
+Mon May 25 15:15:51.882 GMT-1
+interface TenGigE0/0/0/3.1494 l2transport
+ description 0#IXS.0.0_PLT-gpestana-prt6_FE1_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1494
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1496
+
+Mon May 25 15:15:53.774 GMT-1
+interface TenGigE0/0/0/1.1496 l2transport
+ description gpestana_prt6_fe2
+ encapsulation dot1q 1496
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1496
+
+Mon May 25 15:15:55.659 GMT-1
+interface TenGigE0/0/0/3.1496 l2transport
+ description 0#IXS.0.0_PLT-gpestana-prt6_FE2_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1496
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1498
+
+Mon May 25 15:15:57.551 GMT-1
+interface TenGigE0/0/0/1.1498 l2transport
+ description zagope.be
+ encapsulation dot1q 1498
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1498
+
+Mon May 25 15:15:59.432 GMT-1
+interface TenGigE0/0/0/3.1498 l2transport
+ description 0#IXS.0.0_PLT-zagope_BE_30/30Mbps
+ encapsulation dot1q 206 second-dot1q 1498
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1500
+
+Mon May 25 15:16:01.324 GMT-1
+interface TenGigE0/0/0/1.1500 l2transport
+ description IXS.13.1262_PLT-BCPSMSGLOBALCHANNEL_FE_10/10mbps
+ encapsulation dot1q 1500
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1500
+
+Mon May 25 15:16:03.217 GMT-1
+interface TenGigE0/0/0/3.1500 l2transport
+ description 0#IXS.13.1262_PLT-BCPSMSGLOBALCHANNEL_FE_10/10mbps T:06
+ encapsulation dot1q 206 second-dot1q 1500
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1503
+
+Mon May 25 15:16:05.108 GMT-1
+interface TenGigE0/0/0/1.1503 l2transport
+ description IXS.19.10811#PLT-CMSINTRA_BE
+ encapsulation dot1q 1503
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1503
+
+Mon May 25 15:16:07.002 GMT-1
+interface TenGigE0/0/0/3.1503 l2transport
+ description 0#IXS.19.10811_PLT-CMSINTRA_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1503
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1508
+
+Mon May 25 15:16:08.917 GMT-1
+interface TenGigE0/0/0/1.1508 l2transport
+ description CCAMM-BE
+ encapsulation dot1q 1508
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1508
+
+Mon May 25 15:16:10.809 GMT-1
+interface TenGigE0/0/0/3.1508 l2transport
+ description 0#IXS.12.55938_PLT-CCAMM_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1508
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1510
+
+Mon May 25 15:16:12.703 GMT-1
+interface TenGigE0/0/0/1.1510 l2transport
+ description PLT-SOGRAPE
+ encapsulation dot1q 1510
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1510
+
+Mon May 25 15:16:14.585 GMT-1
+interface TenGigE0/0/0/3.1510 l2transport
+ description 0#IXS.19.31660_PLT-SOGRAPE_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 1510
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1513
+
+Mon May 25 15:16:16.476 GMT-1
+interface TenGigE0/0/0/1.1513 l2transport
+ description IXS.13.11583_PLT-Grupo-Pestana_BE-4/4mbps
+ encapsulation dot1q 1513
+ rewrite ingress tag pop 1 symmetric
+ shutdown
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1513
+
+Mon May 25 15:16:18.371 GMT-1
+interface TenGigE0/0/0/3.1513 l2transport
+ description 0#IXS.13.11583_PLT-Grupo-Pestana_BE_4/4mbps
+ encapsulation dot1q 206 second-dot1q 1513
+ rewrite ingress tag pop 2 symmetric
+ shutdown
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1515
+
+Mon May 25 15:16:20.264 GMT-1
+interface TenGigE0/0/0/1.1515 l2transport
+ description IXS.13.8614_PLT-Grupo-Pestana_BE-10/10mbps
+ encapsulation dot1q 1515
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1515
+
+Mon May 25 15:16:22.154 GMT-1
+interface TenGigE0/0/0/3.1515 l2transport
+ description 0#IXS.13.8614_PLT-Grupo-Pestana_BE_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1515
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1517
+
+Mon May 25 15:16:24.072 GMT-1
+interface TenGigE0/0/0/1.1517 l2transport
+ description PLT-UNICER-PIC_FE
+ encapsulation dot1q 1517
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1517
+
+Mon May 25 15:16:25.966 GMT-1
+interface TenGigE0/0/0/3.1517 l2transport
+ description 0#IXS.13.14044_PLT-UNICER-PIC_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1517
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1519
+
+Mon May 25 15:16:27.850 GMT-1
+interface TenGigE0/0/0/1.1519 l2transport
+ description IXS.13.6810_PLT-ADVITA_FE_10mbps
+ encapsulation dot1q 1519
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1519
+
+Mon May 25 15:16:29.729 GMT-1
+interface TenGigE0/0/0/3.1519 l2transport
+ description 0#IXS.13.6810_PLT-ADVITA_FE_20mbps-TELEPAC T:08
+ encapsulation dot1q 206 second-dot1q 1519
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1522
+
+Mon May 25 15:16:31.645 GMT-1
+interface TenGigE0/0/0/1.1522 l2transport
+ description IXS.13.15258_PLT-BBIC_Interl_PLT_Internas_VPN_6/6mbps
+ encapsulation dot1q 1522
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1522
+
+Mon May 25 15:16:33.548 GMT-1
+interface TenGigE0/0/0/3.1522 l2transport
+ description 0#IXS.13.15258_PLT-BBICInterl-PLT-Internas_VPN_6/6mbps
+ encapsulation dot1q 206 second-dot1q 1522
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_6Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1527
+
+Mon May 25 15:16:35.434 GMT-1
+interface TenGigE0/0/0/1.1527 l2transport
+ description IXS.13.12648_GALP-IBERICA_VPN_10mbps
+ encapsulation dot1q 1527
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1527
+
+Mon May 25 15:16:37.353 GMT-1
+interface TenGigE0/0/0/3.1527 l2transport
+ description 0#IXS.13.12648_PLT-GALP-IBERICA_VPN_10/10mbps
+ encapsulation dot1q 206 second-dot1q 1527
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1530
+
+Mon May 25 15:16:39.242 GMT-1
+interface TenGigE0/0/0/1.1530 l2transport
+ description Galp-Ent_Externas - IXS.13.16222
+ encapsulation dot1q 1530
+ rewrite ingress tag pop 1 symmetric
+ shutdown
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1530
+
+Mon May 25 15:16:41.160 GMT-1
+interface TenGigE0/0/0/3.1530 l2transport
+ description 0#IXS.0.0_PLT-GALP-ENT-EXTERNAS__120/120Mbps
+ encapsulation dot1q 206 second-dot1q 1530
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_120Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1531
+
+Mon May 25 15:16:43.052 GMT-1
+interface TenGigE0/0/0/1.1531 l2transport
+ description GALP-galpedificios IXS.13.16218
+ encapsulation dot1q 1531
+ rewrite ingress tag pop 1 symmetric
+ shutdown
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1531
+
+Mon May 25 15:16:44.933 GMT-1
+interface TenGigE0/0/0/3.1531 l2transport
+ description 0#IXS.0.0_PLT-GALP-galpedificios__120/120Mbps
+ encapsulation dot1q 206 second-dot1q 1531
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_120Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1532
+
+Mon May 25 15:16:46.823 GMT-1
+interface TenGigE0/0/0/1.1532 l2transport
+ description IXS.12.56558_PLT-CAMARA-SOLICITADORES_BE_1/1mbps
+ encapsulation dot1q 1532
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1532
+
+Mon May 25 15:16:48.714 GMT-1
+interface TenGigE0/0/0/3.1532 l2transport
+ description 0#IXS.12.56558_PLT-CAMARA-SOLICITADORES_BE_20/20mbps
+ encapsulation dot1q 206 second-dot1q 1532
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1539
+
+Mon May 25 15:16:50.622 GMT-1
+interface TenGigE0/0/0/1.1539 l2transport
+ description NMC-FE_IXS.13.15254_10/10Mbps
+ encapsulation dot1q 1539
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1539
+
+Mon May 25 15:16:52.514 GMT-1
+interface TenGigE0/0/0/3.1539 l2transport
+ description 0#IXS.13.15254_PLT-NMC_FE_10/10Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1539
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1546
+
+Mon May 25 15:16:54.395 GMT-1
+interface TenGigE0/0/0/1.1546 l2transport
+ description IXS.13.48003_LOTACOR-MC_10Mbps
+ encapsulation dot1q 1546
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1546
+
+Mon May 25 15:16:56.289 GMT-1
+interface TenGigE0/0/0/3.1546 l2transport
+ description 0#IXS.13.48003_PLT-LOTACOR-MC__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1546
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1550
+
+Mon May 25 15:16:58.180 GMT-1
+interface TenGigE0/0/0/1.1550 l2transport
+ description Hussel_prt6_be
+ encapsulation dot1q 1550
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1550
+
+Mon May 25 15:17:00.070 GMT-1
+interface TenGigE0/0/0/3.1550 l2transport
+ description 0#IXS.12.9443_PLT-HUSSEL-RECHEIO-CASH-CARRY_BE_100/100mbps
+ encapsulation dot1q 206 second-dot1q 1550
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1552
+
+Mon May 25 15:17:01.979 GMT-1
+interface TenGigE0/0/0/1.1552 l2transport
+ description IXS.13.7606_PLT-CLEANPIPES-BCP-REPORTS_BE_2/2mbps
+ encapsulation dot1q 1552
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1552
+
+Mon May 25 15:17:03.869 GMT-1
+interface TenGigE0/0/0/3.1552 l2transport
+ description 0#IXS.13.7606_PLT-CLEANPIPES-BCP-REPORTS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1552
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1554
+
+Mon May 25 15:17:05.776 GMT-1
+interface TenGigE0/0/0/1.1554 l2transport
+ description IXS.14.12694_BARCLAYS-Multicliente_10Mbps
+ encapsulation dot1q 1554
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1554
+
+Mon May 25 15:17:07.669 GMT-1
+interface TenGigE0/0/0/3.1554 l2transport
+ description 0#IXS.10.169556_PLT-BARCLAYS-Multicliente__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1554
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1559
+
+Mon May 25 15:17:09.559 GMT-1
+interface TenGigE0/0/0/1.1559 l2transport
+ description GALP - IXS.13.22844  ADC000451
+ encapsulation dot1q 1559
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1559
+
+Mon May 25 15:17:11.437 GMT-1
+interface TenGigE0/0/0/3.1559 l2transport
+ description 0#IXS.13.22844_PLT-GALP__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1559
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1561
+
+Mon May 25 15:17:13.350 GMT-1
+interface TenGigE0/0/0/1.1561 l2transport
+ description IXS.13.35644_PLT-ADENE-BE-PRD_100mbps
+ encapsulation dot1q 1561
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1561
+
+Mon May 25 15:17:15.244 GMT-1
+interface TenGigE0/0/0/3.1561 l2transport
+ description 0#IXS.13.35644_PLT-ADENE-PRD_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1561
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1563
+
+Mon May 25 15:17:17.154 GMT-1
+interface TenGigE0/0/0/1.1563 l2transport
+ description IXS.10.156284_PLT-ADENE-FE-PRD_100mbps
+ encapsulation dot1q 1563
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1563
+
+Mon May 25 15:17:19.047 GMT-1
+interface TenGigE0/0/0/3.1563 l2transport
+ description 0#IXS.10.156284_PLT-ADENE-PTD_FE_100/100Mbps T:06
+ encapsulation dot1q 206 second-dot1q 1563
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1565
+
+Mon May 25 15:17:20.954 GMT-1
+interface TenGigE0/0/0/1.1565 l2transport
+ description PLT-CCAM-CENTRAL
+ encapsulation dot1q 1565
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1565
+
+Mon May 25 15:17:22.844 GMT-1
+interface TenGigE0/0/0/3.1565 l2transport
+ description 0#IXS.13.14597_PLT-CCAM-CENTRAL_FE_50/50mbps T:06
+ encapsulation dot1q 206 second-dot1q 1565
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1569
+
+Mon May 25 15:17:24.736 GMT-1
+interface TenGigE0/0/0/1.1569 l2transport
+ description Wedo_FE_12Mbps
+ encapsulation dot1q 1569
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1569
+
+Mon May 25 15:17:26.636 GMT-1
+interface TenGigE0/0/0/3.1569 l2transport
+ description 0#IXS.0.0_PLT-WEDO_FE_12/12Mbps
+ encapsulation dot1q 206 second-dot1q 1569
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_12Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1577
+
+Mon May 25 15:17:28.522 GMT-1
+interface TenGigE0/0/0/1.1577 l2transport
+ description IXS.13.41156_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1577
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1577
+
+Mon May 25 15:17:30.414 GMT-1
+interface TenGigE0/0/0/3.1577 l2transport
+ description 0#IXS.13.41156_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1577
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1579
+
+Mon May 25 15:17:32.336 GMT-1
+interface TenGigE0/0/0/1.1579 l2transport
+ description IXS.13.41173_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1579
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1579
+
+Mon May 25 15:17:34.219 GMT-1
+interface TenGigE0/0/0/3.1579 l2transport
+ description 0#IXS.13.41173_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1579
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1581
+
+Mon May 25 15:17:36.102 GMT-1
+interface TenGigE0/0/0/1.1581 l2transport
+ description IXS.13.41819_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1581
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1581
+
+Mon May 25 15:17:37.993 GMT-1
+interface TenGigE0/0/0/3.1581 l2transport
+ description 0#IXS.13.41819_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1581
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1583
+
+Mon May 25 15:17:39.875 GMT-1
+interface TenGigE0/0/0/1.1583 l2transport
+ description PLT-CA-SERVICOS_BE
+ encapsulation dot1q 1583
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1583
+
+Mon May 25 15:17:41.781 GMT-1
+interface TenGigE0/0/0/3.1583 l2transport
+ description 0#IXS.13.43896_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1583
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1585
+
+Mon May 25 15:17:43.737 GMT-1
+interface TenGigE0/0/0/1.1585 l2transport
+ description IXS.13.43327_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 1585
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1585
+
+Mon May 25 15:17:45.632 GMT-1
+interface TenGigE0/0/0/3.1585 l2transport
+ description 0#IXS.13.43327_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1585
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1587
+
+Mon May 25 15:17:47.514 GMT-1
+interface TenGigE0/0/0/1.1587 l2transport
+ description IXS.13.43259_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1587
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1587
+
+Mon May 25 15:17:49.396 GMT-1
+interface TenGigE0/0/0/3.1587 l2transport
+ description 0#IXS.13.43259_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 206 second-dot1q 1587
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1589
+
+Mon May 25 15:17:51.293 GMT-1
+interface TenGigE0/0/0/1.1589 l2transport
+ description IXS.13.45046_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1589
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1589
+
+Mon May 25 15:17:53.181 GMT-1
+interface TenGigE0/0/0/3.1589 l2transport
+ description 0#IXS.13.45046_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1589
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1591
+
+Mon May 25 15:17:55.072 GMT-1
+interface TenGigE0/0/0/1.1591 l2transport
+ description IXS.13.45128_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1591
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1591
+
+Mon May 25 15:17:56.965 GMT-1
+interface TenGigE0/0/0/3.1591 l2transport
+ description 0#IXS.13.45128_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1591
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1593
+
+Mon May 25 15:17:58.854 GMT-1
+interface TenGigE0/0/0/1.1593 l2transport
+ description IXS.13.48734_PLT-CA-SERVICOS_BE_1/1mbps
+ encapsulation dot1q 1593
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1593
+
+Mon May 25 15:18:00.736 GMT-1
+interface TenGigE0/0/0/3.1593 l2transport
+ description 0#IXS.13.48734_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1593
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1597
+
+Mon May 25 15:18:02.626 GMT-1
+interface TenGigE0/0/0/1.1597 l2transport
+ description IXS.10.170877_PAcores-Multicliente_4Mbps
+ encapsulation dot1q 1597
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1597
+
+Mon May 25 15:18:04.519 GMT-1
+interface TenGigE0/0/0/3.1597 l2transport
+ description 0#IXS.10.170877_PLT-PAcores-Multicliente__4Mbps
+ encapsulation dot1q 206 second-dot1q 1597
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_4Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1599
+
+Mon May 25 15:18:06.424 GMT-1
+interface TenGigE0/0/0/1.1599 l2transport
+ description IXS.14.7945_CASINO-ESTORIL_BE_2/2mbps
+ encapsulation dot1q 1599
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1599
+
+Mon May 25 15:18:08.317 GMT-1
+interface TenGigE0/0/0/3.1599 l2transport
+ description 0#IXS.14.7945_CASINO-ESTORIL_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1599
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1614
+
+Mon May 25 15:18:10.223 GMT-1
+interface TenGigE0/0/0/1.1614 l2transport
+ description IXS.14.6755_sibsxotsial-Multicliente_1Mbps
+ encapsulation dot1q 1614
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1614
+
+Mon May 25 15:18:12.131 GMT-1
+interface TenGigE0/0/0/3.1614 l2transport
+ description 0#IXS.14.6755_sibsxotsial-Multicliente__1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1614
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1616
+
+Mon May 25 15:18:14.036 GMT-1
+interface TenGigE0/0/0/1.1616 l2transport
+ description PLT-EDP_BE
+ encapsulation dot1q 1616
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1616
+
+Mon May 25 15:18:15.916 GMT-1
+interface TenGigE0/0/0/3.1616 l2transport
+ description 0#IXS.20.6162_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1616
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1623
+
+Mon May 25 15:18:17.808 GMT-1
+interface TenGigE0/0/0/1.1623 l2transport
+ description IXS.11.213107_PLT-CIN-FE_10/10mbps
+ encapsulation dot1q 1623
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1623
+
+Mon May 25 15:18:19.716 GMT-1
+interface TenGigE0/0/0/3.1623 l2transport
+ description 0#IXS.11.213107_PLT-CIN-FE_10/10mbps T:06
+ encapsulation dot1q 206 second-dot1q 1623
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1625
+
+Mon May 25 15:18:21.600 GMT-1
+interface TenGigE0/0/0/1.1625 l2transport
+ description IXS.14.8280_PLT-CCAM-CENTRAL_BE_2/2mbps
+ encapsulation dot1q 1625
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1625
+
+Mon May 25 15:18:23.507 GMT-1
+interface TenGigE0/0/0/3.1625 l2transport
+ description 0#IXS.14.8280_PLT-CCAM-CENTRAL_BE_2/2mbps
+ encapsulation dot1q 206 second-dot1q 1625
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1627
+
+Mon May 25 15:18:25.415 GMT-1
+interface TenGigE0/0/0/1.1627 l2transport
+ description IXS.13.49882_PLT-CIFIAL_FE
+ encapsulation dot1q 1627
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1627
+
+Mon May 25 15:18:27.306 GMT-1
+interface TenGigE0/0/0/3.1627 l2transport
+ description 0#IXS.13.49882_PLT-CIFIAL_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1627
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1632
+
+Mon May 25 15:18:29.212 GMT-1
+interface TenGigE0/0/0/1.1632 l2transport
+ description PLT-EDP
+ encapsulation dot1q 1632
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1632
+
+Mon May 25 15:18:31.098 GMT-1
+interface TenGigE0/0/0/10.1632 l2transport
+ description :#IXS.23.58195_PLT-EDP_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1632
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1634
+
+Mon May 25 15:18:32.989 GMT-1
+interface TenGigE0/0/0/1.1634 l2transport
+ description IXS.17.84228_CA-SRV_EXT-GCHANNEL-VPNIP_5/5Mbp
+ encapsulation dot1q 1634
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1634
+
+Mon May 25 15:18:34.872 GMT-1
+interface TenGigE0/0/0/3.1634 l2transport
+ description 0#IXS.17.84228_CA-SRV_EXT-GCHANNEL-VPNIP_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1634
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1649
+
+Mon May 25 15:18:36.752 GMT-1
+interface TenGigE0/0/0/1.1649 l2transport
+ description PLT-Grupo-Pestana_BE
+ encapsulation dot1q 1649
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1649
+
+Mon May 25 15:18:38.643 GMT-1
+interface TenGigE0/0/0/3.1649 l2transport
+ description 0#IXS.14.66789_PLT-Grupo-Pestana_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1649
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_800Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1655
+
+Mon May 25 15:18:40.536 GMT-1
+interface TenGigE0/0/0/1.1655 l2transport
+ description AMORIM-NSO-BE_IXS.10.169603_10/10Mbps
+ encapsulation dot1q 1655
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1655
+
+Mon May 25 15:18:42.430 GMT-1
+interface TenGigE0/0/0/3.1655 l2transport
+ description 0#IXS.10.169603_PLT-AMORIM-NSO_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1655
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1660
+
+Mon May 25 15:18:44.319 GMT-1
+interface TenGigE0/0/0/1.1660 l2transport
+ description INTERMARCHE-FE-A
+ encapsulation dot1q 1660
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1660
+
+Mon May 25 15:18:46.202 GMT-1
+interface TenGigE0/0/0/10.1660 l2transport
+ description :#IXS.10.156212_PLT-INTERMARCHE_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1660
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1665
+
+Mon May 25 15:18:48.094 GMT-1
+interface TenGigE0/0/0/1.1665 l2transport
+ description CHAMPALIMAUD.PC-FE
+ encapsulation dot1q 1665
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1665
+
+Mon May 25 15:18:49.975 GMT-1
+interface TenGigE0/0/0/10.1665 l2transport
+ description :#IXS.00.0000_PLT-FUNDACAO-CHAMPALIMAUD_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1665
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1669
+
+Mon May 25 15:18:51.881 GMT-1
+interface TenGigE0/0/0/1.1669 l2transport
+ description PLT-INFOSISTEMA2
+ encapsulation dot1q 1669
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1669
+
+Mon May 25 15:18:53.771 GMT-1
+interface TenGigE0/0/0/10.1669 l2transport
+ description :#IXS.25.5333_PLT-INFOSISTEMA2_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1669
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1685
+
+Mon May 25 15:18:55.663 GMT-1
+interface TenGigE0/0/0/1.1685 l2transport
+ description IXS.15.53920_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 1685
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1685
+
+Mon May 25 15:18:57.555 GMT-1
+interface TenGigE0/0/0/8.1685 l2transport
+ description 0#IXS.15.53920_PLT-CA-SERVICOS_BE_2/2mbps
+ encapsulation dot1q 210 second-dot1q 1685
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1701
+
+Mon May 25 15:18:59.438 GMT-1
+interface TenGigE0/0/0/1.1701 l2transport
+ description PLT-LUSA_FE
+ encapsulation dot1q 1701
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1701
+
+Mon May 25 15:19:01.320 GMT-1
+interface TenGigE0/0/0/10.1701 l2transport
+ description :#IXS.23.18776_PLT-LUSA_FE_2000/2000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1701
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1720
+
+Mon May 25 15:19:03.204 GMT-1
+interface TenGigE0/0/0/1.1720 l2transport
+ description FPF.PC#PLT-FPF_BE
+ encapsulation dot1q 1720
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1720
+
+Mon May 25 15:19:05.096 GMT-1
+interface TenGigE0/0/0/3.1720 l2transport
+ description 0#IXS.19.70153_PLT-FPF_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1720
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1722
+
+Mon May 25 15:19:06.987 GMT-1
+interface TenGigE0/0/0/1.1722 l2transport
+ description ACCENTURE.PC#PLT-ACCENTURE_BE
+ encapsulation dot1q 1722
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1722
+
+Mon May 25 15:19:08.855 GMT-1
+interface TenGigE0/0/0/3.1722 l2transport
+ description 0#IXS.19.51355_PLT-ACCENTURE_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1722
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1727
+
+Mon May 25 15:19:10.745 GMT-1
+interface TenGigE0/0/0/1.1727 l2transport
+ description ACCENTURE.PC#PLT-ACCENTURE_FE
+ encapsulation dot1q 1727
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1727
+
+Mon May 25 15:19:12.637 GMT-1
+interface TenGigE0/0/0/3.1727 l2transport
+ description 0#IXS.19.51356_PLT-ACCENTURE_FE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 1727
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1730
+
+Mon May 25 15:19:14.518 GMT-1
+interface TenGigE0/0/0/1.1730 l2transport
+ description ACCENTURE.PC#PLT-ACCENTURE_FE
+ encapsulation dot1q 1730
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1730
+
+Mon May 25 15:19:16.409 GMT-1
+interface TenGigE0/0/0/3.1730 l2transport
+ description 0#IXS.20.26371_PLT-ACCENTURE_FE_160/160Mbps
+ encapsulation dot1q 206 second-dot1q 1730
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1742
+
+Mon May 25 15:19:18.321 GMT-1
+interface TenGigE0/0/0/1.1742 l2transport
+ description ACCENTURE.PC#PLT-ACCENTURE_BE
+ encapsulation dot1q 1742
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1742
+
+Mon May 25 15:19:20.209 GMT-1
+interface TenGigE0/0/0/3.1742 l2transport
+ description 0#IXS.20.26369_PLT-ACCENTURE_BE_160/160Mbps
+ encapsulation dot1q 206 second-dot1q 1742
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_160Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1744
+
+Mon May 25 15:19:22.076 GMT-1
+interface TenGigE0/0/0/1.1744 l2transport
+ description PLT-CMSINTRA_FE
+ encapsulation dot1q 1744
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1744
+
+Mon May 25 15:19:23.986 GMT-1
+interface TenGigE0/0/0/3.1744 l2transport
+ description 0#IXS.19.10808_PLT-CMSINTRA_FE_3000/3000Mbps
+ encapsulation dot1q 206 second-dot1q 1744
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_3000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1748
+
+Mon May 25 15:19:25.875 GMT-1
+interface TenGigE0/0/0/1.1748 l2transport
+ description IXS.19.61684#CMSINTRA_BE
+ encapsulation dot1q 1748
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1748
+
+Mon May 25 15:19:27.767 GMT-1
+interface TenGigE0/0/0/3.1748 l2transport
+ description 0#IXS.19.61684_PLT-CMSINTRA_BE_1/1Mbps
+ encapsulation dot1q 206 second-dot1q 1748
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1751
+
+Mon May 25 15:19:29.650 GMT-1
+interface TenGigE0/0/0/1.1751 l2transport
+ description IXS.19.61691#PLT-CMSINTRA_BE
+ encapsulation dot1q 1751
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1751
+
+Mon May 25 15:19:31.542 GMT-1
+interface TenGigE0/0/0/3.1751 l2transport
+ description 0#IXS.19.61691_PLT-CMSINTRA_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1751
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1773
+
+Mon May 25 15:19:33.425 GMT-1
+interface TenGigE0/0/0/1.1773 l2transport
+ description PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 1773
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1773
+
+Mon May 25 15:19:35.339 GMT-1
+interface TenGigE0/0/0/3.1773 l2transport
+ description IXS.21.35375_PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1773
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1775
+
+Mon May 25 15:19:37.247 GMT-1
+interface TenGigE0/0/0/1.1775 l2transport
+ description PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 1775
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1775
+
+Mon May 25 15:19:39.126 GMT-1
+interface TenGigE0/0/0/3.1775 l2transport
+ description IXS.21.50296_PLT_CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1775
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1777
+
+Mon May 25 15:19:41.018 GMT-1
+interface TenGigE0/0/0/1.1777 l2transport
+ description PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 1777
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1777
+
+Mon May 25 15:19:42.910 GMT-1
+interface TenGigE0/0/0/3.1777 l2transport
+ description IXS.21.50303_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1777
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1780
+
+Mon May 25 15:19:44.827 GMT-1
+interface TenGigE0/0/0/1.1780 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1780
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1780
+
+Mon May 25 15:19:46.720 GMT-1
+interface TenGigE0/0/0/3.1780 l2transport
+ description IXS.21.50344_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1780
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1782
+
+Mon May 25 15:19:48.613 GMT-1
+interface TenGigE0/0/0/1.1782 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1782
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1782
+
+Mon May 25 15:19:50.518 GMT-1
+interface TenGigE0/0/0/3.1782 l2transport
+ description IXS.21.50352_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1782
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1784
+
+Mon May 25 15:19:52.408 GMT-1
+interface TenGigE0/0/0/1.1784 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1784
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1784
+
+Mon May 25 15:19:54.301 GMT-1
+interface TenGigE0/0/0/3.1784 l2transport
+ description IXS.21.50436_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1784
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1786
+
+Mon May 25 15:19:56.184 GMT-1
+interface TenGigE0/0/0/1.1786 l2transport
+ description PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 1786
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1786
+
+Mon May 25 15:19:58.077 GMT-1
+interface TenGigE0/0/0/3.1786 l2transport
+ description IXS.21.50437_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1786
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1788
+
+Mon May 25 15:19:59.970 GMT-1
+interface TenGigE0/0/0/1.1788 l2transport
+ description PLT_CA-SERVICOS_BE_5/5Mbps
+ encapsulation dot1q 1788
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1788
+
+Mon May 25 15:20:01.851 GMT-1
+interface TenGigE0/0/0/3.1788 l2transport
+ description IXS.21.50357_PLT-CA-SERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1788
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1790
+
+Mon May 25 15:20:03.734 GMT-1
+interface TenGigE0/0/0/1.1790 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1790
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1790
+
+Mon May 25 15:20:05.668 GMT-1
+interface TenGigE0/0/0/3.1790 l2transport
+ description IXS.21.50439_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1790
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1792
+
+Mon May 25 15:20:07.600 GMT-1
+interface TenGigE0/0/0/1.1792 l2transport
+ description PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 1792
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1792
+
+Mon May 25 15:20:09.543 GMT-1
+interface TenGigE0/0/0/3.1792 l2transport
+ description IXS.21.50441_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1792
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1794
+
+Mon May 25 15:20:11.460 GMT-1
+interface TenGigE0/0/0/1.1794 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1794
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1794
+
+Mon May 25 15:20:13.377 GMT-1
+interface TenGigE0/0/0/3.1794 l2transport
+ description IXS.21.50363_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1794
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1796
+
+Mon May 25 15:20:15.287 GMT-1
+interface TenGigE0/0/0/1.1796 l2transport
+ description PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 1796
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1796
+
+Mon May 25 15:20:17.203 GMT-1
+interface TenGigE0/0/0/3.1796 l2transport
+ description IXS.21.50325_PLT_CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1796
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1798
+
+Mon May 25 15:20:19.111 GMT-1
+interface TenGigE0/0/0/1.1798 l2transport
+ description PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 1798
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1798
+
+Mon May 25 15:20:21.018 GMT-1
+interface TenGigE0/0/0/3.1798 l2transport
+ description IXS.21.48295_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1798
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1800
+
+Mon May 25 15:20:22.925 GMT-1
+interface TenGigE0/0/0/1.1800 l2transport
+ description PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 1800
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1800
+
+Mon May 25 15:20:24.848 GMT-1
+interface TenGigE0/0/0/3.1800 l2transport
+ description IXS.21.37519_PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1800
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1802
+
+Mon May 25 15:20:26.760 GMT-1
+interface TenGigE0/0/0/1.1802 l2transport
+ description PLT-BANCOECONOMICO_FE_100/100Mbps_T:06
+ encapsulation dot1q 1802
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1802
+
+Mon May 25 15:20:28.652 GMT-1
+interface TenGigE0/0/0/3.1802 l2transport
+ description IXS.21.37517_PLT-BANCOECONOMICO_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1802
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1804
+
+Mon May 25 15:20:30.532 GMT-1
+interface TenGigE0/0/0/1.1804 l2transport
+ description PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 1804
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1804
+
+Mon May 25 15:20:32.451 GMT-1
+interface TenGigE0/0/0/3.1804 l2transport
+ description IXS.21.37520_PLT-BANCOECONOMICO_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1804
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1806
+
+Mon May 25 15:20:34.343 GMT-1
+interface TenGigE0/0/0/1.1806 l2transport
+ description PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 1806
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1806
+
+Mon May 25 15:20:36.256 GMT-1
+interface TenGigE0/0/0/3.1806 l2transport
+ description IXS.21.50442_PLT_CA-SERVICOS_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1806
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1808
+
+Mon May 25 15:20:38.160 GMT-1
+interface TenGigE0/0/0/1.1808 l2transport
+ description NOVABASE_REMOTO.PC-FE
+ encapsulation dot1q 1808
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1808
+
+Mon May 25 15:20:40.051 GMT-1
+interface TenGigE0/0/0/10.1808 l2transport
+ description :#IXS.00.0000_PLT-NOVABASE_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1808
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1810
+
+Mon May 25 15:20:41.943 GMT-1
+interface TenGigE0/0/0/1.1810 l2transport
+ description PLT-SATA_BE
+ encapsulation dot1q 1810
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1810
+
+Mon May 25 15:20:43.827 GMT-1
+interface TenGigE0/0/0/3.1810 l2transport
+ description IXS.21.27008_PLT-SATA_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1810
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1815
+
+Mon May 25 15:20:45.720 GMT-1
+interface TenGigE0/0/0/1.1815 l2transport
+ description PLT-AICFD_FE
+ encapsulation dot1q 1815
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1815
+
+Mon May 25 15:20:47.602 GMT-1
+interface TenGigE0/0/0/10.1815 l2transport
+ description :#IXS.21.74917_PLT-AICFD_FE_300/300Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1815
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1818
+
+Mon May 25 15:20:49.495 GMT-1
+interface TenGigE0/0/0/1.1818 l2transport
+ description PLT-AICFD_BE
+ encapsulation dot1q 1818
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1818
+
+Mon May 25 15:20:51.379 GMT-1
+interface TenGigE0/0/0/10.1818 l2transport
+ description :#IXS.21.74916_PLT-AICFD_BE_300/300Mbps
+ encapsulation dot1q 206 second-dot1q 1818
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1824
+
+Mon May 25 15:20:53.272 GMT-1
+interface TenGigE0/0/0/1.1824 l2transport
+ description PLT-GALP-SDWAN-VOZ
+ encapsulation dot1q 1824
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1824
+
+Mon May 25 15:20:55.166 GMT-1
+interface TenGigE0/0/0/10.1824 l2transport
+ description :#IXS.24.41775_PLT-GALP-SDWAN-VOZ_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 1824
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1841
+
+Mon May 25 15:20:57.047 GMT-1
+interface TenGigE0/0/0/1.1841 l2transport
+ description :#PLT-CWO
+ encapsulation dot1q 1841
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1841
+
+Mon May 25 15:20:58.943 GMT-1
+interface TenGigE0/0/0/10.1841 l2transport
+ description :#IXS.25.1084_PLT-CWO_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1841
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1846
+
+Mon May 25 15:21:00.848 GMT-1
+interface TenGigE0/0/0/1.1846 l2transport
+ description SAPB1.PC-FE
+ encapsulation dot1q 1846
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1846
+
+Mon May 25 15:21:02.729 GMT-1
+interface TenGigE0/0/0/10.1846 l2transport
+ description :#IXS.00.0000_PLT-SAPB1-MULTITENANT-MERIDIAN_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1846
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1864
+
+Mon May 25 15:21:04.622 GMT-1
+interface TenGigE0/0/0/1.1864 l2transport
+ description IXS.15.43302_REN-Multicliente_10Mbps
+ encapsulation dot1q 1864
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1864
+
+Mon May 25 15:21:06.502 GMT-1
+interface TenGigE0/0/0/8.1864 l2transport
+ description 0#IXS.15.43302_PLT-REN-Multicliente__10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1864
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1873
+
+Mon May 25 15:21:08.396 GMT-1
+interface TenGigE0/0/0/1.1873 l2transport
+ description PLT-INFORMA-DB_FE
+ encapsulation dot1q 1873
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1873
+
+Mon May 25 15:21:10.280 GMT-1
+interface TenGigE0/0/0/10.1873 l2transport
+ description :#INFORMADB#IXS.23.28314_PLT-INFORMA-DB_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1873
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1878
+
+Mon May 25 15:21:12.160 GMT-1
+interface TenGigE0/0/0/1.1878 l2transport
+ description PLT-CMSINTRA-SOC_FE
+ encapsulation dot1q 1878
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1878
+
+Mon May 25 15:21:14.068 GMT-1
+interface TenGigE0/0/0/10.1878 l2transport
+ description :#IXS.23.2102_PLT-CMSINTRA-SOC_FE_30/30Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1878
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1887
+
+Mon May 25 15:21:15.949 GMT-1
+interface TenGigE0/0/0/1.1887 l2transport
+ description IXS.16.58514_PLT-CA-SERVIGOS
+ encapsulation dot1q 1887
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1887
+
+Mon May 25 15:21:17.839 GMT-1
+interface TenGigE0/0/0/3.1887 l2transport
+ description 0#IXS.16.58514_PLT-CA-SERVIGOS_FE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1887
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1892
+
+Mon May 25 15:21:19.757 GMT-1
+interface TenGigE0/0/0/1.1892 l2transport
+ description PLT-CEPSA-CORE_BE
+ encapsulation dot1q 1892
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1892
+
+Mon May 25 15:21:21.651 GMT-1
+interface TenGigE0/0/0/10.1892 l2transport
+ description :#IXS.22.63225_PLT-CEPSA-CORE_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1892
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1895
+
+Mon May 25 15:21:23.534 GMT-1
+interface TenGigE0/0/0/1.1895 l2transport
+ description PLT-CEPSA-NET_BE
+ encapsulation dot1q 1895
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1895
+
+Mon May 25 15:21:25.425 GMT-1
+interface TenGigE0/0/0/10.1895 l2transport
+ description :#IXS.22.63227_PLT-CEPSA-NET_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1895
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1922
+
+Mon May 25 15:21:27.309 GMT-1
+interface TenGigE0/0/0/1.1922 l2transport
+ description PLT-EDP_BE
+ encapsulation dot1q 1922
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1922
+
+Mon May 25 15:21:29.215 GMT-1
+interface TenGigE0/0/0/3.1922 l2transport
+ description 0#IXS.20.6190_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1922
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1925
+
+Mon May 25 15:21:31.107 GMT-1
+interface TenGigE0/0/0/1.1925 l2transport
+ description PLT-EDP_BE
+ encapsulation dot1q 1925
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1925
+
+Mon May 25 15:21:32.977 GMT-1
+interface TenGigE0/0/0/3.1925 l2transport
+ description 0#IXS.20.6191_PLT-EDP_BE_2/2Mbps
+ encapsulation dot1q 206 second-dot1q 1925
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1928
+
+Mon May 25 15:21:34.868 GMT-1
+interface TenGigE0/0/0/1.1928 l2transport
+ description PLT-PESTANA
+ encapsulation dot1q 1928
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1928
+
+Mon May 25 15:21:36.783 GMT-1
+interface TenGigE0/0/0/3.1928 l2transport
+ description IXS.21.51080_PLT-PESTANA_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1928
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_2Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1930
+
+Mon May 25 15:21:38.690 GMT-1
+interface TenGigE0/0/0/1.1930 l2transport
+ description PLT-OMGPORTUGAL
+ encapsulation dot1q 1930
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.1930
+
+Mon May 25 15:21:40.573 GMT-1
+interface TenGigE0/0/0/8.1930 l2transport
+ description 0#IXS.18.42556_PLT-OMGPORTUGAL_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1930
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1935
+
+Mon May 25 15:21:42.452 GMT-1
+interface TenGigE0/0/0/1.1935 l2transport
+ description IXS.19.89500_PLT-OSAE_FE
+ encapsulation dot1q 1935
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1935
+
+Mon May 25 15:21:44.343 GMT-1
+interface TenGigE0/0/0/3.1935 l2transport
+ description 0#IXS.19.89500_PLT-CAMARA-SOLICITADORES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1935
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1950
+
+Mon May 25 15:21:46.251 GMT-1
+interface TenGigE0/0/0/1.1950 l2transport
+ description PLT-CASERVICOS
+ encapsulation dot1q 1950
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1950
+
+Mon May 25 15:21:48.132 GMT-1
+interface TenGigE0/0/0/3.1950 l2transport
+ description IXS.22.25689_PLT-CASERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1950
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1952
+
+Mon May 25 15:21:50.040 GMT-1
+interface TenGigE0/0/0/1.1952 l2transport
+ description PLT-CASERVICOS
+ encapsulation dot1q 1952
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1952
+
+Mon May 25 15:21:51.927 GMT-1
+interface TenGigE0/0/0/3.1952 l2transport
+ description IXS.22.25688_PLT-CASERVICOS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1952
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1955
+
+Mon May 25 15:21:53.811 GMT-1
+interface TenGigE0/0/0/1.1955 l2transport
+ description PLT-CAMARA-SOLICITADORES_BE
+ encapsulation dot1q 1955
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1955
+
+Mon May 25 15:21:55.694 GMT-1
+interface TenGigE0/0/0/3.1955 l2transport
+ description :#IXS.19.89501_PLT-CAMARA-SOLICITADORES_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1955
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1961
+
+Mon May 25 15:21:57.610 GMT-1
+interface TenGigE0/0/0/1.1961 l2transport
+ description PLT-PORTMAR_BE
+ encapsulation dot1q 1961
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1961
+
+Mon May 25 15:21:59.500 GMT-1
+interface TenGigE0/0/0/3.1961 l2transport
+ description IXS.21.11764_PLT-PORTMAR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1961
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1965
+
+Mon May 25 15:22:01.404 GMT-1
+interface TenGigE0/0/0/1.1965 l2transport
+ description IXS.20.33368_PLT-CIN_BE
+ encapsulation dot1q 1965
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1965
+
+Mon May 25 15:22:03.297 GMT-1
+interface TenGigE0/0/0/3.1965 l2transport
+ description 0#IXS.20.33368_PLT-CIN_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1965
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1972
+
+Mon May 25 15:22:05.214 GMT-1
+interface TenGigE0/0/0/1.1972 l2transport
+ description MERC-PRIME1
+ encapsulation dot1q 1972
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1972
+
+Mon May 25 15:22:07.105 GMT-1
+interface TenGigE0/0/0/10.1972 l2transport
+ description :#IXS.23.60642_PRT6_MERC-PRIME1_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1972
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1974
+
+Mon May 25 15:22:08.985 GMT-1
+interface TenGigE0/0/0/1.1974 l2transport
+ description PLT-CTT_BE
+ encapsulation dot1q 1974
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1974
+
+Mon May 25 15:22:10.876 GMT-1
+interface TenGigE0/0/0/3.1974 l2transport
+ description 0#IXS.20.27886_PLT-CTT_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 1974
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1980
+
+Mon May 25 15:22:12.759 GMT-1
+interface TenGigE0/0/0/1.1980 l2transport
+ description PLT-FUNDAGCO-CHAMPALIMAUD_1000/1000Mbps
+ encapsulation dot1q 1980
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1980
+
+Mon May 25 15:22:14.639 GMT-1
+interface TenGigE0/0/0/3.1980 l2transport
+ description IXS.21.6658_PLT-FUNDAGCO-CHAMPALIMAUD_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 1980
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1986
+
+Mon May 25 15:22:16.531 GMT-1
+interface TenGigE0/0/0/1.1986 l2transport
+ description ALTIS-FE-A
+ encapsulation dot1q 1986
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.1986
+
+Mon May 25 15:22:18.452 GMT-1
+interface TenGigE0/0/0/10.1986 l2transport
+ description :#IXS.10.168104_ALTIS-FE-A_300/300Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1986
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1990
+
+Mon May 25 15:22:20.354 GMT-1
+interface TenGigE0/0/0/1.1990 l2transport
+ description PLT-PROSEGUR_BE
+ encapsulation dot1q 1990
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1990
+
+Mon May 25 15:22:22.246 GMT-1
+interface TenGigE0/0/0/3.1990 l2transport
+ description 0#IXS.20.48350_PLT-PROSEGUR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 1990
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1993
+
+Mon May 25 15:22:24.136 GMT-1
+interface TenGigE0/0/0/1.1993 l2transport
+ description PLT-VILAGALE
+ encapsulation dot1q 1993
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1993
+
+Mon May 25 15:22:26.028 GMT-1
+interface TenGigE0/0/0/3.1993 l2transport
+ description :#IXS.20.60530_PLT-VILAGALE_FE_300/300Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1993
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.1996
+
+Mon May 25 15:22:27.908 GMT-1
+interface TenGigE0/0/0/1.1996 l2transport
+ description PLT-MCDONALDS_FE_10/10Mbps
+ encapsulation dot1q 1996
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.1996
+
+Mon May 25 15:22:29.803 GMT-1
+interface TenGigE0/0/0/3.1996 l2transport
+ description 0#IXS.20.65371_PLT-MCDONALDS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1996
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2004
+
+Mon May 25 15:22:31.708 GMT-1
+interface TenGigE0/0/0/1.2004 l2transport
+ description PLT-CIMPOR_BE_10/10Mbps
+ encapsulation dot1q 2004
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2004
+
+Mon May 25 15:22:33.614 GMT-1
+interface TenGigE0/0/0/3.2004 l2transport
+ description IXS.21.11723_PLT-CIMPOR_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2004
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2007
+
+Mon May 25 15:22:35.505 GMT-1
+interface TenGigE0/0/0/1.2007 l2transport
+ description PLT-JMDB_BE_100/100Mbps
+ encapsulation dot1q 2007
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2007
+
+Mon May 25 15:22:37.389 GMT-1
+interface TenGigE0/0/0/3.2007 l2transport
+ description IXS.21.13231_PLT-JMDB_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2007
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2010
+
+Mon May 25 15:22:39.295 GMT-1
+interface TenGigE0/0/0/1.2010 l2transport
+ description PLT-BANCO-INVEST_BE_100/100Mbps
+ encapsulation dot1q 2010
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2010
+
+Mon May 25 15:22:41.177 GMT-1
+interface TenGigE0/0/0/10.2010 l2transport
+ description :#IXS.22.41509_PLT-BANCO-INVEST_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2010
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2012
+
+Mon May 25 15:22:43.058 GMT-1
+interface TenGigE0/0/0/1.2012 l2transport
+ description PLT-SFMS_BE
+ encapsulation dot1q 2012
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2012
+
+Mon May 25 15:22:44.949 GMT-1
+interface TenGigE0/0/0/10.2012 l2transport
+ description :#IXS.21.69847_PLT-SFMS_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2012
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2016
+
+Mon May 25 15:22:46.833 GMT-1
+interface TenGigE0/0/0/1.2016 l2transport
+ description PLT-SFMS_FE
+ encapsulation dot1q 2016
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2016
+
+Mon May 25 15:22:48.711 GMT-1
+interface TenGigE0/0/0/10.2016 l2transport
+ description :#IXS.21.69828_PLT-SFMS_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2016
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2043
+
+Mon May 25 15:22:50.604 GMT-1
+interface TenGigE0/0/0/1.2043 l2transport
+ description PLT-CA-SERVICOS-CONTACTCENTER
+ encapsulation dot1q 2043
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2043
+
+Mon May 25 15:22:52.508 GMT-1
+interface TenGigE0/0/0/10.2043 l2transport
+ description :#IXS.22.27028_PLT-CA-SERVICOS-CONTACTCENTER_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2043
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2048
+
+Mon May 25 15:22:54.390 GMT-1
+interface TenGigE0/0/0/1.2048 l2transport
+ description PLT-CMSINTRA
+ encapsulation dot1q 2048
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2048
+
+Mon May 25 15:22:56.285 GMT-1
+interface TenGigE0/0/0/10.2048 l2transport
+ description :#IXS.21.43302_PLT-CMSINTRA_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2048
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2051
+
+Mon May 25 15:22:58.175 GMT-1
+interface TenGigE0/0/0/1.2051 l2transport
+ description PLT-CASERVICOS
+ encapsulation dot1q 2051
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2051
+
+Mon May 25 15:23:00.067 GMT-1
+interface TenGigE0/0/0/10.2051 l2transport
+ description :#IXS.22.18208_PLT-CASERVICOS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2051
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2056
+
+Mon May 25 15:23:01.950 GMT-1
+interface TenGigE0/0/0/1.2056 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2056
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2056
+
+Mon May 25 15:23:03.842 GMT-1
+interface TenGigE0/0/0/10.2056 l2transport
+ description :#IXS.22.37324_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2056
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2059
+
+Mon May 25 15:23:05.720 GMT-1
+interface TenGigE0/0/0/1.2059 l2transport
+ description RNEXPRESSO-FE-A
+ encapsulation dot1q 2059
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2059
+
+Mon May 25 15:23:07.604 GMT-1
+interface TenGigE0/0/0/10.2059 l2transport
+ description :#IXS.11.264816_RNEXPRESSO-FE-A_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2059
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2062
+
+Mon May 25 15:23:09.495 GMT-1
+interface TenGigE0/0/0/1.2062 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2062
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2062
+
+Mon May 25 15:23:11.379 GMT-1
+interface TenGigE0/0/0/10.2062 l2transport
+ description :#IXS.22.42954_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2062
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2065
+
+Mon May 25 15:23:13.292 GMT-1
+interface TenGigE0/0/0/1.2065 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2065
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2065
+
+Mon May 25 15:23:15.193 GMT-1
+interface TenGigE0/0/0/10.2065 l2transport
+ description :#IXS.22.42953_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2065
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2068
+
+Mon May 25 15:23:17.078 GMT-1
+interface TenGigE0/0/0/1.2068 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2068
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2068
+
+Mon May 25 15:23:18.965 GMT-1
+interface TenGigE0/0/0/10.2068 l2transport
+ description :#IXS.22.42955_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2068
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2071
+
+Mon May 25 15:23:20.883 GMT-1
+interface TenGigE0/0/0/1.2071 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2071
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2071
+
+Mon May 25 15:23:22.776 GMT-1
+interface TenGigE0/0/0/10.2071 l2transport
+ description :#IXS.22.42959_PLT-ADP-SUPDOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2071
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2074
+
+Mon May 25 15:23:24.694 GMT-1
+interface TenGigE0/0/0/1.2074 l2transport
+ description PLT-GESTAO-MULTICLIENTE-DOS_BE
+ encapsulation dot1q 2074
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2074
+
+Mon May 25 15:23:26.587 GMT-1
+interface TenGigE0/0/0/10.2074 l2transport
+ description :#IXS.24.14196_PLT-GESTAO-MULTICLIENTE-DOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2074
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2077
+
+Mon May 25 15:23:28.468 GMT-1
+interface TenGigE0/0/0/1.2077 l2transport
+ description PLT-UNICER-PIC
+ encapsulation dot1q 2077
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2077
+
+Mon May 25 15:23:30.362 GMT-1
+interface TenGigE0/0/0/10.2077 l2transport
+ description :#IXS.23.4427_PLT-UNICER-PIC_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 2077
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2082
+
+Mon May 25 15:23:32.250 GMT-1
+interface TenGigE0/0/0/1.2082 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2082
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2082
+
+Mon May 25 15:23:34.142 GMT-1
+interface TenGigE0/0/0/10.2082 l2transport
+ description :#IXS.22.42957_PLT-ADP-SUPDOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2082
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2085
+
+Mon May 25 15:23:36.033 GMT-1
+interface TenGigE0/0/0/1.2085 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2085
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2085
+
+Mon May 25 15:23:37.917 GMT-1
+interface TenGigE0/0/0/10.2085 l2transport
+ description :#IXS.22.42956_PLT-ADP-SUPDOS_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2085
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2088
+
+Mon May 25 15:23:39.810 GMT-1
+interface TenGigE0/0/0/1.2088 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2088
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2088
+
+Mon May 25 15:23:41.717 GMT-1
+interface TenGigE0/0/0/10.2088 l2transport
+ description :#IXS.22.42958_PLT-ADP-SUPDOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2088
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2091
+
+Mon May 25 15:23:43.611 GMT-1
+interface TenGigE0/0/0/1.2091 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2091
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2091
+
+Mon May 25 15:23:45.470 GMT-1
+interface TenGigE0/0/0/10.2091 l2transport
+ description :#IXS.22.55888_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2091
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2094
+
+Mon May 25 15:23:47.350 GMT-1
+interface TenGigE0/0/0/1.2094 l2transport
+ description PLT-ADP-SUPDOS
+ encapsulation dot1q 2094
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2094
+
+Mon May 25 15:23:49.231 GMT-1
+interface TenGigE0/0/0/10.2094 l2transport
+ description :#IXS.22.55877_PLT-ADP-SUPDOS_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2094
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2098
+
+Mon May 25 15:23:51.123 GMT-1
+interface TenGigE0/0/0/1.2098 l2transport
+ description PLT-UNICER-PIC
+ encapsulation dot1q 2098
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2098
+
+Mon May 25 15:23:53.014 GMT-1
+interface TenGigE0/0/0/10.2098 l2transport
+ description :#IXS.24.19876_PLT-UNICER-PIC_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2098
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2105
+
+Mon May 25 15:23:54.905 GMT-1
+interface TenGigE0/0/0/1.2105 l2transport
+ description PLT-PA-CALLMANAGER-BE
+ encapsulation dot1q 2105
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2105
+
+Mon May 25 15:23:56.813 GMT-1
+interface TenGigE0/0/0/3.2105 l2transport
+ description 0#IXS.20.19722_PLT-PA-CALLMANAGER_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2105
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2107
+
+Mon May 25 15:23:58.706 GMT-1
+interface TenGigE0/0/0/1.2107 l2transport
+ description IXS.20.25445_PLT-JMR_FE
+ encapsulation dot1q 2107
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2107
+
+Mon May 25 15:24:00.587 GMT-1
+interface TenGigE0/0/0/3.2107 l2transport
+ description 0#IXS.20.25445_PLT-JMR_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2107
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2109
+
+Mon May 25 15:24:02.481 GMT-1
+interface TenGigE0/0/0/1.2109 l2transport
+ description DBO-GST#IXS.20.25452_PLT-JMR_BE
+ encapsulation dot1q 2109
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2109
+
+Mon May 25 15:24:04.348 GMT-1
+interface TenGigE0/0/0/3.2109 l2transport
+ description DBO-GST#IXS.20.25452_PLT-JMR_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2109
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2111
+
+Mon May 25 15:24:06.240 GMT-1
+interface TenGigE0/0/0/1.2111 l2transport
+ description PLT-FARMINVESTE_FE
+ encapsulation dot1q 2111
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2111
+
+Mon May 25 15:24:08.130 GMT-1
+interface TenGigE0/0/0/8.2111 l2transport
+ description 0#IXS.18.47959_PLT-FARMINVESTE_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2111
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2113
+
+Mon May 25 15:24:10.013 GMT-1
+interface TenGigE0/0/0/1.2113 l2transport
+ description PLT-FARMINVESTE_BE
+ encapsulation dot1q 2113
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2113
+
+Mon May 25 15:24:11.904 GMT-1
+interface TenGigE0/0/0/8.2113 l2transport
+ description :#IXS.18.47961_PLT_FARMINVESTE_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2113
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2115
+
+Mon May 25 15:24:13.795 GMT-1
+interface TenGigE0/0/0/1.2115 l2transport
+ description PLT-FARMINVESTE_BE
+ encapsulation dot1q 2115
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/8.2115
+
+Mon May 25 15:24:15.689 GMT-1
+interface TenGigE0/0/0/8.2115 l2transport
+ description 0#IXS0.0_PLT-FARMINVESTE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2115
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2128
+
+Mon May 25 15:24:17.594 GMT-1
+interface TenGigE0/0/0/1.2128 l2transport
+ description PLT-JMR_FE
+ encapsulation dot1q 2128
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2128
+
+Mon May 25 15:24:19.507 GMT-1
+interface TenGigE0/0/0/3.2128 l2transport
+ description IXS.20.95329_PLT-JMR_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2128
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2131
+
+Mon May 25 15:24:21.400 GMT-1
+interface TenGigE0/0/0/1.2131 l2transport
+ description PLT-CIN
+ encapsulation dot1q 2131
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2131
+
+Mon May 25 15:24:23.283 GMT-1
+interface TenGigE0/0/0/10.2131 l2transport
+ description :#IXS.22.66122_PLT-CIN_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2131
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2136
+
+Mon May 25 15:24:25.174 GMT-1
+interface TenGigE0/0/0/1.2136 l2transport
+ description PLT-ROBOT-PRD_FE
+ encapsulation dot1q 2136
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2136
+
+Mon May 25 15:24:27.069 GMT-1
+interface TenGigE0/0/0/10.2136 l2transport
+ description :#IXS.21.74849_PLT-ROBOT-PRD_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2136
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2138
+
+Mon May 25 15:24:28.947 GMT-1
+interface TenGigE0/0/0/1.2138 l2transport
+ description PLT-ROBOT-PRD_BE
+ encapsulation dot1q 2138
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2138
+
+Mon May 25 15:24:30.866 GMT-1
+interface TenGigE0/0/0/10.2138 l2transport
+ description :#IXS.21.74848_PLT-ROBOT-PRD_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2138
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2141
+
+Mon May 25 15:24:32.758 GMT-1
+interface TenGigE0/0/0/1.2141 l2transport
+ description PLT-HUSSEL-RECHEIO-CASH-CARRY_BE_200/200Mbps
+ encapsulation dot1q 2141
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2141
+
+Mon May 25 15:24:34.641 GMT-1
+interface TenGigE0/0/0/3.2141 l2transport
+ description #IXS.20.106773_PLT-HUSSEL-RECHEIO-CASH-CARRY_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 2141
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2143
+
+Mon May 25 15:24:36.558 GMT-1
+interface TenGigE0/0/0/1.2143 l2transport
+ description IXS.23.23098_PLT-INFORMA-DB_BE
+ encapsulation dot1q 2143
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2143
+
+Mon May 25 15:24:38.451 GMT-1
+interface TenGigE0/0/0/10.2143 l2transport
+ description :#IXS.23.23098_PLT-INFORMA-DB_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2143
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2146
+
+Mon May 25 15:24:40.343 GMT-1
+interface TenGigE0/0/0/1.2146 l2transport
+ description PLT-MASSIMO-ZANETTI-BE
+ encapsulation dot1q 2146
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2146
+
+Mon May 25 15:24:42.224 GMT-1
+interface TenGigE0/0/0/10.2146 l2transport
+ description :#IXS.22.51563_PLT-MASSIMO-ZANETTI_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2146
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2149
+
+Mon May 25 15:24:44.146 GMT-1
+interface TenGigE0/0/0/1.2149 l2transport
+ description PLT-MASSIMO-ZANETTI-VOZ
+ encapsulation dot1q 2149
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2149
+
+Mon May 25 15:24:46.049 GMT-1
+interface TenGigE0/0/0/10.2149 l2transport
+ description :#IXS.22.51619_PLT-MASSIMO-ZANETTI_VOZ_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2149
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2152
+
+Mon May 25 15:24:47.917 GMT-1
+interface TenGigE0/0/0/1.2152 l2transport
+ description PLT-MASSIMO-ZANETTI-FE
+ encapsulation dot1q 2152
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2152
+
+Mon May 25 15:24:49.807 GMT-1
+interface TenGigE0/0/0/10.2152 l2transport
+ description :#IXS.22.51569_PLT-MASSIMO-ZANETTI_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2152
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2155
+
+Mon May 25 15:24:51.698 GMT-1
+interface TenGigE0/0/0/1.2155 l2transport
+ description 0#IXS.23.36791_PLT-INCM_BE_10/10Mbps
+ encapsulation dot1q 2155
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2155
+
+Mon May 25 15:24:53.604 GMT-1
+interface TenGigE0/0/0/10.2155 l2transport
+ description :#IXS.23.36791_PLT-INCM_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2155
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2158
+
+Mon May 25 15:24:55.484 GMT-1
+interface TenGigE0/0/0/1.2158 l2transport
+ description PLT-ESCOLAS-CAMBRIDGE
+ encapsulation dot1q 2158
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2158
+
+Mon May 25 15:24:57.376 GMT-1
+interface TenGigE0/0/0/10.2158 l2transport
+ description :#IXS.23.43929_PLT-ESCOLAS-CAMBRIDGE_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2158
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2161
+
+Mon May 25 15:24:59.259 GMT-1
+interface TenGigE0/0/0/1.2161 l2transport
+ description PLT-CLOUDMANAGER-PRD
+ encapsulation dot1q 2161
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2161
+
+Mon May 25 15:25:01.140 GMT-1
+interface TenGigE0/0/0/10.2161 l2transport
+ description :#IXS.23.29878_PLT-CLOUDMANAGER-PRD_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2161
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2168
+
+Mon May 25 15:25:03.036 GMT-1
+interface TenGigE0/0/0/1.2168 l2transport
+ description PLT-EUROPASSISTANCE
+ encapsulation dot1q 2168
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2168
+
+Mon May 25 15:25:04.944 GMT-1
+interface TenGigE0/0/0/10.2168 l2transport
+ description :#IXS.23.41756_PLT-EUROPASSISTANCE_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2168
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2172
+
+Mon May 25 15:25:06.861 GMT-1
+interface TenGigE0/0/0/1.2172 l2transport
+ description PLT-EUROPASSISTANCE
+ encapsulation dot1q 2172
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2172
+
+Mon May 25 15:25:08.801 GMT-1
+interface TenGigE0/0/0/10.2172 l2transport
+ description :#IXS.23.41748_PLT-EUROPASSISTANCE_FE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2172
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2176
+
+Mon May 25 15:25:10.736 GMT-1
+interface TenGigE0/0/0/1.2176 l2transport
+ description PLT-CEMAH-PRD
+ encapsulation dot1q 2176
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2176
+
+Mon May 25 15:25:12.655 GMT-1
+interface TenGigE0/0/0/10.2176 l2transport
+ description :#IXS.23.49274_PLT-CEMAH-PRD_BE_400/400Mbps
+ encapsulation dot1q 206 second-dot1q 2176
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_400Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2191
+
+Mon May 25 15:25:14.589 GMT-1
+interface TenGigE0/0/0/1.2191 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2191
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2191
+
+Mon May 25 15:25:16.501 GMT-1
+interface HundredGigE0/7/0/40.2191 l2transport
+ description :#IXS.25.38488_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2191
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2210
+
+Mon May 25 15:25:18.440 GMT-1
+interface TenGigE0/0/0/1.2210 l2transport
+ description PLT-FUN-CHAMPALIMAUD
+ encapsulation dot1q 2210
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2210
+
+Mon May 25 15:25:20.351 GMT-1
+interface TenGigE0/0/0/10.2210 l2transport
+ description :#IXS.23.46444_PLT-FUN-CHAMPALIMAUD_BE_200/200Mbps
+ encapsulation dot1q 206 second-dot1q 2210
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2213
+
+Mon May 25 15:25:22.268 GMT-1
+interface TenGigE0/0/0/1.2213 l2transport
+ description PLT-FUN-CHAMPALIMAUD
+ encapsulation dot1q 2213
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2213
+
+Mon May 25 15:25:24.183 GMT-1
+interface TenGigE0/0/0/10.2213 l2transport
+ description :#IXS.23.57802_PLT-FUN-CHAMPALIMAUD_MGMT_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2213
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2332
+
+Mon May 25 15:25:26.101 GMT-1
+interface TenGigE0/0/0/1.2332 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2332
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2332
+
+Mon May 25 15:25:27.994 GMT-1
+interface HundredGigE0/7/0/40.2332 l2transport
+ description :#IXS.25.38487_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2332
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2342
+
+Mon May 25 15:25:29.887 GMT-1
+interface TenGigE0/0/0/1.2342 l2transport
+ description PLT-BANCO-INVEST
+ encapsulation dot1q 2342
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2342
+
+Mon May 25 15:25:31.768 GMT-1
+interface TenGigE0/0/0/10.2342 l2transport
+ description :#IXS.23.54152_PLT-BANCO-INVEST_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2342
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2347
+
+Mon May 25 15:25:33.676 GMT-1
+interface TenGigE0/0/0/1.2347 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2347
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2347
+
+Mon May 25 15:25:35.582 GMT-1
+interface HundredGigE0/7/0/40.2347 l2transport
+ description :#IXS.25.38486_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2347
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2370
+
+Mon May 25 15:25:37.472 GMT-1
+interface TenGigE0/0/0/1.2370 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2370
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2370
+
+Mon May 25 15:25:39.365 GMT-1
+interface HundredGigE0/7/0/40.2370 l2transport
+ description :#IXS.25.38482_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2370
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2380
+
+Mon May 25 15:25:41.243 GMT-1
+interface TenGigE0/0/0/1.2380 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2380
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2380
+
+Mon May 25 15:25:43.134 GMT-1
+interface HundredGigE0/7/0/40.2380 l2transport
+ description :#IXS.25.38485_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2380
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2471
+
+Mon May 25 15:25:45.027 GMT-1
+interface TenGigE0/0/0/1.2471 l2transport
+ description PLT-BANCO-INVEST
+ encapsulation dot1q 2471
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2471
+
+Mon May 25 15:25:46.919 GMT-1
+interface TenGigE0/0/0/10.2471 l2transport
+ description :#IXS.23.54151_PLT-BANCO-INVEST_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2471
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2475
+
+Mon May 25 15:25:48.827 GMT-1
+interface TenGigE0/0/0/1.2475 l2transport
+ description PLT-IGFE
+ encapsulation dot1q 2475
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2475
+
+Mon May 25 15:25:50.718 GMT-1
+interface TenGigE0/0/0/10.2475 l2transport
+ description :#IXS.24.37346_PLT-IGFE_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2475
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2522
+
+Mon May 25 15:25:52.612 GMT-1
+interface TenGigE0/0/0/1.2522 l2transport
+ description PLT-HUSSEL-RECHEIO-CASH-CARRY
+ encapsulation dot1q 2522
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2522
+
+Mon May 25 15:25:54.515 GMT-1
+interface TenGigE0/0/0/10.2522 l2transport
+ description :#IXS.23.66463_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2522
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2588
+
+Mon May 25 15:25:56.424 GMT-1
+interface TenGigE0/0/0/1.2588 l2transport
+ description PLT-CASAPEIXOTO-DR
+ encapsulation dot1q 2588
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2588
+
+Mon May 25 15:25:58.313 GMT-1
+interface TenGigE0/0/0/10.2588 l2transport
+ description :#IXS.24.21453_PLT-CASAPEIXOTO-DR_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2588
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2601
+
+Mon May 25 15:26:00.207 GMT-1
+interface TenGigE0/0/0/1.2601 l2transport
+ description PLT-HUSSEL-RECHEIO-CASH-CARRY
+ encapsulation dot1q 2601
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2601
+
+Mon May 25 15:26:02.084 GMT-1
+interface TenGigE0/0/0/10.2601 l2transport
+ description :#IXS.24.3201_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2601
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2607
+
+Mon May 25 15:26:03.976 GMT-1
+interface TenGigE0/0/0/1.2607 l2transport
+ description PLT-CASAPEIXOTO-DR
+ encapsulation dot1q 2607
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2607
+
+Mon May 25 15:26:05.895 GMT-1
+interface TenGigE0/0/0/10.2607 l2transport
+ description :#IXS.24.21457_PLT-CASAPEIXOTO-DR_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2607
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2631
+
+Mon May 25 15:26:07.787 GMT-1
+interface TenGigE0/0/0/1.2631 l2transport
+ description PLT-CASAPEIXOTO
+ encapsulation dot1q 2631
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2631
+
+Mon May 25 15:26:09.708 GMT-1
+interface TenGigE0/0/0/10.2631 l2transport
+ description :#IXS.24.43013_PLT-CASAPEIXOTO_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2631
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2645
+
+Mon May 25 15:26:11.599 GMT-1
+interface TenGigE0/0/0/1.2645 l2transport
+ description PLT-HUSSEL-RECHEIO-CASH-CARRY
+ encapsulation dot1q 2645
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2645
+
+Mon May 25 15:26:13.505 GMT-1
+interface TenGigE0/0/0/10.2645 l2transport
+ description :#IXS.24.8568_PLT-HUSSEL-RECHEIO-CASH-CARRY_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2645
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2661
+
+Mon May 25 15:26:15.399 GMT-1
+interface TenGigE0/0/0/1.2661 l2transport
+ description PLT-IFAP
+ encapsulation dot1q 2661
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2661
+
+Mon May 25 15:26:17.294 GMT-1
+interface TenGigE0/0/0/10.2661 l2transport
+ description :#IXS.23.71466_PLT-IFAP_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2661
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2679
+
+Mon May 25 15:26:19.174 GMT-1
+interface TenGigE0/0/0/1.2679 l2transport
+ description PLT-IGEFE-CA_FE
+ encapsulation dot1q 2679
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2679
+
+Mon May 25 15:26:21.057 GMT-1
+interface HundredGigE0/7/0/40.2679 l2transport
+ description :#IXS.25.38477_PLT-IGEFE-CA_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2679
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2681
+
+Mon May 25 15:26:22.941 GMT-1
+interface TenGigE0/0/0/1.2681 l2transport
+ description PLT-IFAP_FE
+ encapsulation dot1q 2681
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2681
+
+Mon May 25 15:26:24.839 GMT-1
+interface HundredGigE0/7/0/40.2681 l2transport
+ description :#IXS.25.4587_PLT-IFAP_FE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2681
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2805
+
+Mon May 25 15:26:26.727 GMT-1
+interface TenGigE0/0/0/1.2805 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2805
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2805
+
+Mon May 25 15:26:28.619 GMT-1
+interface HundredGigE0/7/0/40.2805 l2transport
+ description :#IXS.26.4184_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2805
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2810
+
+Mon May 25 15:26:30.510 GMT-1
+interface TenGigE0/0/0/1.2810 l2transport
+ description PLT-IGEFE-CA_BE
+ encapsulation dot1q 2810
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:HundredGigE0/7/0/40.2810
+
+Mon May 25 15:26:32.401 GMT-1
+interface HundredGigE0/7/0/40.2810 l2transport
+ description :#IXS.26.4188_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2810
+ rewrite ingress tag pop 2 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2816
+
+Mon May 25 15:26:34.291 GMT-1
+interface TenGigE0/0/0/1.2816 l2transport
+ description PLT-UNICER-PIC
+ encapsulation dot1q 2816
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2816
+
+Mon May 25 15:26:36.161 GMT-1
+interface TenGigE0/0/0/10.2816 l2transport
+ description :#IXS.24.32469_PLT-UNICER-PIC_FE_100/100Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2816
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2967
+
+Mon May 25 15:26:38.090 GMT-1
+interface TenGigE0/0/0/1.2967 l2transport
+ description PLT-SCML_BE
+ encapsulation dot1q 2967
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2967
+
+Mon May 25 15:26:39.983 GMT-1
+interface TenGigE0/0/0/3.2967 l2transport
+ description 0#IXS.20.41070_PLT-SCML_BE_1000/1000Mbps
+ encapsulation dot1q 206 second-dot1q 2967
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_1000Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2971
+
+Mon May 25 15:26:41.872 GMT-1
+interface TenGigE0/0/0/1.2971 l2transport
+ description PLT-SCML_BE
+ encapsulation dot1q 2971
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.2971
+
+Mon May 25 15:26:43.793 GMT-1
+interface TenGigE0/0/0/3.2971 l2transport
+ description 0#IXS.20.41077_PLT-SCML_BE_50/50Mbps
+ encapsulation dot1q 206 second-dot1q 2971
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_50Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2977
+
+Mon May 25 15:26:45.699 GMT-1
+interface TenGigE0/0/0/1.2977 l2transport
+ description PLT-BBVA-GRAVACAO_BE
+ encapsulation dot1q 2977
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2977
+
+Mon May 25 15:26:47.580 GMT-1
+interface TenGigE0/0/0/10.2977 l2transport
+ description :#IXS.21.74685_PLT-BBVA-GRAVACAO_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 2977
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2981
+
+Mon May 25 15:26:49.471 GMT-1
+interface TenGigE0/0/0/1.2981 l2transport
+ description PLT-BBVA_BE
+ encapsulation dot1q 2981
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2981
+
+Mon May 25 15:26:51.389 GMT-1
+interface TenGigE0/0/0/10.2981 l2transport
+ description :#IXS.22.13119_PLT-BBVA_BE_500/500Mbps
+ encapsulation dot1q 206 second-dot1q 2981
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2983
+
+Mon May 25 15:26:53.281 GMT-1
+interface TenGigE0/0/0/1.2983 l2transport
+ description PLT-BBVA_FE
+ encapsulation dot1q 2983
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2983
+
+Mon May 25 15:26:55.172 GMT-1
+interface TenGigE0/0/0/10.2983 l2transport
+ description :#IXS.21.70354_PLT-BBVA_FE_500/500Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2983
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_500Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.2987
+
+Mon May 25 15:26:57.087 GMT-1
+interface TenGigE0/0/0/1.2987 l2transport
+ description PLT-BBVA-GRAVACAO
+ encapsulation dot1q 2987
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.2987
+
+Mon May 25 15:26:58.994 GMT-1
+interface TenGigE0/0/0/10.2987 l2transport
+ description :#IXS.22.76642_PLT-BBVA-GRAVACAO_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2987
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_10Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.3973
+
+Mon May 25 15:27:00.913 GMT-1
+interface TenGigE0/0/0/1.3973 l2transport
+ description IXS.19.43120_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 3973
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/3.3973
+
+Mon May 25 15:27:02.819 GMT-1
+interface TenGigE0/0/0/3.3973 l2transport
+ description 0#IXS.19.43120_PLT-CA-SERVICOS_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 3973
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/1.6812
+
+Mon May 25 15:27:04.724 GMT-1
+interface TenGigE0/0/0/1.6812 l2transport
+ description PLT-GALP-SDWAN_BE
+ encapsulation dot1q 1812
+ rewrite ingress tag pop 1 symmetric
+!
+
+!!END_INT
+!!START_INT:TenGigE0/0/0/10.6812
+
+Mon May 25 15:27:06.642 GMT-1
+interface TenGigE0/0/0/10.6812 l2transport
+ description :#IXS.24.24149_PLT-GALP-SDWAN_BE_100/100Mbps
+ encapsulation dot1q 206 second-dot1q 1812
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+
+!!END_INT

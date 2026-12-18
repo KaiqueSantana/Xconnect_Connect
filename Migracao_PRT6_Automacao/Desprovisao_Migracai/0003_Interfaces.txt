@@ -1,0 +1,439 @@
+!!START_INT:Hu0/7/0/40.1855
+Wed Jun 10 00:04:03.291 GMT-1
+interface HundredGigE0/7/0/40.1855 l2transport
+ description :#IXS.25.54984_PLT-CALIA_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 1855
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2192
+Wed Jun 10 00:04:05.176 GMT-1
+interface HundredGigE0/7/0/40.2192 l2transport
+ description :#IXS.25.38488_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2192
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2328
+Wed Jun 10 00:04:07.064 GMT-1
+interface HundredGigE0/7/0/40.2328 l2transport
+ description :#IXS.26.7068_PLT-NETJETS_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2328
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2333
+Wed Jun 10 00:04:08.954 GMT-1
+interface HundredGigE0/7/0/40.2333 l2transport
+ description :#IXS.25.38487_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2333
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2348
+Wed Jun 10 00:04:10.837 GMT-1
+interface HundredGigE0/7/0/40.2348 l2transport
+ description :#IXS.25.38486_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2348
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2353
+Wed Jun 10 00:04:12.727 GMT-1
+interface HundredGigE0/7/0/40.2353 l2transport
+ description :#IXS.25.61224_PLT-WERFEN_FE_50/50Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2353
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2356
+Wed Jun 10 00:04:14.624 GMT-1
+interface HundredGigE0/7/0/40.2356 l2transport
+ description :#IXS.25.61225_PLT-WERFEN_BE_10/10Mbps
+ encapsulation dot1q 206 second-dot1q 2356
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2371
+Wed Jun 10 00:04:16.519 GMT-1
+interface HundredGigE0/7/0/40.2371 l2transport
+ description :#IXS.25.38482_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2371
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2377
+Wed Jun 10 00:04:18.412 GMT-1
+interface HundredGigE0/7/0/40.2377 l2transport
+ description :#IXS.26.7067_PLT-NETJETS_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2377
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2381
+Wed Jun 10 00:04:20.294 GMT-1
+interface HundredGigE0/7/0/40.2381 l2transport
+ description :#IXS.25.38485_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2381
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2680
+Wed Jun 10 00:04:22.186 GMT-1
+interface HundredGigE0/7/0/40.2680 l2transport
+ description :#IXS.25.38477_PLT-IGEFE-CA_FE_10/10Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2680
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2682
+Wed Jun 10 00:04:24.079 GMT-1
+interface HundredGigE0/7/0/40.2682 l2transport
+ description :#IXS.25.4587_PLT-IFAP_FE_20/20Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 2682
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_20Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2806
+Wed Jun 10 00:04:25.977 GMT-1
+interface HundredGigE0/7/0/40.2806 l2transport
+ description :#IXS.26.4184_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2806
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.2811
+Wed Jun 10 00:04:27.869 GMT-1
+interface HundredGigE0/7/0/40.2811 l2transport
+ description :#IXS.26.4188_PLT-IGEFE-CA_BE_20/20Mbps
+ encapsulation dot1q 206 second-dot1q 2811
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.3861
+Wed Jun 10 00:04:29.764 GMT-1
+interface HundredGigE0/7/0/40.3861 l2transport
+ description :#IXS.26.18409_PLT-AIRKING_FE_200/200Mbps_T:06
+ encapsulation dot1q 206 second-dot1q 3861
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7599
+Wed Jun 10 00:04:31.673 GMT-1
+interface HundredGigE0/7/0/40.7599 l2transport
+ description 951007304#IXS.20.65385_PLT-CMC-PRD_FE_5000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2613
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7736
+Wed Jun 10 00:04:33.564 GMT-1
+interface HundredGigE0/7/0/40.7736 l2transport
+ description :#IXS.20.47657_PLT-CMC-PRD_5000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1666
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7738
+Wed Jun 10 00:04:35.457 GMT-1
+interface HundredGigE0/7/0/40.7738 l2transport
+ description #IXS.24.58146_PLT-AUCHAN-PICOAS_FE_6000/6000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1933
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7748
+Wed Jun 10 00:04:37.360 GMT-1
+interface HundredGigE0/7/0/40.7748 l2transport
+ description :#IXS.25.58311_PLT-RETABET_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1699
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7750
+Wed Jun 10 00:04:39.249 GMT-1
+interface HundredGigE0/7/0/40.7750 l2transport
+ description 951006315#IXS.19.72298_PLT-AGS-PRD_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 2027
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7760
+Wed Jun 10 00:04:41.133 GMT-1
+interface HundredGigE0/7/0/40.7760 l2transport
+ description :#IXS.25.20844_PLT-EDPGESTAO_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3645
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7761
+Wed Jun 10 00:04:43.044 GMT-1
+interface HundredGigE0/7/0/40.7761 l2transport
+ description :#IXS.25.20843_PLT-EDPGESTAO_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 3643
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_100Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7762
+Wed Jun 10 00:04:44.940 GMT-1
+interface HundredGigE0/7/0/40.7762 l2transport
+ description :#IXS.25.35129_PLT-ANACOM_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3479
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7763
+Wed Jun 10 00:04:46.832 GMT-1
+interface HundredGigE0/7/0/40.7763 l2transport
+ description :#IXS.25.43117_PLT-SUMMERCOLOURS_AIDC-BE_200/200Mbps
+ encapsulation dot1q 210 second-dot1q 3654
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7764
+Wed Jun 10 00:04:48.722 GMT-1
+interface HundredGigE0/7/0/40.7764 l2transport
+ description :#IXS.25.43116_PLT-SUMMERCOLOURS_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3656
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_200Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7765
+Wed Jun 10 00:04:50.617 GMT-1
+interface HundredGigE0/7/0/40.7765 l2transport
+ description :#IXS.25.25364_PLT-BPG_AIDC-BE_30/30Mbps
+ encapsulation dot1q 210 second-dot1q 3651
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_30Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7766
+Wed Jun 10 00:04:52.500 GMT-1
+interface HundredGigE0/7/0/40.7766 l2transport
+ description :#IXS.24.68085_PLT-AGEAS_BE_300/300Mbps
+ encapsulation dot1q 210 second-dot1q 1688
+ rewrite ingress tag pop 2 symmetric
+ service-policy output SHAPE_300Mbps
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7767
+Wed Jun 10 00:04:54.407 GMT-1
+interface HundredGigE0/7/0/40.7767 l2transport
+ description :#IXS.25.35139_PLT-LINK-CONSULTING-PRD_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 2256
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7768
+Wed Jun 10 00:04:56.310 GMT-1
+interface HundredGigE0/7/0/40.7768 l2transport
+ description :#IXS.25.35138_PLT-LINK-CONSULTING-PRD_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1131
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7769
+Wed Jun 10 00:04:58.191 GMT-1
+interface HundredGigE0/7/0/40.7769 l2transport
+ description :#IXS.25.38530_PLT-BAS3INV_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 3658
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7770
+Wed Jun 10 00:05:00.074 GMT-1
+interface HundredGigE0/7/0/40.7770 l2transport
+ description :#IXS.25.38529_PLT-BAS3INV_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3660
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7771
+Wed Jun 10 00:05:01.972 GMT-1
+interface HundredGigE0/7/0/40.7771 l2transport
+ description :#IXS.24.42663_PLT-DRJOAQUIMCHAVES_BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 1165
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7772
+Wed Jun 10 00:05:03.868 GMT-1
+interface HundredGigE0/7/0/40.7772 l2transport
+ description :#IXS.24.42967_PLT-DRJOAQUIMCHAVES_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 1192
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7773
+Wed Jun 10 00:05:05.785 GMT-1
+interface HundredGigE0/7/0/40.7773 l2transport
+ description :#IXS.24.42647_PLT-DRJOAQUIMCHAVES_FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1232
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7774
+Wed Jun 10 00:05:07.711 GMT-1
+interface HundredGigE0/7/0/40.7774 l2transport
+ description :#IXS.25.53264_PLT-JMR_FE_10/10Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1053
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7775
+Wed Jun 10 00:05:09.659 GMT-1
+interface HundredGigE0/7/0/40.7775 l2transport
+ description :#IXS.25.53275_PLT-JMR_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1050
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7776
+Wed Jun 10 00:05:11.587 GMT-1
+interface HundredGigE0/7/0/40.7776 l2transport
+ description :#IXS.25.46964_PLT-NIW_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3526
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7777
+Wed Jun 10 00:05:13.507 GMT-1
+interface HundredGigE0/7/0/40.7777 l2transport
+ description :#IXS.25.48461_PLT-SGF_AIDC-BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 3662
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7778
+Wed Jun 10 00:05:15.426 GMT-1
+interface HundredGigE0/7/0/40.7778 l2transport
+ description :#IXS.25.54282_PLT-MEOENERGIA_BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1049
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7779
+Wed Jun 10 00:05:17.341 GMT-1
+interface HundredGigE0/7/0/40.7779 l2transport
+ description :#IXS.25.54435_PLT-CMC-PRD_FE_100/100Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1052
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7780
+Wed Jun 10 00:05:19.261 GMT-1
+interface HundredGigE0/7/0/40.7780 l2transport
+ description :#IXS.25.54436_PLT-CMC-PRD_BE_5000/5000Mbps
+ encapsulation dot1q 210 second-dot1q 1068
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7781
+Wed Jun 10 00:05:21.186 GMT-1
+interface HundredGigE0/7/0/40.7781 l2transport
+ description :#IXS.26.12968_PLT-SALUS_BE_500/500Mbps
+ encapsulation dot1q 210 second-dot1q 1173
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7782
+Wed Jun 10 00:05:23.104 GMT-1
+interface HundredGigE0/7/0/40.7782 l2transport
+ description :#IXS.26.12953_PLT-SALUS_FE_200/200Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 1174
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7783
+Wed Jun 10 00:05:25.022 GMT-1
+interface HundredGigE0/7/0/40.7783 l2transport
+ description :#IXS.26.10319_PLT-CMMOITA_AIDC-BE_1000/1000Mbps
+ encapsulation dot1q 210 second-dot1q 3403
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7784
+Wed Jun 10 00:05:26.913 GMT-1
+interface HundredGigE0/7/0/40.7784 l2transport
+ description :#IXS.26.10291_PLT-CMMOITA_AIDC-FE_1000/1000Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 3437
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7785
+Wed Jun 10 00:05:28.806 GMT-1
+interface HundredGigE0/7/0/40.7785 l2transport
+ description :#IXS.26.18832_PLT-MEO-VDCS-FE_500/500Mbps_T:06
+ encapsulation dot1q 210 second-dot1q 2707
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7786
+Wed Jun 10 00:05:30.686 GMT-1
+interface HundredGigE0/7/0/40.7786 l2transport
+ description #IXS.26.20030_PLT-HDPALGARVE_BE_100/100Mbps
+ encapsulation dot1q 210 second-dot1q 2710
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
+
+!!START_INT:Hu0/7/0/40.7787
+Wed Jun 10 00:05:32.596 GMT-1
+interface HundredGigE0/7/0/40.7787 l2transport
+ description :#IXS.25.63986_PLT-NIW-RIGOR-BE_10/10Mbps
+ encapsulation dot1q 210 second-dot1q 1667
+ rewrite ingress tag pop 2 symmetric
+!
+!!END_INT
